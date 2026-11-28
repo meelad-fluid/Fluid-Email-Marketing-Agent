@@ -1,0 +1,286 @@
+{
+ "pulled_at": "2026-11-28T19:09:33.970Z",
+ "source": "Klaviyo Shopify Placed Order events",
+ "window_days": 365,
+ "orders": 26045,
+ "customers": 13730,
+ "last_90d": {
+  "orders": 13277,
+  "revenue": 947677,
+  "aov": 71.38,
+  "order_value_p25_p50_p75_p90": [
+   45,
+   59,
+   85,
+   118
+  ],
+  "share_orders_over_160": 0.022,
+  "b2b_sized_orders_1000_plus": 0,
+  "best_sellers": [
+   {
+    "name": "Arq8™ Creatine Monohydrate Gummies",
+    "units": 11729,
+    "revenue": 782622,
+    "orders": 11378,
+    "firstOrders": 5852
+   },
+   {
+    "name": "Arq8™ Creatine Monohydrate Powder",
+    "units": 1166,
+    "revenue": 57378,
+    "orders": 1115,
+    "firstOrders": 477
+   },
+   {
+    "name": "Arq8™ Magnesium Gummies - 60 pcs",
+    "units": 2700,
+    "revenue": 48972,
+    "orders": 2623,
+    "firstOrders": 1743
+   },
+   {
+    "name": "Arq8™ Creatine Gummies - Variety Pack",
+    "units": 429,
+    "revenue": 37864,
+    "orders": 405,
+    "firstOrders": 229
+   },
+   {
+    "name": "Arq8™ Creatine + Magnesium Gummies",
+    "units": 224,
+    "revenue": 24025,
+    "orders": 217,
+    "firstOrders": 77
+   },
+   {
+    "name": "Arq8™ Creatine Powder + Monohydrate Gummies",
+    "units": 75,
+    "revenue": 8631,
+    "orders": 75,
+    "firstOrders": 40
+   },
+   {
+    "name": "Arq8™ Creatine Monohydrate Gummies.",
+    "units": 124,
+    "revenue": 8555,
+    "orders": 121,
+    "firstOrders": 14
+   },
+   {
+    "name": "Arq8™ Creatine Monohydrate Gummies 2",
+    "units": 90,
+    "revenue": 5424,
+    "orders": 79,
+    "firstOrders": 1
+   },
+   {
+    "name": "Arq8 Creatine Monohydrate Powder 5000 mg - 450",
+    "units": 60,
+    "revenue": 4253,
+    "orders": 57,
+    "firstOrders": 40
+   },
+   {
+    "name": "HYDRO™ Effervescent Electrolytes",
+    "units": 1331,
+    "revenue": 2949,
+    "orders": 1324,
+    "firstOrders": 1078
+   },
+   {
+    "name": "Arq8™ Creatine Powder + Magnesium+ Gummies",
+    "units": 23,
+    "revenue": 2307,
+    "orders": 23,
+    "firstOrders": 14
+   },
+   {
+    "name": "Shipping Protection",
+    "units": 522,
+    "revenue": 1564,
+    "orders": 522,
+    "firstOrders": 431
+   },
+   {
+    "name": "Arq8™ Creatine Monohydrate Powder 2",
+    "units": 15,
+    "revenue": 650,
+    "orders": 15,
+    "firstOrders": 0
+   },
+   {
+    "name": "FullDissolve™ Nano-Creatine Monohydrate Gummies  (3-Day Trial Pack)",
+    "units": 31,
+    "revenue": 450,
+    "orders": 31,
+    "firstOrders": 19
+   },
+   {
+    "name": "FullDissolve™ Nano-Creatine Monohydrate Gummies  (3-Day Trial Pack) Second",
+    "units": 7,
+    "revenue": 7,
+    "orders": 7,
+    "firstOrders": 0
+   }
+  ],
+  "best_first_order_products": [
+   {
+    "name": "Arq8™ Creatine Monohydrate Gummies",
+    "firstOrders": 5852
+   },
+   {
+    "name": "Arq8™ Longevity Guide for Women",
+    "firstOrders": 4037
+   },
+   {
+    "name": "Arq8™ Longevity Guide for Men",
+    "firstOrders": 4007
+   },
+   {
+    "name": "Arq8 water bottle",
+    "firstOrders": 2436
+   },
+   {
+    "name": "Arq8 Travel Case",
+    "firstOrders": 1999
+   },
+   {
+    "name": "Arq8™ Magnesium Gummies - 60 pcs",
+    "firstOrders": 1743
+   },
+   {
+    "name": "HYDRO™ Effervescent Electrolytes",
+    "firstOrders": 1078
+   },
+   {
+    "name": "Arq8 Towel",
+    "firstOrders": 739
+   },
+   {
+    "name": "Arq8™ Creatine Monohydrate Powder",
+    "firstOrders": 477
+   },
+   {
+    "name": "Shipping Protection",
+    "firstOrders": 431
+   }
+  ],
+  "discount_codes": [
+   {
+    "code": "WELCOME",
+    "orders": 463,
+    "revenue": 34408
+   },
+   {
+    "code": "DENISE20ZV",
+    "orders": 428,
+    "revenue": 30722
+   },
+   {
+    "code": "FREE-SHIPPING-SUB",
+    "orders": 364,
+    "revenue": 22320
+   },
+   {
+    "code": "txt15",
+    "orders": 276,
+    "revenue": 23751
+   },
+   {
+    "code": "TrueLabor",
+    "orders": 161,
+    "revenue": 12387
+   },
+   {
+    "code": "txt20",
+    "orders": 104,
+    "revenue": 8584
+   },
+   {
+    "code": "PAYMENTRECOVERY15",
+    "orders": 74,
+    "revenue": 4087
+   },
+   {
+    "code": "Labor15",
+    "orders": 70,
+    "revenue": 5476
+   },
+   {
+    "code": "COVE25",
+    "orders": 66,
+    "revenue": 4986
+   },
+   {
+    "code": "Extra",
+    "orders": 64,
+    "revenue": 6219
+   }
+  ]
+ },
+ "repeat": {
+  "first_time_buyers_60d_plus_ago": 9585,
+  "came_back": 5247,
+  "repeat_rate": 0.547,
+  "reordered_same_product": 0.892,
+  "days_to_2nd_order_p25_p50_p75": [
+   29,
+   31,
+   61
+  ],
+  "top_paths": [
+   [
+    "Arq8™ Longevity Guide for Women → Arq8™ Creatine Monohydrate Gummies (same)",
+    2286
+   ],
+   [
+    "Arq8™ Creatine Monohydrate Gummies → Arq8™ Creatine Monohydrate Gummies (same)",
+    919
+   ],
+   [
+    "Shipping Protection → Arq8™ Creatine Monohydrate Gummies (same)",
+    229
+   ],
+   [
+    "Arq8™ Creatine Monohydrate Gummies → Arq8™ Longevity Guide for Women",
+    214
+   ],
+   [
+    "Arq8™ Longevity Guide for Men → Arq8™ Creatine Monohydrate Gummies (same)",
+    177
+   ],
+   [
+    "Arq8 water bottle → Arq8™ Creatine Monohydrate Gummies (same)",
+    156
+   ],
+   [
+    "Arq8™ Longevity Guide for Women → Arq8™ Creatine Monohydrate Powder (same)",
+    151
+   ],
+   [
+    "Arq8™ Magnesium Gummies - 60 pcs → Arq8™ Creatine Monohydrate Gummies (same)",
+    87
+   ],
+   [
+    "Arq8™ Longevity Guide for Women → Arq8™ Longevity Guide for Women (same)",
+    87
+   ],
+   [
+    "Arq8™ Magnesium Gummies - 60 pcs → Arq8™ Magnesium Gummies - 60 pcs (same)",
+    86
+   ]
+  ]
+ },
+ "cohorts": {
+  "one_time_30_60d": 1537,
+  "one_time_60_120d": 1862,
+  "due_to_reorder": 1287,
+  "lapsed_repeat_buyers": 2235,
+  "vip_top10pct": {
+   "customers": 1374,
+   "min_spend": 254
+  },
+  "b2b_sized_buyers": 1,
+  "cross_sell": {}
+ }
+}
