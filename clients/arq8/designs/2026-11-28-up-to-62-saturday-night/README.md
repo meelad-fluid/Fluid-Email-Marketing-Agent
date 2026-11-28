@@ -13,4 +13,5 @@ QC: passed
 | Version | Date | What changed | Why |
 |---|---|---|---|
 | v1 | 2026-11-28 | Saturday-night stock-up design with per-day price tiles | Meelad asked for a designed 8 PM send |
+| v5 | 2026-11-28 | Gift grid in two rows (4 + 3), wider tiles, gift images ~40% bigger | Meelad comment: two rows so the images are bigger |
 | v2–3 | 2026-11-28 | Rebuilt simple and direct: gummy-eating hero, up to 62% + code EXTRA, product blocks, subscription free gifts | Meelad: didn't like the "one jar is one month" story; wants the offer at the top and straight to the products |
