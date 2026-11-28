@@ -1,0 +1,904 @@
+{
+ "pulled_at": "2026-11-28T19:03:03.392Z",
+ "window_days": 60,
+ "account": {
+  "name": "ARQ8 DISTRIBUTION LLC",
+  "sender": "wecare@arq-8.com",
+  "timezone": "US/Eastern",
+  "currency": "USD"
+ },
+ "lists": [
+  {
+   "id": "RXwaS8",
+   "name": "Drop Campaign (100 free bottles)",
+   "created": "2025-12-09"
+  },
+  {
+   "id": "SSGVvG",
+   "name": "Orange Launch",
+   "created": "2026-09-18"
+  },
+  {
+   "id": "SzwmjV",
+   "name": "Preview List",
+   "created": "2025-12-08"
+  },
+  {
+   "id": "ThaEhW",
+   "name": "SMS List",
+   "created": "2025-12-08"
+  },
+  {
+   "id": "U4f4GE",
+   "name": "Arq8 Affiliates Base",
+   "created": "2026-03-16"
+  },
+  {
+   "id": "UZ67Q8",
+   "name": "Opensend",
+   "created": "2026-04-15"
+  },
+  {
+   "id": "V5AxNr",
+   "name": "Email List",
+   "created": "2025-12-08"
+  },
+  {
+   "id": "W8rk5n",
+   "name": "Jugme_Positive reviews",
+   "created": "2026-07-29"
+  }
+ ],
+ "forms": [
+  {
+   "name": "New Launch Pop Up",
+   "status": "live"
+  },
+  {
+   "name": "Footer form",
+   "status": "live"
+  },
+  {
+   "name": "Email Embed",
+   "status": "live"
+  }
+ ],
+ "flows": {
+  "live_count": 12,
+  "live": [
+   "Shipment Delivered - N8",
+   "Email Welcome Series - N8* [Opensend]",
+   "Site Abandonment",
+   "Email Welcome Series - N8*",
+   "Browse Abandonment - N8",
+   "SMS Welcome Series - N8",
+   "SKIO Cancellation flow",
+   "SKIO Payment Reanimation",
+   "Abandoned Cart - N8*",
+   "Abandoned Checkout - N8*",
+   "Reactivation - N8",
+   "Thank You - N8"
+  ],
+  "top10_60d": [
+   {
+    "name": "SMS Welcome Series - N8",
+    "status": "live",
+    "trigger": "Added to List",
+    "channels": "sms",
+    "recipients": 11413,
+    "revenue": 16967,
+    "rpr": 1.49,
+    "conversions": 223
+   },
+   {
+    "name": "Email Welcome Series - N8*",
+    "status": "live",
+    "trigger": "Added to List",
+    "channels": "email",
+    "recipients": 45849,
+    "revenue": 12675,
+    "rpr": 0.28,
+    "conversions": 166
+   },
+   {
+    "name": "Shipment Delivered - N8",
+    "status": "live",
+    "trigger": "Metric",
+    "channels": "email+sms",
+    "recipients": 34384,
+    "revenue": 2672,
+    "rpr": 0.08,
+    "conversions": 34
+   },
+   {
+    "name": "Abandoned Cart - N8*",
+    "status": "live",
+    "trigger": "Metric",
+    "channels": "email+sms",
+    "recipients": 8849,
+    "revenue": 2424,
+    "rpr": 0.27,
+    "conversions": 33
+   },
+   {
+    "name": "Email Welcome Series - N8* [Opensend]",
+    "status": "live",
+    "trigger": "Added to List",
+    "channels": "email",
+    "recipients": 34705,
+    "revenue": 1723,
+    "rpr": 0.05,
+    "conversions": 26
+   },
+   {
+    "name": "WEc9Mm",
+    "channels": "email+sms",
+    "recipients": 3462,
+    "revenue": 921,
+    "rpr": 0.27,
+    "conversions": 11
+   },
+   {
+    "name": "Site Abandonment",
+    "status": "live",
+    "trigger": "Metric",
+    "channels": "email",
+    "recipients": 4922,
+    "revenue": 701,
+    "rpr": 0.14,
+    "conversions": 7
+   },
+   {
+    "name": "Abandoned Checkout - N8*",
+    "status": "live",
+    "trigger": "Metric",
+    "channels": "email+sms",
+    "recipients": 874,
+    "revenue": 656,
+    "rpr": 0.75,
+    "conversions": 7
+   },
+   {
+    "name": "Thank You - N8",
+    "status": "live",
+    "trigger": "Metric",
+    "channels": "email",
+    "recipients": 8801,
+    "revenue": 420,
+    "rpr": 0.05,
+    "conversions": 10
+   },
+   {
+    "name": "SKIO Payment Reanimation",
+    "status": "live",
+    "trigger": "Metric",
+    "channels": "sms",
+    "recipients": 1057,
+    "revenue": 394,
+    "rpr": 0.37,
+    "conversions": 5
+   }
+  ]
+ },
+ "campaigns_60d": {
+  "email_sends": 47,
+  "sms_sends": 2,
+  "per_week": 5.5,
+  "avg_open_rate": 0.5464,
+  "avg_click_rate": 0.0042,
+  "best": [
+   {
+    "name": "FC | PT: Fwd: Black Friday Pricing",
+    "channel": "email",
+    "sent": "2026-11-21T15:15:00+00:00",
+    "status": "Sent",
+    "subject": "Early access: up to 62% off",
+    "preview": "Before it goes public on the 25th.",
+    "audiences": {
+     "included": [
+      "RgKzSZ",
+      "S539cq",
+      "SERknG",
+      "Tt8TG7",
+      "UqEXGi",
+      "UsFXQP"
+     ],
+     "excluded": [
+      "UtNduT",
+      "WLAT86",
+      "XcZAPB"
+     ]
+    },
+    "recipients": 21490,
+    "open_rate": 0.55669,
+    "click_rate": 0.00713,
+    "conversions": 20,
+    "revenue": 1993,
+    "rpr": 0.09286,
+    "unsub_rate": 0.00517
+   },
+   {
+    "name": "Campaign Oct 9, 2026 [Bundle Promotion 5]",
+    "channel": "email",
+    "sent": "2026-10-08T23:00:00+00:00",
+    "status": "Sent",
+    "subject": "8 hours left. 🚨 Shop your favorite bundle",
+    "preview": "Our Prime Day sale is coming to an end",
+    "audiences": {
+     "included": [
+      "WEGp2K"
+     ],
+     "excluded": []
+    },
+    "recipients": 14083,
+    "open_rate": 0.71013,
+    "click_rate": 0.00627,
+    "conversions": 17,
+    "revenue": 1290,
+    "rpr": 0.09195,
+    "unsub_rate": 0.00549
+   },
+   {
+    "name": "Campaign Oct 27, 2026 [Halloween Jam]",
+    "channel": "email",
+    "sent": "2026-10-28T15:37:24.441291+00:00",
+    "status": "Sent",
+    "subject": "Here’s your Halloween treat 🎃 15% off for a limited time.",
+    "preview": "FullDissolve™ treats at a better price. ",
+    "audiences": {
+     "included": [
+      "T3e9sw"
+     ],
+     "excluded": [
+      "Y7ZtAu"
+     ]
+    },
+    "recipients": 16506,
+    "open_rate": 0.68631,
+    "click_rate": 0.00352,
+    "conversions": 14,
+    "revenue": 1443,
+    "rpr": 0.08756,
+    "unsub_rate": 0.00394
+   },
+   {
+    "name": "Campaign Oct 6, 2026 [Bundle Promotion 2]",
+    "channel": "email",
+    "sent": "2026-10-06T18:11:39.618854+00:00",
+    "status": "Sent",
+    "subject": "Prime Day is live. 🔴 Bundle prices just dropped.",
+    "preview": "Our best performance stacks, now 25% off.",
+    "audiences": {
+     "included": [
+      "WEGp2K"
+     ],
+     "excluded": []
+    },
+    "recipients": 23059,
+    "open_rate": 0.4264,
+    "click_rate": 0.00795,
+    "conversions": 24,
+    "revenue": 1833,
+    "rpr": 0.07965,
+    "unsub_rate": 0.00274
+   },
+   {
+    "name": "FC | Up To 62% Off, Pack By Pack",
+    "channel": "email",
+    "sent": "2026-11-24T17:51:47.965868+00:00",
+    "status": "Sent",
+    "subject": "3 packs, 62% off",
+    "preview": "What each size saves before the sale opens.",
+    "audiences": {
+     "included": [
+      "Rake4U",
+      "S539cq",
+      "SERknG",
+      "Tt8TG7",
+      "VRYzLR"
+     ],
+     "excluded": [
+      "QQby3S",
+      "UtNduT",
+      "WLAT86"
+     ]
+    },
+    "recipients": 20967,
+    "open_rate": 0.44098,
+    "click_rate": 0.00506,
+    "conversions": 13,
+    "revenue": 1249,
+    "rpr": 0.05963,
+    "unsub_rate": 0.00291
+   }
+  ],
+  "worst": [
+   {
+    "name": "Campaign Nov 25, 2026 [Sub Reanimation Seq. 1]",
+    "channel": "email",
+    "sent": "2026-11-26T00:00:00+00:00",
+    "status": "Sent",
+    "subject": "Get back to creatine with 62% Off",
+    "preview": "Renew your subscription today",
+    "audiences": {
+     "included": [
+      "RBvDVn"
+     ],
+     "excluded": []
+    },
+    "recipients": 1489,
+    "open_rate": 0.50504,
+    "click_rate": 0.00605,
+    "conversions": 0,
+    "revenue": 0,
+    "rpr": 0,
+    "unsub_rate": 0.00403
+   },
+   {
+    "name": "Campaign Nov 19, 2026 [Team CustDev Invite 2] Powder",
+    "channel": "email",
+    "sent": "2026-11-20T00:00:00+00:00",
+    "status": "Sent",
+    "subject": "Join an Arq8™ interview and get a free product.",
+    "preview": "",
+    "audiences": {
+     "included": [
+      "SXA6Ju"
+     ],
+     "excluded": []
+    },
+    "recipients": 805,
+    "open_rate": 0.60124,
+    "click_rate": 0.0087,
+    "conversions": 0,
+    "revenue": 0,
+    "rpr": 0,
+    "unsub_rate": 0.0087
+   },
+   {
+    "name": "Campaign Nov 09, 2026 [Team CustDev Invite] Powder",
+    "channel": "email",
+    "sent": "2026-11-10T01:34:18.742138+00:00",
+    "status": "Sent",
+    "subject": "Get a free product for an Arq8 interview.",
+    "preview": "",
+    "audiences": {
+     "included": [
+      "SXA6Ju"
+     ],
+     "excluded": []
+    },
+    "recipients": 823,
+    "open_rate": 0.63337,
+    "click_rate": 0.01462,
+    "conversions": 0,
+    "revenue": 0,
+    "rpr": 0,
+    "unsub_rate": 0.00487
+   }
+  ],
+  "all": [
+   {
+    "name": "FC | PT: Fwd: Black Friday Pricing",
+    "sent": "2026-11-21T15:15:00+00:00",
+    "subject": "Early access: up to 62% off",
+    "open_rate": 0.55669,
+    "click_rate": 0.00713,
+    "revenue": 1993,
+    "rpr": 0.09286,
+    "recipients": 21490
+   },
+   {
+    "name": "Campaign Oct 9, 2026 [Bundle Promotion 5]",
+    "sent": "2026-10-08T23:00:00+00:00",
+    "subject": "8 hours left. 🚨 Shop your favorite bundle",
+    "open_rate": 0.71013,
+    "click_rate": 0.00627,
+    "revenue": 1290,
+    "rpr": 0.09195,
+    "recipients": 14083
+   },
+   {
+    "name": "Campaign Oct 27, 2026 [Halloween Jam]",
+    "sent": "2026-10-28T15:37:24.441291+00:00",
+    "subject": "Here’s your Halloween treat 🎃 15% off for a limited time.",
+    "open_rate": 0.68631,
+    "click_rate": 0.00352,
+    "revenue": 1443,
+    "rpr": 0.08756,
+    "recipients": 16506
+   },
+   {
+    "name": "Campaign Oct 6, 2026 [Bundle Promotion 2]",
+    "sent": "2026-10-06T18:11:39.618854+00:00",
+    "subject": "Prime Day is live. 🔴 Bundle prices just dropped.",
+    "open_rate": 0.4264,
+    "click_rate": 0.00795,
+    "revenue": 1833,
+    "rpr": 0.07965,
+    "recipients": 23059
+   },
+   {
+    "name": "FC | Up To 62% Off, Pack By Pack",
+    "sent": "2026-11-24T17:51:47.965868+00:00",
+    "subject": "3 packs, 62% off",
+    "open_rate": 0.44098,
+    "click_rate": 0.00506,
+    "revenue": 1249,
+    "rpr": 0.05963,
+    "recipients": 20967
+   },
+   {
+    "name": "Campaign Oct 6, 2026 [Bundle Promotion 3.2]",
+    "sent": "2026-10-07T15:56:03.003474+00:00",
+    "subject": "Unlock our best-selling supplement stack. 🤫",
+    "open_rate": 0.55669,
+    "click_rate": 0.00544,
+    "revenue": 983,
+    "rpr": 0.05756,
+    "recipients": 17111
+   },
+   {
+    "name": "Campaign Oct 5, 2026 [Bundle Promotion]",
+    "sent": "2026-10-05T21:10:09.219457+00:00",
+    "subject": "Claim your Prime Day deals tomorrow.",
+    "open_rate": 0.57098,
+    "click_rate": 0.01053,
+    "revenue": 944,
+    "rpr": 0.05647,
+    "recipients": 16743
+   },
+   {
+    "name": "Campaign Oct 7, 2026 [Bundle Promotion 3.1]",
+    "sent": "2026-10-07T23:00:00+00:00",
+    "subject": "Prime Day ⏱️ bundle price on your first month.",
+    "open_rate": 0.42174,
+    "click_rate": 0.0045,
+    "revenue": 1187,
+    "rpr": 0.05086,
+    "recipients": 23386
+   },
+   {
+    "name": "FC | Strength You Keep",
+    "sent": "2026-11-05T19:45:00+00:00",
+    "subject": "4 gummies a day. That is the routine. ",
+    "open_rate": 0.51835,
+    "click_rate": 0.00387,
+    "revenue": 946,
+    "rpr": 0.05083,
+    "recipients": 18627
+   },
+   {
+    "name": "Campaign Oct 8, 2026 [Bundle Promotion 4]",
+    "sent": "2026-10-08T17:10:08.688172+00:00",
+    "subject": "Final 24 hours of Prime Day deals.",
+    "open_rate": 0.52041,
+    "click_rate": 0.00533,
+    "revenue": 1006,
+    "rpr": 0.04292,
+    "recipients": 23519
+   },
+   {
+    "name": "Campaign Oct 30, 2026 [Halloween Jam 2]",
+    "sent": "2026-10-30T15:00:00+00:00",
+    "subject": "15% off for Halloween — less than 48 hours left. ",
+    "open_rate": 0.55276,
+    "click_rate": 0.00344,
+    "revenue": 760,
+    "rpr": 0.03791,
+    "recipients": 20090
+   },
+   {
+    "name": "FC | PT: Your Black Friday Questions",
+    "sent": "2026-11-27T14:30:00+00:00",
+    "subject": "5 answers, then up to 62% off",
+    "open_rate": 0.41214,
+    "click_rate": 0.00186,
+    "revenue": 748,
+    "rpr": 0.03655,
+    "recipients": 20495
+   },
+   {
+    "name": "Campaign Oct 14, 2026 [Swiss nano-refinement]",
+    "sent": "2026-10-14T15:02:26.378145+00:00",
+    "subject": "Get all the benefits of 🇨🇭 nano-refined creatine.",
+    "open_rate": 0.58581,
+    "click_rate": 0.00336,
+    "revenue": 590,
+    "rpr": 0.03301,
+    "recipients": 17939
+   },
+   {
+    "name": "Campaign Oct 18, 2026 [5 facts convinced millions]",
+    "sent": "2026-10-18T15:12:44.577470+00:00",
+    "subject": "5 facts that convinced millions to take creatine.",
+    "open_rate": 0.62635,
+    "click_rate": 0.0043,
+    "revenue": 571,
+    "rpr": 0.03111,
+    "recipients": 18385
+   },
+   {
+    "name": "FC | Black Friday: Pick Your Supply",
+    "sent": "2026-11-27T19:00:00+00:00",
+    "subject": "30, 60 or 90 days. Pick one.",
+    "open_rate": 0.32661,
+    "click_rate": 0.0026,
+    "revenue": 654,
+    "rpr": 0.03039,
+    "recipients": 21545
+   },
+   {
+    "name": "Campaign Oct 19, 2026 [Bundle Promotion 8]",
+    "sent": "2026-10-19T00:00:00+00:00",
+    "subject": "Better together. 💯 All in one delivery.",
+    "open_rate": 0.59732,
+    "click_rate": 0.00372,
+    "revenue": 542,
+    "rpr": 0.02962,
+    "recipients": 18332
+   },
+   {
+    "name": "Campaign Oct 1, 2026 [Falls Gummies]",
+    "sent": "2026-10-01T20:58:23.368167+00:00",
+    "subject": "Don't cut corners on your supplements.",
+    "open_rate": 0.5585,
+    "click_rate": 0.00256,
+    "revenue": 448,
+    "rpr": 0.02795,
+    "recipients": 16065
+   },
+   {
+    "name": "Campaign Oct 17 [Guarantee 1.]",
+    "sent": "2026-10-17T18:09:03.560878+00:00",
+    "subject": "A reminder about your first order.",
+    "open_rate": 0.65474,
+    "click_rate": 0.00403,
+    "revenue": 379,
+    "rpr": 0.02635,
+    "recipients": 14429
+   },
+   {
+    "name": "FC | Up To 62% Off Opens To Everyone",
+    "sent": "2026-11-25T17:46:20.557456+00:00",
+    "subject": "Up to 62% off is open",
+    "open_rate": 0.4073,
+    "click_rate": 0.0038,
+    "revenue": 582,
+    "rpr": 0.0254,
+    "recipients": 22949
+   },
+   {
+    "name": "Campaign Oct 22, 2026 [Third-gen. creatine]",
+    "sent": "2026-10-22T15:00:00+00:00",
+    "subject": "Creatine that solves a million complaints.",
+    "open_rate": 0.61333,
+    "click_rate": 0.00273,
+    "revenue": 383,
+    "rpr": 0.02492,
+    "recipients": 15404
+   },
+   {
+    "name": "Campaign Oct 10, 2026 [Bundle Promotion 7]",
+    "sent": "2026-10-14T23:00:00+00:00",
+    "subject": "Experienced users choose Arq8™ bundles.",
+    "open_rate": 0.43278,
+    "click_rate": 0.00365,
+    "revenue": 612,
+    "rpr": 0.02458,
+    "recipients": 24971
+   },
+   {
+    "name": "Campaign Oct 27, 2026 [Gummies promo]",
+    "sent": "2026-10-27T15:00:00+00:00",
+    "subject": "Creatine gummies with no chalky aftertaste.",
+    "open_rate": 0.60298,
+    "click_rate": 0.00282,
+    "revenue": 373,
+    "rpr": 0.02335,
+    "recipients": 16007
+   },
+   {
+    "name": "FC | My Biggest Bet For Staying Strong",
+    "sent": "2026-11-07T20:43:37.214844+00:00",
+    "subject": "My biggest bet for staying strong for life",
+    "open_rate": 0.47638,
+    "click_rate": 0.00368,
+    "revenue": 424,
+    "rpr": 0.0226,
+    "recipients": 18780
+   },
+   {
+    "name": "Campaign Oct 16, 2026 [Proofs]",
+    "sent": "2026-10-16T15:13:48.591479+00:00",
+    "subject": "Every claim needs to be backed up. ✅",
+    "open_rate": 0.55417,
+    "click_rate": 0.00253,
+    "revenue": 380,
+    "rpr": 0.02094,
+    "recipients": 18170
+   },
+   {
+    "name": "FC | How Subscribing Works",
+    "sent": "2026-11-12T17:25:03.724722+00:00",
+    "subject": "4 gummies a day. That is the routine.",
+    "open_rate": 0.46061,
+    "click_rate": 0.00257,
+    "revenue": 420,
+    "rpr": 0.02073,
+    "recipients": 20292
+   },
+   {
+    "name": "Campaign Oct 31, 2026 [Halloween Jam 3]",
+    "sent": "2026-10-31T15:00:05.538091+00:00",
+    "subject": "Last call 🔔 for your Halloween treat.",
+    "open_rate": 0.57838,
+    "click_rate": 0.00253,
+    "revenue": 413,
+    "rpr": 0.02051,
+    "recipients": 20183
+   },
+   {
+    "name": "Campaign Oct 22, 2026 [Third-gen. creatine + Q&A]",
+    "sent": "2026-10-22T23:15:05.936339+00:00",
+    "subject": "A top creatine scientist answers your questions. ",
+    "open_rate": 0.64851,
+    "click_rate": 0.00323,
+    "revenue": 317,
+    "rpr": 0.0201,
+    "recipients": 15790
+   },
+   {
+    "name": "Campaign Oct 31, 2026 [Final Halloween Jam]",
+    "sent": "2026-11-01T01:00:00+00:00",
+    "subject": "The witching-hour deal ends at 6 AM PT 🦇",
+    "open_rate": 0.58759,
+    "click_rate": 0.0029,
+    "revenue": 381,
+    "rpr": 0.0197,
+    "recipients": 19353
+   },
+   {
+    "name": "Campaign Oct 04, 2026 [Variety Pack]",
+    "sent": "2026-10-04T15:00:00+00:00",
+    "subject": "Can't pick a flavor? Try two at once. 🍓 + 🥭",
+    "open_rate": 0.43648,
+    "click_rate": 0.00408,
+    "revenue": 408,
+    "rpr": 0.01831,
+    "recipients": 22352
+   },
+   {
+    "name": "Campaign Oct 20, 2026 [Healthy Aging]",
+    "sent": "2026-10-20T14:48:15.362556+00:00",
+    "subject": "They call it “just getting older.”",
+    "open_rate": 0.66055,
+    "click_rate": 0.004,
+    "revenue": 289,
+    "rpr": 0.01565,
+    "recipients": 18503
+   },
+   {
+    "name": "Campaign Oct 13, 2026 [Creatine's extras]",
+    "sent": "2026-10-13T16:00:11.958725+00:00",
+    "subject": "Maximize your creatine results.",
+    "open_rate": 0.56714,
+    "click_rate": 0.00325,
+    "revenue": 249,
+    "rpr": 0.01395,
+    "recipients": 17876
+   },
+   {
+    "name": "Campaign Oct 17 [Value Bump]",
+    "sent": "2026-10-16T23:13:39.597257+00:00",
+    "subject": "Bring even more value to your creatine routine.",
+    "open_rate": 0.4147,
+    "click_rate": 0.00228,
+    "revenue": 300,
+    "rpr": 0.01314,
+    "recipients": 22892
+   },
+   {
+    "name": "Campaign Oct 02, 2026 [Arq8 Longevity #1] [P.2]",
+    "sent": "2026-10-02T15:24:31.505289+00:00",
+    "subject": "When recovery slows and strength fades. 📉",
+    "open_rate": 0.57837,
+    "click_rate": 0.0023,
+    "revenue": 85,
+    "rpr": 0.01306,
+    "recipients": 6527
+   },
+   {
+    "name": "Campaign Oct 18 [Guarantee 2.]",
+    "sent": "2026-10-18T23:06:38.569166+00:00",
+    "subject": "Try Arq8™ risk-free for 30 days.",
+    "open_rate": 0.54377,
+    "click_rate": 0.00259,
+    "revenue": 177,
+    "rpr": 0.01206,
+    "recipients": 14668
+   },
+   {
+    "name": "FC | One For Them Too",
+    "sent": "2026-11-28T15:00:00+00:00",
+    "subject": "A gift they will actually take",
+    "open_rate": 0.16565,
+    "click_rate": 0.00181,
+    "revenue": 225,
+    "rpr": 0.01103,
+    "recipients": 20430
+   },
+   {
+    "name": "FC | What Makes ARQ8 Different",
+    "sent": "2026-11-10T17:10:57.621509+00:00",
+    "subject": "5 things that set these apart",
+    "open_rate": 0.57463,
+    "click_rate": 0.00252,
+    "revenue": 179,
+    "rpr": 0.00942,
+    "recipients": 19069
+   },
+   {
+    "name": "Campaign Oct 02, 2026 [Arq8 Longevity #1]",
+    "sent": "2026-10-02T15:00:00+00:00",
+    "subject": "When recovery takes longer and strength fades.",
+    "open_rate": 0.5672,
+    "click_rate": 0.00278,
+    "revenue": 89,
+    "rpr": 0.00885,
+    "recipients": 10107
+   },
+   {
+    "name": "FC | PT: Hear It First By Text",
+    "sent": "2026-11-17T16:52:28.826245+00:00",
+    "subject": "Your first text comes with a code",
+    "open_rate": 0.55606,
+    "click_rate": 0.00346,
+    "revenue": 130,
+    "rpr": 0.00879,
+    "recipients": 14769
+   },
+   {
+    "name": "Campaign Oct 23, 2026 [Sergey Os. joined Arq8]",
+    "sent": "2026-10-23T15:40:26.654119+00:00",
+    "subject": "A Top 2% Stanford-ranked scientist joins Arq8™",
+    "open_rate": 0.70776,
+    "click_rate": 0.0028,
+    "revenue": 128,
+    "rpr": 0.00813,
+    "recipients": 15817
+   },
+   {
+    "name": "Campaign Oct 9, 2026 [Menopause]",
+    "sent": "2026-10-09T15:27:49.802800+00:00",
+    "subject": "Why women 40+ are taking creatine.",
+    "open_rate": 0.57342,
+    "click_rate": 0.00288,
+    "revenue": 136,
+    "rpr": 0.00785,
+    "recipients": 17365
+   },
+   {
+    "name": "Campaign Nov 2, 2026 [New research] [OTP buyers]",
+    "sent": "2026-11-03T21:44:51.939607+00:00",
+    "subject": "+2.4 lb lean tissue with no workout program",
+    "open_rate": 0.63505,
+    "click_rate": 0.00336,
+    "revenue": 122,
+    "rpr": 0.00756,
+    "recipients": 16103
+   },
+   {
+    "name": "Campaign Oct 25, 2026 [No bloat]",
+    "sent": "2026-10-25T15:00:00+00:00",
+    "subject": "No bloat. No breaks. ",
+    "open_rate": 0.63904,
+    "click_rate": 0.00271,
+    "revenue": 36,
+    "rpr": 0.00227,
+    "recipients": 15899
+   },
+   {
+    "name": "Campaign Oct 04, 2026 [Team CustDev Invite] 8",
+    "sent": "2026-10-04T23:32:41.917232+00:00",
+    "subject": "Any product for free. How about a creatine upgrade?",
+    "open_rate": 0.51895,
+    "click_rate": 0.00697,
+    "revenue": 0,
+    "rpr": 0,
+    "recipients": 4603
+   },
+   {
+    "name": "Campaign Nov 1, 2026 [Upgraded delivery]",
+    "sent": "2026-11-01T16:44:26.516063+00:00",
+    "subject": "5x smaller particles than regular creatine. ",
+    "open_rate": 0.71523,
+    "click_rate": 0.00299,
+    "revenue": 0,
+    "rpr": 0,
+    "recipients": 16078
+   },
+   {
+    "name": "Campaign Nov 09, 2026 [Team CustDev Invite] Powder",
+    "sent": "2026-11-10T01:34:18.742138+00:00",
+    "subject": "Get a free product for an Arq8 interview.",
+    "open_rate": 0.63337,
+    "click_rate": 0.01462,
+    "revenue": 0,
+    "rpr": 0,
+    "recipients": 823
+   },
+   {
+    "name": "Campaign Nov 19, 2026 [Team CustDev Invite 2] Powder",
+    "sent": "2026-11-20T00:00:00+00:00",
+    "subject": "Join an Arq8™ interview and get a free product.",
+    "open_rate": 0.60124,
+    "click_rate": 0.0087,
+    "revenue": 0,
+    "rpr": 0,
+    "recipients": 805
+   },
+   {
+    "name": "Campaign Nov 25, 2026 [Sub Reanimation Seq. 1]",
+    "sent": "2026-11-26T00:00:00+00:00",
+    "subject": "Get back to creatine with 62% Off",
+    "open_rate": 0.50504,
+    "click_rate": 0.00605,
+    "revenue": 0,
+    "rpr": 0,
+    "recipients": 1489
+   }
+  ],
+  "sms": [
+   {
+    "name": "FC | SMS: Early Access By Text",
+    "channel": "sms",
+    "sent": "2026-11-21T15:15:00+00:00",
+    "status": "Sent",
+    "body": "Early access is open. Up to 62% off with code EXTRA, before the sale goes public. https://arq-8.com/\n",
+    "audiences": {
+     "included": [
+      "ThaEhW"
+     ],
+     "excluded": [
+      "UtNduT",
+      "WLAT86",
+      "XcZAPB"
+     ]
+    },
+    "recipients": 5456,
+    "open_rate": 0,
+    "click_rate": 0.03478,
+    "conversions": 19,
+    "revenue": 2082,
+    "rpr": 0.38512,
+    "unsub_rate": 0.01628
+   },
+   {
+    "name": "FC | SMS: Black Friday Up To 62% Off",
+    "channel": "sms",
+    "sent": "2026-11-27T14:15:00+00:00",
+    "status": "Sent",
+    "body": "Black Friday is live. Up to 62% off with code EXTRA, through Cyber Monday https://arq-8.com/\n",
+    "audiences": {
+     "included": [
+      "ThaEhW"
+     ],
+     "excluded": [
+      "QQby3S",
+      "UtNduT",
+      "WLAT86",
+      "XUp6fd"
+     ]
+    },
+    "recipients": 5118,
+    "open_rate": 0,
+    "click_rate": 0.02248,
+    "conversions": 13,
+    "revenue": 1433,
+    "rpr": 0.28249,
+    "unsub_rate": 0.00848
+   }
+  ]
+ }
+}
