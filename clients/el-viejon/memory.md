@@ -28,6 +28,7 @@ Read before any work for this client. Append (dated) after every change. Rules h
 
 - 2026-11-23 · Meelad (Fluid) asked for a 20% Black Friday campaign → treated as Fluid-side go-ahead on 20% (client sign-off still on the review link). Built copy/2026-11-27-black-friday-20.md + designs/2026-11-27-black-friday-20 (gold hero card over night-counter pouch, empty-pouch polaroid, icons, 3 products, made-to-order timeline, review, close). Code BLACKFRIDAY20 proposed; doesn't exist yet (Shopify not connected).
 - 2026-11-23 · Design tool note: design.dc.html must start with the email's root <div> (no <html>/<head>, <style> inside the div) or render_preview times out.
+- 2026-11-30 · Weekly recap Nov 23–29 posted: email $77,493 / 1,049 orders / 5 sends (45% of store $172,352); BOGO-style Buy 3 Get 3 trio $33,050; 20% pre-sale $20,996; welcome flow $10,951. File: strategy/reports/2026-11-23_2026-11-29.md
 
 ## Open questions
 <!-- - … -->
