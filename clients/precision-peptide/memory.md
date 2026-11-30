@@ -72,6 +72,7 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-11-30 · footer changes in reworked emails: tagline "Done properly. Done legally. Done once." → "Licensed clinicians. A licensed US pharmacy. Done properly." (QC flagged it); address = 2219 Main St, Suite 399, Santa Monica, CA 90405 (site /contact); trust icon "HIPAA-compliant" → "Discreet packaging" (QC flags it). Non-discount emails still have the old footer + "[business address needed]".
 - 2026-11-30 · QC flags TB-500 and "BPC-157" by name in price lists (wants "BPC"); used Sermorelin/Tirzepatide rows instead where it objected. TB-500 still named in Welcome #1 v3.
 - 2026-11-30 · Gloria comment on Welcome #1 v2 (Sema/Tirz): removed "of Semaglutide or Tirzepatide" from the hero → "15% off your first month". QC then said the first screen doesn't say what the 15% is off, so the names went into the sub line ("Use code WELCOME15 on a Semaglutide or Tirzepatide protocol"). Republished (QC passed) + resolved.
+- 2026-11-30 · Gloria comment on Welcome #1c Rx (performance): hero headline → "15% off your first month" (product names removed). QC then blocked TB-500 → removed the TB-500 card; code card + section now Sermorelin + BPC-157 ("works on both"). Republished (QC passed) + resolved. TB-500 needs client confirmation to bring back.
 
 ## Open questions
 <!-- - … -->
