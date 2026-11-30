@@ -67,6 +67,8 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-11-26 · Gloria comment on Abandoned Checkout #1: "copy is vague and not converting, we need people to close" → rewrote all 4 checkout designs with concrete site facts (typically 24h review, no insurance, no labwork, free shipping, supplies included, not charged for the medication if not a fit); #4 leads with PROTOCOL15 + $199→$169.15 maths. Republished all 4, resolved. Lines logged in copy/abandonment-flows.md.
 - 2026-11-26 · preference (Gloria): flow copy must sell, not just inform: name what they get, remove the risk, show the maths. Applies to every flow.
 
+- 2026-11-30 · weekly report Nov 23–29 (Customer.io): $0 attributed revenue, 3 orders, 2 campaign sends (BF25 launch Nov 26: 7,439 sent, 91 opens, 2 orders; RX ppc-bf30 Nov 27: 7,433 sent, 97 opens, 23 clicks, 0 orders); Site sign-up Nurture 111 sent, 1 order. Opens ~1.3%: deliverability still the main issue. Orders carry no $ value in Customer.io so revenue reads $0.
+
 ## Open questions
 <!-- - … -->
 - Counsel: may Fluid market the Rx programs and the retail line by email/SMS? Approved claims, safety wording, disclaimers, CTAs, offers per line
