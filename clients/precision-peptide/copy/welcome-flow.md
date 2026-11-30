@@ -212,11 +212,13 @@ SUBJECT (option): Do I need a prescription? Yes, and here's why
 PREVIEW (pick): Straight answers, no forum required
 PREVIEW (option): Prescriptions, pharmacies, testing
 
-HEADLINE: Forum threads argue about this stuff all night, so here are the plain answers
 TOP BAR (2026-11-30, Gloria): Reminder: your 15% off first month is waiting. Code WELCOME15
+HEADLINE: Your peptide questions, answered plainly
 SUBHEADLINE: These are the questions people ask us before they start a prescription peptide protocol.
-BUTTON: Read Our FAQ
-UNDER LAST FAQ BUTTON: Ready when you are: code WELCOME15 takes 15% off your first month.
+BUTTON: Get Started (all buttons, to /protocols)
+UNDER HERO BUTTON: 15% off your first month · Code WELCOME15
+TRUST CARD 1: We're a public company. You can look us up on the CSE and OTCQB stock exchanges.
+UNDER LAST CHAT BUTTON: Ready when you are: code WELCOME15 takes 15% off your first month.
 
 Q1: "Do I need a prescription?" · Yes. A licensed US clinician prescribes every protocol after reviewing your health intake, typically within about 24 hours.
 Q2: "Where is it made?" · At a 503A compounding pharmacy in the US. Every batch goes through independent third-party testing for purity and potency.
