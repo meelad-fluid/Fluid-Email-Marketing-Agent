@@ -5,7 +5,8 @@ Copy: copy/welcome-flow.md (Email #2)
 Subject: Why we listed the company publicly · Preview: It wasn't the easy way to do it
 From: Pratap Sandhu, The Precision Peptide Company (needs Pratap's OK to send under his name)
 
-Layout: indigo header with logo and "A note from our CEO" → cream letter card overlapping the header with a copper wax seal, pull-quote of the tagline, script signature, P.S. link → small intake card with Get Started (no code since 2026-11-26) → footer on midnight
+Layout: indigo header with logo + dashed WELCOME15 strip → cream letter card ("Why we do peptides the hard way", early Use My 15% Off button, pull-quote, script signature, P.S. code reminder) → 15% off code card + button → footer on midnight
+QC: passed (2026-11-30)
 Style: personal letter on cream stationery floating on indigo, copper seal and handwritten signature
 
 Notes

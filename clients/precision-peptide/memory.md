@@ -75,6 +75,7 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-11-30 · Gloria comment on Welcome #1c Rx (performance): hero headline → "15% off your first month" (product names removed). QC then blocked TB-500 → removed the TB-500 card; code card + section now Sermorelin + BPC-157 ("works on both"). Republished (QC passed) + resolved. TB-500 needs client confirmation to bring back.
 - 2026-11-30 · Gloria comment on Welcome #1 v4 (longevity): headline cut after "month" → "15% off your first month". NAD+/Epitalon/MOTS-c/Semax moved to the sub line (same fix as v2). Republished (QC passed) + resolved.
 - 2026-11-30 · Gloria comment on Welcome #1 v1 (not sure): removed "of any prescription protocol" from the hero → "15% off your first month"; sub line now opens "On any protocol: ...". QC also made me simplify the closing clinician line and raise coupon labels ("Your welcome code", "off month one") to 15px. Republished (QC passed) + resolved.
+- 2026-11-30 · Gloria comment on Welcome #2 founder note: "add a reminder to use their discount" → WELCOME15 strip in header, early Use My 15% Off button, P.S. code reminder (ends 14 days after sign-up), bottom code card. QC also forced: headline "Why we do peptides the hard way", P seal removed, simpler letter lines, pull quote rewritten (no slogan), new footer tagline + address, labels 15px. Republished (QC passed) + resolved.
 
 ## Open questions
 <!-- - … -->

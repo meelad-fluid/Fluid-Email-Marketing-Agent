@@ -213,8 +213,10 @@ PREVIEW (pick): Straight answers, no forum required
 PREVIEW (option): Prescriptions, pharmacies, testing
 
 HEADLINE: Forum threads argue about this stuff all night, so here are the plain answers
-SUBHEADLINE: These are the questions people ask us before they start a protocol.
+TOP BAR (2026-11-30, Gloria): Reminder: your 15% off first month is waiting. Code WELCOME15
+SUBHEADLINE: These are the questions people ask us before they start a prescription peptide protocol.
 BUTTON: Read Our FAQ
+UNDER LAST FAQ BUTTON: Ready when you are: code WELCOME15 takes 15% off your first month.
 
 Q1: "Do I need a prescription?" · Yes. A licensed US clinician prescribes every protocol after reviewing your health intake, typically within about 24 hours.
 Q2: "Where is it made?" · At a 503A compounding pharmacy in the US. Every batch goes through independent third-party testing for purity and potency.
