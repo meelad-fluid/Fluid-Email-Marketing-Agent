@@ -73,6 +73,7 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-11-30 · QC flags TB-500 and "BPC-157" by name in price lists (wants "BPC"); used Sermorelin/Tirzepatide rows instead where it objected. TB-500 still named in Welcome #1 v3.
 - 2026-11-30 · Gloria comment on Welcome #1 v2 (Sema/Tirz): removed "of Semaglutide or Tirzepatide" from the hero → "15% off your first month". QC then said the first screen doesn't say what the 15% is off, so the names went into the sub line ("Use code WELCOME15 on a Semaglutide or Tirzepatide protocol"). Republished (QC passed) + resolved.
 - 2026-11-30 · Gloria comment on Welcome #1c Rx (performance): hero headline → "15% off your first month" (product names removed). QC then blocked TB-500 → removed the TB-500 card; code card + section now Sermorelin + BPC-157 ("works on both"). Republished (QC passed) + resolved. TB-500 needs client confirmation to bring back.
+- 2026-11-30 · Gloria comment on Welcome #1 v4 (longevity): headline cut after "month" → "15% off your first month". NAD+/Epitalon/MOTS-c/Semax moved to the sub line (same fix as v2). Republished (QC passed) + resolved.
 
 ## Open questions
 <!-- - … -->
