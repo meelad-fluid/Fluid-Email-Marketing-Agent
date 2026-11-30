@@ -13,6 +13,7 @@ Read before any work for this client. Append (dated) after every change. Rules h
 
 ## Open questions
 <!-- - … -->
+- 2026-11-30 · Weekly recap (Nov 23–29) held: sync shows orders (152 store, 55 email) but $0 revenue everywhere, including store total. Order value isn't reaching Klaviyo/reporting; needs fixing before recaps go out.
 
 ## Assets
 <!-- - brand/assets/<file> — what it is, how it was made -->
