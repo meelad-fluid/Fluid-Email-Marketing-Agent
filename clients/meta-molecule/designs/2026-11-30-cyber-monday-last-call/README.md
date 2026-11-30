@@ -1,7 +1,7 @@
 # Campaign — Cyber Monday: 35% off ends tonight (BFCM)
 Review link: fluid-email-marketing-agent-production.up.railway.app/r/22wrvcglvrmNuuIvXB3MwWR8
 
-Status: draft · needs client approval · goes live Mon Nov 30, 2026
+Status: approved by Nick on 2026-11-30 (v2) · goes live Mon Nov 30, 2026
 Copy: copy/2026-11-28-to-12-04-campaigns.md (#4) · Guardrails: checked
 From: Meta Molecule · Subject: BFCM ends tonight at 11:59 p.m. CT · Preview: Order before 1 p.m. CT and it ships today, too.
 Send: Mon Nov 30, 8:00 a.m. CT · To: FC | Engaged 120 · Excluding: FC | Placed Order 7d
