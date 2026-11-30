@@ -17,6 +17,7 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-11-26 · Orders 90d: $129,820, 1,008 orders, AOV $128.79, median $81. First-order doorways: caramels, gift cards, knife sharpening, classes. Repeat 15.6%, median 18 days to 2nd order. Likely includes POS sales
 - 2026-11-26 · Specific maker + price subjects beat checklists 3–6× on RPR (Nov campaigns)
 - 2026-11-26 · Proposed sender persona: Lucy from Athens Cooks (or Courtney herself if she agrees). Founder notes from Courtney and Grady
+- 2026-11-30 · weekly report Nov 23–29: email $4,155 / 32 orders / 5 sends (campaigns $3,818, flows $337), store $24,016. Top: Pink House Alchemy ($1,530), Shun $275→$175 ($1,290, 10 orders). Engaged sends ~$0.35–0.41 RPR vs <$0.02 for full-list 15.6k blast (strategy/reports/2026-11-23-to-2026-11-29.md)
 - 2026-11-26 · Onboarding done: brand book v1 (draft, colours/fonts are placeholders), onboarding doc, month-1 plan (Nov 27–Dec 26), flow plan (Fix welcome/browse/cart/winback, Build site abandonment, Keep post-purchase)
 
 ## Open questions
