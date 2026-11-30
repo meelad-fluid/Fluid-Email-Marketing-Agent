@@ -39,11 +39,13 @@ TAGLINE: Done properly. Done legally. Done once.
 ## Pop-up
 
 **Step 1**
-- HEADLINE: Which protocol brought you here?
-- SUB: Tell us and we'll send the plain-English version: how it works, what it costs and who reviews it.
-- ANSWER 1: Semaglutide or Tirzepatide (`weight_loss`)
-- ANSWER 2: Sermorelin, BPC-157 or TB-500 (`performance`)
-- ANSWER 3: NAD+, Epitalon, MOTS-c or Semax (`longevity`)
+(2026-11-30, Gloria: answers by function)
+- HEADLINE: Get 15% off your first month of any protocol
+- QUESTION: What are you here for?
+- SUB: Pick one. We'll send your code and the protocols that fit.
+- ANSWER 1: Weight loss (`weight_loss`)
+- ANSWER 2: Performance (`performance`)
+- ANSWER 3: Longevity (`longevity`)
 - ANSWER 4: Not sure yet (`not_sure`)
 
 **Step 2**

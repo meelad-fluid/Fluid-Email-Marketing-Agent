@@ -32,10 +32,10 @@ _Prepared 2026-11-24 · Goes with the flow plan · Status: draft, nothing built 
 ## 3. Pop-up
 - **Tool:** to confirm. Customer.io stores the answer from any form tool that can pass attributes.
 - **Steps**
-  1. Question: "Which protocol brought you here?" (updated 2026-11-26)
-     - Semaglutide or Tirzepatide → `popup_answer` = `weight_loss`
-     - Sermorelin, BPC-157 or TB-500 → `popup_answer` = `performance`
-     - NAD+, Epitalon, MOTS-c or Semax → `popup_answer` = `longevity`
+  1. Question: "What are you here for?" under "Get 15% off your first month of any protocol" (updated 2026-11-30)
+     - Weight loss → `popup_answer` = `weight_loss`
+     - Performance → `popup_answer` = `performance`
+     - Longevity → `popup_answer` = `longevity`
      - Not sure yet → `popup_answer` = `not_sure`
   2. Email
   3. Phone, skippable, with the consent line → `sms_consent` = true
