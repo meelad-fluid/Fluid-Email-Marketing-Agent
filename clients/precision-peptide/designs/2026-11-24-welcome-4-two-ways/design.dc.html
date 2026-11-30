@@ -14,9 +14,10 @@ a{text-decoration:none;color:inherit}
 .kicker{font-size:15px;letter-spacing:2px;text-transform:uppercase;color:#2A2668;font-weight:700}
 .h1{margin-top:12px;font-size:36px;line-height:1.18;font-weight:500;color:#1A1838}
 .h1 em{font-style:italic;color:#A8774F}
-.big9{font-family:'Playfair Display',serif;font-size:120px;line-height:.9;color:#2A2668;font-weight:700}
+.big9{font-family:'Playfair Display',serif;font-size:96px;line-height:.9;color:#2A2668;font-weight:700}
 .sub{margin:14px auto 0;font-size:16px;line-height:1.55;color:#4A4760;max-width:470px}
-.top .btn{margin-top:20px}
+.top .btn{margin-top:16px}
+.top .sub{margin-top:14px}
 .remind{margin:20px auto 0;max-width:470px;border:2px dashed #D4A27F;border-radius:16px;background:#fff;padding:16px 18px}
 .remind .rl{font-size:15px;letter-spacing:1.5px;text-transform:uppercase;color:#2A2668;font-weight:700}
 .remind .rc{margin-top:6px;font-size:19px;color:#1A1838}
@@ -43,7 +44,13 @@ a{text-decoration:none;color:inherit}
 .pc .btn{font-size:13px;padding:10px 14px;margin-bottom:16px}
 .g3 .pc .img{height:150px}
 .g3 .nm{font-size:18px}
-.g3 .pr{font-size:14px}
+.g3 .prow{flex-wrap:wrap}
+.g3 .pc{flex:0 0 calc(50% - 6px)}
+.g3 .nm{font-size:20px}
+.pc .pr{font-size:16px}
+.pc .pr small{display:block;font-size:15px}
+.pc .was{font-size:15px;color:#6b6788}
+.g2 .was,.g3 .was{color:#c4c0dd}
 .vs{position:relative;background:#F7F3EE;color:#1A1838;padding:62px 40px 46px;text-align:center}
 .vs:before{content:"";position:absolute;left:0;right:0;top:-1px;height:40px;background:#2A2668;border-radius:0 0 50% 50%/0 0 100% 100%}
 .rx{display:inline-block;font-family:'Playfair Display',serif;font-size:84px;font-weight:700;line-height:1;color:#2A2668;border:3px solid #D4A27F;border-radius:22px;padding:6px 26px 14px;transform:rotate(-4deg);margin-top:14px}
@@ -72,6 +79,7 @@ a{text-decoration:none;color:inherit}
     <div class="rc"><b>15% off</b> your first month <span class="code">WELCOME15</span></div>
     <div class="rt">Works on any protocol. Ends 14 days after sign-up.</div>
   </div>
+  <p class="sub">Prescription peptide treatments, reviewed by a licensed US clinician. Pick one and save 15% on your first month.</p>
   <span class="btn">Use My 15% Off</span>
 </div></a>
 
@@ -86,9 +94,9 @@ a{text-decoration:none;color:inherit}
 <div class="grp g2">
   <span class="lbl">Performance</span>
   <div class="prow">
-    <a class="pc" href="https://www.precisionpeptidecompany.com/protocols/sermorelin#intake"><div class="img"><div class="v" style="background-image:url('https://www.precisionpeptidecompany.com/images/products/product-new-sermorelin.png')"></div></div><div class="nm">Sermorelin</div><div class="was">$199/month</div><div class="pr">$169.15 with 15% off</div><span class="btn">Get Started</span></a>
-    <a class="pc" href="https://www.precisionpeptidecompany.com/protocols/bpc-157#intake"><div class="img"><div class="v" style="background-image:url('https://www.precisionpeptidecompany.com/images/products/product-bpc-157.png')"></div></div><div class="nm">BPC-157</div><div class="was">$139/month</div><div class="pr">$118.15 with 15% off</div><span class="btn">Get Started</span></a>
-    <a class="pc" href="https://www.precisionpeptidecompany.com/protocols/tb-500#intake"><div class="img"><div class="v" style="background-image:url('https://www.precisionpeptidecompany.com/images/products/product-tb-500.png')"></div></div><div class="nm">TB-500</div><div class="was">$125/month</div><div class="pr">$106.25 with 15% off</div><span class="btn">Get Started</span></a>
+    <a class="pc" href="https://www.precisionpeptidecompany.com/protocols/sermorelin#intake"><div class="img"><div class="v" style="background-image:url('https://www.precisionpeptidecompany.com/images/products/product-new-sermorelin.png')"></div></div><div class="nm">Sermorelin</div><div class="was">$199/month</div><div class="pr">$169.15<small>with 15% off</small></div><span class="btn">Get Started</span></a>
+    <a class="pc" href="https://www.precisionpeptidecompany.com/protocols/bpc-157#intake"><div class="img"><div class="v" style="background-image:url('https://www.precisionpeptidecompany.com/images/products/product-bpc-157.png')"></div></div><div class="nm">BPC-157</div><div class="was">$139/month</div><div class="pr">$118.15<small>with 15% off</small></div><span class="btn">Get Started</span></a>
+    <a class="pc" href="https://www.precisionpeptidecompany.com/protocols/tb-500#intake"><div class="img"><div class="v" style="background-image:url('https://www.precisionpeptidecompany.com/images/products/product-tb-500.png')"></div></div><div class="nm">TB-500</div><div class="was">$125/month</div><div class="pr">$106.25<small>with 15% off</small></div><span class="btn">Get Started</span></a>
   </div>
 </div>
 
@@ -111,7 +119,7 @@ a{text-decoration:none;color:inherit}
 
 <a href="https://www.precisionpeptidecompany.com/protocols"><div class="banner">
   <h2>Still not sure?</h2>
-  <p>Start the eligibility check and a clinician recommends a protocol within 24 hours. Your 15% off with WELCOME15 still applies.</p>
+  <p>Start the eligibility check and a licensed clinician reviews it within 24 hours. Your 15% off with WELCOME15 still applies.</p>
   <span class="btn">Get Started</span>
 </div></a>
 

@@ -5,7 +5,9 @@ Copy: copy/welcome-flow.md (Email #4) · rewritten 2026-11-26
 Subject: All nine protocols, on one page · Preview: With the price next to every one
 From: Sarah from The Precision Peptide Company
 
-Layout: logo bar → type-led cream hero with a giant "9" → three colour-blocked group bands (sand / midnight / indigo) with tilted copper group pills and real vial cards with prices → curved edge into an oversized stamped "Rx" explainer → copper-texture "Still not sure?" banner → footer
+QC: passed
+
+Layout: logo bar → type-led cream hero with a giant "9" + dashed WELCOME15 reminder box → three colour-blocked group bands (sand / midnight / indigo) with tilted copper group pills and real vial cards with prices → curved edge into an oversized stamped "Rx" explainer → copper-texture "Still not sure?" banner → footer
 Style: colour-blocked catalogue, site's group labels as tilted pills, oversized numeral and Rx stamp
 
 Notes
