@@ -9,7 +9,7 @@ a{text-decoration:none;color:inherit}
 /* HERO */
 .hero{display:block;position:relative;height:720px;background:#1c1714 url('asset:brand/assets/generated/2026-12-01-reviews-fork-twirl-parm.jpg') 62% center/auto 720px no-repeat}
 .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,15,12,.94) 0%,rgba(20,15,12,.82) 48%,rgba(20,15,12,.15) 78%,rgba(20,15,12,0) 100%)}
-.hero .in{position:absolute;left:40px;top:34px;width:340px;color:#FAF5EA}
+.hero .in{position:absolute;left:40px;top:34px;width:320px;color:#FAF5EA}
 .logo{font-family:'Pinyon Script',cursive;font-size:44px;line-height:1.1;color:#FAF5EA}
 .gold{width:60px;height:2px;background:#C9A04A;margin:14px 0 44px}
 .script{font-family:'Pinyon Script',cursive;font-size:50px;line-height:1;color:#C9A04A;white-space:nowrap}
@@ -20,11 +20,13 @@ a{text-decoration:none;color:inherit}
 .btn{display:inline-block;background:#C8202E;color:#fff;font-weight:900;font-size:19px;padding:17px 36px;border-radius:6px;margin-top:22px}
 
 /* REVIEWS */
-.rv{display:block;position:relative;background:#FAF5EA;padding-bottom:40px}
-.rv .ph{display:block;width:600px;height:420px;object-fit:cover}
-.card{position:relative;width:420px;margin:-110px 0 0;background:#FFFFFF;border-radius:18px;padding:24px 28px 26px;box-shadow:0 16px 36px rgba(43,36,32,.22)}
-.rv.l .card{margin-left:36px}
-.rv.r .card{margin-left:144px}
+.rv{display:block;position:relative;background:#FAF5EA;padding:28px 24px 40px}
+.rv .box{background:#FFFFFF;border-radius:18px;padding:16px;box-shadow:0 10px 26px rgba(43,36,32,.14)}
+.rv .ph{display:block;width:100%;height:auto;border-radius:10px}
+.rv.dk .box{background:#FAF5EA;box-shadow:none}
+.card{position:relative;width:420px;margin:18px 0 0;background:#FFFFFF;border-radius:18px;padding:24px 28px 26px;box-shadow:0 16px 36px rgba(43,36,32,.22)}
+.rv.l .card{margin-left:12px}
+.rv.r .card{margin-left:120px}
 .card .doubt{font-size:15px;letter-spacing:1px !important;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:#C8202E}
 .card .st{color:#C9A04A;font-size:20px;letter-spacing:3px;margin-top:8px}
 .card .q{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-style:italic;font-size:23px;line-height:1.35;margin-top:8px}
@@ -58,7 +60,7 @@ a{text-decoration:none;color:inherit}
     <div class="in">
       <div class="logo">Panacheeza</div>
       <div class="gold"></div>
-      <div class="h1">Gave Up Dairy?<br><span style="color:#C9A04A">Keep the Parmesan.</span></div>
+      <div class="h1">Gave Up Dairy?<br><span style="color:#C9A04A;font-size:40px;line-height:1.08;display:block;margin-top:8px">Don't Give Up<br>the Parmesan.</span></div>
       <div class="sub">Panacheeza is a dairy-free parmesan made from cashews. Here's what people who gave up dairy say about pasta night now.</div>
       <div class="stars">★★★★★</div>
       <div class="rate">4.9 stars from 500+ reviews</div>
@@ -68,7 +70,7 @@ a{text-decoration:none;color:inherit}
 
   <!-- REVIEW 1 -->
   <a class="rv l" href="https://www.panacheeza.com/products/panacheeza-original">
-    <img class="ph" src="asset:brand/assets/products/panacheeza-original/3.jpg" alt="Spaghetti and meatballs with Panacheeza">
+    <div class="box"><img class="ph" src="asset:brand/assets/products/panacheeza-original/3.jpg" alt="Spaghetti and meatballs with Panacheeza"></div>
     <div class="card">
       <div class="doubt">"Does it really taste like parm?"</div>
       <div class="st">★★★★★</div>
@@ -80,7 +82,7 @@ a{text-decoration:none;color:inherit}
 
   <!-- REVIEW 2 -->
   <a class="rv r dk" href="https://www.panacheeza.com/products/panacheeza-original">
-    <img class="ph" src="asset:brand/assets/generated/2026-12-01-reviews-family-table-shaker.jpg" alt="Passing the Panacheeza shaker at a holiday pasta dinner" style="object-position:30% center">
+    <div class="box"><img class="ph" src="asset:brand/assets/generated/2026-12-01-reviews-family-table-shaker.jpg" alt="Passing the Panacheeza shaker at a holiday pasta dinner"></div>
     <div class="card">
       <div class="doubt">"Will my family eat it?"</div>
       <div class="st">★★★★★</div>
@@ -92,7 +94,7 @@ a{text-decoration:none;color:inherit}
 
   <!-- REVIEW 3 -->
   <a class="rv l" href="https://www.panacheeza.com/products/panacheeza-original">
-    <img class="ph" src="asset:brand/assets/generated/2026-12-01-reviews-garlic-bread-holiday.jpg" alt="Garlic bread and Brussels sprouts with the Panacheeza shaker" style="object-position:center 60%">
+    <div class="box"><img class="ph" src="asset:brand/assets/generated/2026-12-01-reviews-garlic-bread-holiday.jpg" alt="Garlic bread and Brussels sprouts with the Panacheeza shaker"></div>
     <div class="card">
       <div class="doubt">"Is it worth it?"</div>
       <div class="st">★★★★★</div>
@@ -104,7 +106,7 @@ a{text-decoration:none;color:inherit}
 
   <!-- REVIEW 4 -->
   <a class="rv r dk" href="https://www.panacheeza.com/products/panacheeza-original">
-    <img class="ph" src="asset:brand/assets/products/panacheeza-original/1.jpg" alt="Panacheeza Original shaker" style="object-position:center 40%">
+    <div class="box"><img class="ph" src="asset:brand/assets/products/panacheeza-original/1.jpg" alt="Panacheeza Original shaker"></div>
     <div class="card">
       <div class="doubt">"Is it really that good?"</div>
       <div class="st">★★★★★</div>

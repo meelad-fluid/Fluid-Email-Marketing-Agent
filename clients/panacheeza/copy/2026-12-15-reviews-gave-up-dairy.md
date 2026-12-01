@@ -23,7 +23,7 @@ Offer: none
 ---
 
 ## HERO
-HEADLINE: Gave Up Dairy? Keep the Parmesan.
+HEADLINE: Gave Up Dairy? Don't Give Up the Parmesan.
 SUBHEADLINE: Panacheeza is a dairy-free parmesan made from cashews. Here's what people who gave up dairy say about pasta night now.
 PROOF: ★★★★★ 4.9 stars from 500+ reviews
 BUTTON: Try the Original

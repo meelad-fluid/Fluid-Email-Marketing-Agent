@@ -10,7 +10,7 @@ From: Panacheeza <hello@panacheeza.com>
 Audience: FC | Engaged 90
 Exclude: FC | Placed Order 14d
 
-Layout: full-bleed dark pasta-twirl hero with script "You gave up dairy." over Playfair caps "NOT PARMESAN." → 4 full-bleed food photos, each with a floating review card (doubt eyebrow, stars, quote, button) alternating left/right on cream and espresso → red "Just 5 Ingredients" block with an arched shaker frame and numbered list → espresso footer
+Layout: full-bleed dark pasta-twirl hero "Gave Up Dairy? Don't Give Up the Parmesan." → 4 food photos framed in padded rounded boxes (full image, no crop), each followed by a review card (doubt eyebrow, stars, quote, button) alternating left/right on cream and espresso → red "Just 5 Ingredients" block with an arched shaker frame and numbered list → espresso footer
 Style: editorial and photo-led, floating white review cards over warm food photography, Pinyon script accents with uppercase Playfair
 
 Notes:
