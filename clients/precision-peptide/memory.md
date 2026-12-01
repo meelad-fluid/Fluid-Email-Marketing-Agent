@@ -96,6 +96,7 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-12-01 · store.precisionpep.co: Recovery Patch $375 (list $528), KPV $139, BPC $139, Ageless $69, Chill $99, Hair $59, Blue $59; free shipping; product pages /supplements/<handle>. Recovery Patch box image = Drive ALPHA 1gQpcKx3Ni3SeEbUcBflUsw7eEsHQr1i5.
 
 - 2026-12-01 · Gloria: liked the needle-free welcome; asked that the other #1 versions speak to their function above the fold and "not sure" be a general welcome → heroes now: v2 "Your weight loss protocol / 15% off your first month of weight loss support" (Semaglutide/Tirzepatide), v3 "Your performance protocol / ...performance support" (Sermorelin/BPC-157), v4 "Your longevity protocol / ...longevity support" (NAD+/Epitalon/MOTS-c/Semax), v1 "Welcome to Precision Pep Co / 15% off to start, whatever you choose" (protocols or the patch; code card covers both). Subs use "supports", no promised results. QC prefers product names over category words in headlines; kept the function per Gloria.
+- 2026-12-01 · Gloria comment on Welcome #1 v1 (not sure): "take out whatever you choose" → hero now "15% off / to start". QC also made: sub names Semaglutide, Sermorelin, NAD+ + Recovery Patch; coupon "off your first order" (matches the line beside it). QC still open only on "Precision Pep Co" naming/disclaimer (client rule wins; compliance.md needs the team update). Republished + resolved.
 
 ## Open questions
 - Which products are "portal-only"? (client: keep them out of emails)
