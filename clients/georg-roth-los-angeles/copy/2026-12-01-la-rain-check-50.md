@@ -1,10 +1,10 @@
-Talking to: the polished LA man (35-65) who dresses well at home and at the club, on a grey post-rain day on the coast when he's indoors looking out at the water.
-Idea: A Malibu rain check. The rain cancelled the plans, so Georg Roth gives him a rain check: a $50 gift card, shown as a quiet editorial moment, not a coupon.
+Talking to: the polished LA man (35-65) who dresses well at home and at the club, on a grey rainy day in Los Angeles when his plans got cancelled and he's indoors.
+Idea: Rainy day in Los Angeles. The rain cancelled the plans, so Georg Roth gives him a rain check: a $50 gift card, shown as a quiet editorial moment, not a coupon.
 
 Status: draft · needs approval · goes live Tue Dec 1, 2026
 
 - Campaign: LA Rain Check — $50 Gift Card
-- Subject: A Malibu rain check, from Georg Roth
+- Subject: Rainy day in Los Angeles
 - Preview: A $50 gift card for your next purchase when you order over $50 with RAINCHECK.
 - Sender: Georg Roth Los Angeles
 - Audience: FC | Engaged L180D (confirm)
@@ -12,18 +12,12 @@ Status: draft · needs approval · goes live Tue Dec 1, 2026
 - All shopping links + product image: https://georgrothlosangeles.com/collections/mens-tee-shirts-new/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core
 
 ## Hero
-Headline: A Malibu Rain Check
+Headline: Rainy day in Los Angeles
 Subline: A $50 gift card for your next purchase
 Line: Order over $50 with code RAINCHECK and we’ll email you a $50 gift card for your next purchase.
 Code box: RAINCHECK
 Button: Shop the Pima Long-Sleeve Crew
-IMAGE: man in the Chocolate TCLS-Core Pima long-sleeve crew, three-quarter profile, Malibu blufftop residence, Pacific through floor-to-ceiling glass, marine layer, post-rain light, travertine
-
-## Offer block
-RAIN CHECK · $50 gift card
-Place an order over $50 with code RAINCHECK and we'll email you a $50 gift card for your next purchase.
-Code: RAINCHECK
-Ends Tuesday, December 1 at 11:59 p.m. PT
+IMAGE: the real front-facing Chocolate Pima Long-Sleeve Crew photo from the website, as-is (TCLS-80532_Chocolate_1NP.png). Alt: Georg Roth Pima Long-Sleeve Crew in Chocolate
 
 ## Product
 The Pima Long-Sleeve Crew · Chocolate · $138
@@ -31,12 +25,18 @@ Cut from 100% Pima cotton with a tailored fit, it's soft enough to wear on its o
 Button: Shop the Pima Long-Sleeve Crew
 Fit tip: Trim fit. Between sizes? Go up one.
 
+## Offer block
+YOUR RAIN CHECK · $50 gift card for your next purchase
+Place an order over $50 with code RAINCHECK and we'll email you a $50 gift card for your next purchase.
+Code: RAINCHECK
+Ends Tuesday, December 1 at 11:59 p.m. PT
+
 ## Terms
 One $50 gift card per qualifying order. Offer ends Tuesday, December 1 at 11:59 p.m. PT. Complimentary U.S. shipping on orders over $150.
 
 ## SMS
-Georg Roth LA: A Malibu rain check. Order over $50 with code RAINCHECK and we'll email you a $50 gift card. Ends tonight 11:59 p.m. PT. [link]
+Georg Roth LA: Rainy day in Los Angeles. Order over $50 with code RAINCHECK and we'll email you a $50 gift card. Ends tonight 11:59 p.m. PT. [link]
 
 ## NOTES
-- v5 (Ed Mills): rewritten as a luxury Malibu editorial; sole product = $138 Core Pima Long-Sleeve Crew (Chocolate); rainy-day-at-home copy, tilted coupon and short-sleeve tile removed. Copy as supplied by Ed.
-- Chocolate photos aren't in the first images the listing returns; hero and product shot generated from the TCLS-Core listing photos, recolored Chocolate.
+- v5 (Ed Mills): rewritten as a luxury editorial; sole product = $138 Core Pima Long-Sleeve Crew (Chocolate); copy as supplied by Ed.
+- v7 (Ed Mills): headline + subject "Rainy day in Los Angeles"; every Malibu reference removed; generated scenic hero replaced by the real website product photo (Chocolate front), used once as the hero, product copy sits right under it.
