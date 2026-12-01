@@ -1,60 +1,81 @@
-# Precision Peptide: brand book (v2, draft, updated 2026-11-24)
+# Precision Peptide: brand book (v3, confirmed, updated 2026-12-01)
 
 > Generated from the brand book in Fluid's backend. Change it with save_brand_book, never by editing this file.
 
 - **Colors:**
-  - White #FFFFFF: Logo (white-only, for dark backgrounds); type on dark sections. Verified from logo-full-light.svg.
-  - Indigo #2A2668: Product label colour (vial packaging renders on the site). Accents, stamps, links.
-  - Midnight #1A1838: Deep indigo for dark sections and headings on light.
+  - White #FFFFFF: Logo (white-only, for dark backgrounds); type on dark sections.
+  - Indigo #2A2668: Product label colour. Accents, stamps, links.
+  - Midnight #1A1838: Dark sections and headings on light.
   - Ink #0B0A16: Footer and darkest backgrounds.
-  - Copper #D4A27F: Label type colour on packaging. Buttons (with Ink text), kickers, icons.
-  - Light Copper #E9C3A4: Accent type on dark: italic words, numbers, ticker values.
+  - Copper #D4A27F: Buttons (with Ink text), kickers, icons.
+  - Light Copper #E9C3A4: Accent type on dark.
   - Cream #F7F3EE: Light section background.
   - Slate Text #4A4760: Body copy on cream.
-  - Lavender Grey #9F9AC2: Small labels and secondary text on dark. Tints #24214A, #C9C5DD, #8D89A6 allowed for cards/footer text.
+  - Lavender Grey #9F9AC2: Small labels and secondary text on dark. Tints #24214A, #C9C5DD, #8D89A6 allowed.
 - **Fonts:**
   - headings: Playfair Display (Google Font), fallback Georgia, serif. STAND-IN until the CSEBPC design system PDF is shared. Editorial serif for headlines and italic accents.
   - body: Inter (Google Font), fallback Helvetica Neue, Arial, sans-serif. STAND-IN; close to the clean sans on the site and the vial labels.
-- **Buttons:** rounded, 10px radius, fill #D4A27F, text #14121F. **CTA casing: Title Case**. Site buttons: Get Started, Shop Now, View Protocols, Explore Protocols, Talk to Us, Subscribe (Title Case). Copper fill is our email choice from the packaging; confirm against the design system PDF.
+- **Buttons:** rounded, 10px radius, fill #D4A27F, text #14121F. **CTA casing: Title Case**. Site buttons: Get Started, Shop Now, View Protocols, Explore Protocols, Talk to Us (Title Case).
 - **Logos:**
-  - Full logo, light (white): Symbol (interlocking loop mark) + three-line wordmark 'The Precision Peptide Company', white. Dark backgrounds only. https://www.precisionpeptidecompany.com/images/logo/logo-full-light.svg; originals in their Drive 'BPC branding assets'.
+  - Full logo, light (white): Symbol + three-line wordmark, white. Dark backgrounds only. The only place the full company name may appear. Alt text: "Precision Pep Co". https://www.precisionpeptidecompany.com/images/logo/logo-full-light.svg
 - **Imagery:**
-  - Real product renders: indigo-label glass vials with indigo caps and copper type (semaglutide, tirzepatide, sermorelin, NAD+) on the site
-  - Dark, warm-lit still life: charcoal stone, copper/gold rim light
+  - Real product renders and the client's Drive product shots (vials, Recovery Patch box, oral bottles)
+  - Dark, warm-lit still life: charcoal stone, copper rim light
   - Clean pharmacy lab benches in low warm light
-  - Drive folder has vial alpha renders, Recovery Patch alphas, an Rx sizzle reel and product shots (request access)
-  - Trust badges: LegitScript seal, gold Made in the USA badge
-  - Never: injections in use, syringes, bodies, people, before/after, scales, gyms, mirrors, treatment rooms
+  - Trust badges: LegitScript seal, Made in the USA badge
+  - Never: injections in use, syringes, bodies, before/after, scales, gyms; never generated stand-in packaging
 - **Voice:**
-  - Thought leadership, trusting, safe (onboarding form)
-  - Plain English, direct, short declarative sentences (blog)
-  - Honest framing: 'what the research shows, and what it does not' (blog)
-  - Contrast headlines: X vs Y (blog)
-  - Site closing line: 'Done properly. Done legally. Done once.'
+  - The company speaking as "we": thought leadership, trusting, safe
+  - Plain US English, direct, short declarative sentences
+  - Honest framing: what we know, and what we don't
+  - Rx: confident and exact for people who know what they want
+  - Patches: calm and reassuring for beginners who hate needles
 - **Do:**
-  - Lead with legitimacy: publicly listed (CSE: BPC, OTCQB: PNGAF), licensed US clinicians, 503A pharmacy, LegitScript
-  - Use compound/product names, not effect categories
+  - Write the company name in text as "Precision Pep Co"; the full name only ever appears as the logo image
+  - Never use the word "peptide" anywhere in a send: subject, preview, body, image text, alt text, SMS
+  - Voice is the company ("we"): not a doctor, not the CEO or any person
+  - Use "supports"; talk about how it fits their routine and what customers say
+  - Publicly listed is a trust point: say "a publicly listed company"
+  - Footer: CSE: BPC | OTCQB: PNGAF directly under the logo in every email
+  - Cross-sell both lines: patches to Rx customers (store.precisionpep.co), Rx to patch and oral buyers (precisionpeptidecompany.com)
+  - Rx emails talk to people who know what they're after; hero = done properly (licensed US pharmacy, real clinicians, checked)
+  - Patch emails talk to nervous beginners who hate needles; hero = needle-free
+  - Patch facts: dissolvable microneedles, gone in 20 minutes, no syringes, no mixing, no fridge, great for travel; Recovery Patch = 2mg BPC per patch, 20mg per box of 10 (vials hold 5mg)
+  - Discounts up to 25% can be loud: subject lines, banners, big numbers
+  - US English
   - No em dashes in any copy (team note)
+  - Use compound/product names, not effect categories
 - **Don't:**
-  - No outcome or body claims of any kind
-  - No 'research use only' framing: products are sold for human use
+  - No guaranteed or promised results, especially on Rx (no "feel the difference")
+  - Never promote the stock: no share price, no investing talk, no "buy" angle
+  - Never knock needles or injections (they sell them too); never say the patch is as good as or better than an injection
+  - No countdowns, end dates or "expires" lines: codes don't expire
+  - No portal-only products in emails until the client says so
+  - No 'research use only' framing
   - No 'FDA approved', 'pharmaceutical grade', 'clinically proven', '100% pure'
   - Never imply compounded GLP-1 equals a branded drug
+  - No dosing or administration instructions
 - **Claims we can use:**
-  - Publicly listed: CSE: BPC | OTCQB: PNGAF
+  - A publicly listed company (CSE: BPC | OTCQB: PNGAF)
   - Prescribed by US-licensed clinicians after a clinical review
-  - Clinician review within 24 hours
-  - Ships from a 503A compounding pharmacy, discreetly packaged
-  - Independent third-party testing of every batch for purity and potency
+  - Clinician review typically within 24 hours
+  - Licensed US pharmacy, discreetly packaged
+  - Independent third-party testing
   - Retail products made to cGMP standards
   - Made in the USA
   - Exclusive MMA.INC partnership
+  - Patch: dissolvable microneedles, gone in 20 minutes, no syringes, no mixing, no fridge
+  - Recovery Patch: 2mg BPC per patch, 20mg per box of 10
 - **Never say:**
-  - Weight loss, appetite, metabolism, muscle, recovery, sleep, energy, skin, hair, gut, longevity outcomes
+  - Guaranteed outcomes of any kind
+  - Patch equal to or better than an injection
+  - Share price or investment talk
   - FDA approved / FDA registered as product approval
   - Generic or equivalent of a branded drug
   - Dosing or administration instructions
 - **Notes:**
-  - Claims, disclaimers and offers approved by Meelad (Fluid), Slack, 2026-11-24
+  - Client answers to Fluid's 7 questions, relayed by Meelad (Fluid) in Slack, 2026-12-01
+  - Codes are created by the client's devs: tell them which codes an email needs
+  - Everything goes through the client's approvals channel before it goes live
   - Fonts are stand-ins and colours come from the product packaging until the CSEBPC design system PDF is shared
-- **Sources:** precisionpeptidecompany.com (home, /protocols, /about, /faq, /blog) and its product renders, 2026-11-24 · Onboarding form PDF · Drive folder 'BPC branding assets' file list
+- **Sources:** precisionpeptidecompany.com and its product renders · Onboarding form PDF · Client answers to Fluid's 7 questions (Slack, 2026-12-01)

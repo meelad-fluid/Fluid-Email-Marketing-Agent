@@ -36,8 +36,8 @@ a{text-decoration:none;color:inherit}
 .next .dot{background:#1A1838;border:3px solid #D4A27F;color:#E9C3A4}
 .later .dot{background:#1A1838;border:3px solid #3b3772;color:#7d78a6}
 .stp b{display:block;margin-top:14px;font-size:15px;font-weight:700}
-.stp small{display:block;margin-top:4px;font-size:12px;letter-spacing:1.6px;font-weight:700;text-transform:uppercase}
-.done small{color:#D4A27F}.next small{color:#E9C3A4}.later small{color:#7d78a6}
+.stp small{display:block;margin-top:4px;font-size:15px;letter-spacing:1px;font-weight:700}
+.done small{color:#D4A27F}.next small{color:#E9C3A4}.later small{color:#E9C3A4}
 
 /* checkout block */
 .cart{margin:44px 30px 0;background:#F7F3EE;border-radius:24px;padding:26px 26px 26px;position:relative}
@@ -58,7 +58,7 @@ a{text-decoration:none;color:inherit}
 .ic{flex:1;background:rgba(247,243,238,.06);border:1px solid rgba(233,195,164,.28);border-radius:18px;padding:24px 14px 22px}
 .ic .c{width:58px;height:58px;margin:0 auto;border-radius:50%;border:1.6px solid #D4A27F;display:flex;align-items:center;justify-content:center}
 .ic b{display:block;margin-top:14px;font-family:'Playfair Display',serif;font-size:19px;font-weight:700}
-.ic p{margin-top:6px;font-size:13.5px;line-height:1.45;color:#C9C5DD}
+.ic p{margin-top:6px;font-size:15px;line-height:1.45;color:#C9C5DD}
 
 /* close */
 .close{margin:46px 0 0;position:relative;border-radius:40px 40px 0 0;background:linear-gradient(180deg,#2A2668 0%,#1A1838 100%);padding:46px 40px 48px;text-align:center;color:#fff;border-top:2px solid #D4A27F}
@@ -72,19 +72,17 @@ a{text-decoration:none;color:inherit}
 .foot .links{margin-top:12px;color:#c9c5dd}
 </style>
 
-<a href="https://www.precisionpeptidecompany.com"><div class="bar"><img src="https://www.precisionpeptidecompany.com/images/logo/logo-full-light.svg" alt="The Precision Peptide Company"></div></a>
+<a href="https://www.precisionpeptidecompany.com"><div class="bar"><img src="https://www.precisionpeptidecompany.com/images/logo/logo-full-light.svg" alt="Precision Pep Co"></div></a>
 
 <a href="{{event.checkout_url}}"><div class="hero"><div class="hero-in">
-  <div class="kick">Your checkout is saved</div>
-  <h1>You did the hard part. <em>Let a clinician take it.</em></h1>
+  <h1>Your checkout is saved. <em>Finish it and a clinician reviews it.</em></h1>
   <p class="sub">Your answers are saved. Submit them now and a US-licensed clinician typically reviews them within 24 hours. No insurance. No labwork. Free shipping.</p>
   <span class="btn">Finish My Checkout</span>
 </div>
-<div class="saved"><div><b>Saved</b>right where<br>you left it</div></div>
 </div></a>
 
 <a href="{{event.checkout_url}}"><div class="prog">
-  <h2 class="h2">One click from here <em>to a clinician.</em></h2>
+  <h2 class="h2">Submit your answers. <em>A clinician takes it from there.</em></h2>
   <div class="track">
     <div class="stp done"><div class="dot">✓</div><b>Your answers</b><small>Saved</small></div>
     <div class="stp next"><div class="dot">2</div><b>Clinician review</b><small>Typically 24h</small></div>
@@ -96,7 +94,7 @@ a{text-decoration:none;color:inherit}
   <span class="tab">In your checkout</span>
   <div class="row">
     <div class="ph"></div>
-    <div><div class="nm">What you get</div><div class="pr">Review by a US-licensed clinician<br>503A pharmacy fill, if prescribed<br>Supplies and step-by-step instructions<br>Free, discreet shipping</div><span class="q">ALL INCLUDED</span></div>
+    <div><div class="nm">What you get with your protocol</div><div class="pr" style="font-size:15px">Review by a US-licensed clinician<br>Licensed US pharmacy fill, if prescribed<br>Supplies and step-by-step instructions<br>Free, discreet shipping</div><span class="q">ALL INCLUDED</span></div>
   </div>
   <span class="btn btn--full">Finish My Checkout</span>
 </div></a>
@@ -106,7 +104,7 @@ a{text-decoration:none;color:inherit}
   <div class="icons">
     <div class="ic"><div class="c"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D4A27F" stroke-width="1.6"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M4 4l16 17"/></svg></div><b>No insurance</b><p>You don't need it to get started.</p></div>
     <div class="ic"><div class="c"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D4A27F" stroke-width="1.6"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/><path d="M4 4l16 17"/></svg></div><b>No labwork</b><p>None required to begin.</p></div>
-    <div class="ic"><div class="c"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D4A27F" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></div><b>Not a fit?</b><p>You're not charged for the medication.</p></div>
+    <div class="ic"><div class="c"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D4A27F" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></div><b>Not prescribed?</b><p>You don't pay for medication.</p></div>
   </div>
 </div></a>
 
@@ -119,10 +117,11 @@ a{text-decoration:none;color:inherit}
 </div>
 
 <div class="foot">
-  <img class="logo" src="https://www.precisionpeptidecompany.com/images/logo/logo-full-light.svg" alt="The Precision Peptide Company">
-  <div class="tag">Done properly. Done legally. Done once.</div>
-  <div>The Precision Peptide Company · CSE: BPC | OTCQB: PNGAF · [business address needed]</div>
-  <div style="margin-top:8px">Content on this site is for informational purposes only and does not constitute medical advice, diagnosis, or treatment. Individual results may vary. Prescription products may not be appropriate for all individuals. The products and services offered by The Precision Peptide Company require a prescription issued by a licensed US clinician following a clinical review. Compounded medications are not FDA-approved and have not been evaluated by the FDA for safety, effectiveness or quality. A prescription is required and all treatment is subject to clinician review.</div>
+  <img class="logo" src="https://www.precisionpeptidecompany.com/images/logo/logo-full-light.svg" alt="Precision Pep Co">
+  <div style="margin-top:8px;font-size:12px;letter-spacing:2px;font-weight:700;color:#E9C3A4">CSE: BPC | OTCQB: PNGAF</div>
+  <div class="tag">Licensed clinicians. A licensed US pharmacy. Done properly.</div>
+  <div>Precision Pep Co · A publicly listed company · 2219 Main St, Suite 399, Santa Monica, CA 90405</div>
+  <div style="margin-top:8px">Content on this site is for informational purposes only and does not constitute medical advice, diagnosis, or treatment. Individual results may vary. Prescription products may not be appropriate for all individuals. The products and services offered by Precision Pep Co require a prescription issued by a licensed US clinician following a clinical review. Compounded medications are not FDA-approved and have not been evaluated by the FDA for safety, effectiveness or quality. A prescription is required and all treatment is subject to clinician review.</div>
   <div class="links">Manage preferences | Unsubscribe</div>
 </div>
 </div>
