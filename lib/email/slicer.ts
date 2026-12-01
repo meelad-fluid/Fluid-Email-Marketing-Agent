@@ -13,6 +13,8 @@ export type Slice = { i: number; y0: number; y1: number; href?: string; alt: str
 export type QcLink = { href: string; slices: number[]; status: number | string; finalUrl?: string; ok: boolean; note?: string };
 export type SliceResult = { slices: Slice[]; footer: { bg: string; legal: string; logo?: string }; height: number; html: (urls: (string | string[])[], logoUrl?: string) => string; text: string; links: QcLink[]; warnings: string[]; qcPng: string; qcMd: string };
 
+/** Link marking a block the ESP fills in per person (viewed product, cart): it gets its own slice, which the push swaps for a live block. */
+export const DYNAMIC_HREF = "https://dynamic.fluid/";
 const MAX_SLICE = 900; // CSS px; a taller region is split into slices that share its link
 
 export { dcToHtml } from "./dc";
@@ -30,7 +32,7 @@ export async function sliceEmail(htmlFile: string, outDir: string, meta: { subje
       const root = document.body.firstElementChild as HTMLElement;
       const r0 = root.getBoundingClientRect();
       const rel = (r: DOMRect) => ({ top: r.top - r0.top, bottom: r.bottom - r0.top, left: r.left - r0.left, right: r.right - r0.left });
-      const links = [...root.querySelectorAll("a[href]")].map((a) => ({ href: (a as HTMLAnchorElement).getAttribute("href")!, text: (a as HTMLElement).innerText.trim(), ...rel(a.getBoundingClientRect()) }));
+      const links = [...root.querySelectorAll("a[href]")].map((a) => ({ href: (a as HTMLAnchorElement).getAttribute("href")!, text: ((a as HTMLElement).innerText ?? a.textContent ?? "").trim(), ...rel(a.getBoundingClientRect()) }));
       // Footer = the full-width block holding the unsubscribe link (or anything marked data-email-footer).
       let footer: HTMLElement | null = root.querySelector("[data-email-footer]");
       if (!footer) {
@@ -56,7 +58,7 @@ export async function sliceEmail(htmlFile: string, outDir: string, meta: { subje
       // Content regions: split the email into sections, and a section into its parts only when it holds
       // more than one destination (e.g. three product cards, each with its own button). A region with one
       // link takes that link everywhere; a region with no link gets the email's fallback link later.
-      const hrefsIn = (el: Element) => new Set([...el.querySelectorAll("a[href]")].filter((a) => !footer?.contains(a)).map((a) => a.getAttribute("href")!));
+      const hrefsIn = (el: Element) => new Set([...(el.matches("a[href]") ? [el] : []), ...el.querySelectorAll("a[href]")].filter((a) => !footer?.contains(a)).map((a) => a.getAttribute("href")!));
       const flowKids = (el: Element) => [...el.children].filter((c) => { const cs = getComputedStyle(c); const r = c.getBoundingClientRect(); return cs.position !== "absolute" && cs.position !== "fixed" && r.height > 0 && c.tagName !== "STYLE" && c.tagName !== "SCRIPT"; });
       const span = (el: Element) => { let t = Infinity, b = -Infinity; for (const x of [el, ...el.querySelectorAll("*")]) { const r = x.getBoundingClientRect(); if (!r.height) continue; t = Math.min(t, r.top); b = Math.max(b, r.bottom); } return { top: t - r0.top, bottom: b - r0.top }; };
       type Region = { top: number; bottom: number; href: string | null; label: string; conflict?: string[]; cols?: (string | null)[] };
@@ -76,7 +78,7 @@ export async function sliceEmail(htmlFile: string, outDir: string, meta: { subje
         }
         if (hs.size <= 1 || !kids.length || depth > 8) {
           const sp = span(el);
-          out.push({ ...sp, href: [...hs][0] ?? null, label: (el as HTMLElement).innerText.trim().split("\n")[0].slice(0, 60), conflict: hs.size > 1 ? [...hs] : undefined });
+          out.push({ ...sp, href: [...hs][0] ?? null, label: ((el as HTMLElement).innerText ?? el.textContent ?? "").trim().split("\n")[0].slice(0, 60), conflict: hs.size > 1 ? [...hs] : undefined });
           return;
         }
         for (const k of kids) walk(k, depth + 1);
@@ -87,9 +89,13 @@ export async function sliceEmail(htmlFile: string, outDir: string, meta: { subje
     const shot = await page.locator("body > *:first-child").screenshot({ type: "png" });
     const H = Math.round(info.footerTop ?? info.height);
 
-    // Fallback link for regions with no button: the email's main call to action (first link), else the homepage.
+    // Fallback link for regions with no button of their own.
     const contentLinks = info.links.filter((l) => l.top < H && l.href && l.href !== "#");
-    const fallback = contentLinks[0]?.href ?? (contentLinks[0] ? new URL(contentLinks[0].href).origin + "/" : undefined);
+    // The main call to action = the link used most often (text links only, so a linked logo doesn't win), first on ties.
+    const counts = new Map<string, number>();
+    for (const l of contentLinks.filter((l) => l.text)) counts.set(l.href, (counts.get(l.href) ?? 0) + 1);
+    const main = [...counts].sort((a, b) => b[1] - a[1])[0]?.[0];
+    const fallback = main ?? contentLinks[0]?.href;
     if (!fallback) warnings.push("The email has no links at all; slices are unlinked.");
 
     // Regions in order; neighbours with the same destination merge into one slice; gaps are split between them.
@@ -99,9 +105,10 @@ export async function sliceEmail(htmlFile: string, outDir: string, meta: { subje
     const merged: typeof regs = [];
     for (const r of regs) {
       const last = merged[merged.length - 1];
-      // Merge into the previous slice when it's the same destination and neither side has its own button,
+      // Merge into the previous slice when it goes to the same destination,
       // or when the regions overlap (an element breaking out of its card).
-      if (last && !last.cols && !r.cols && ((last.href === r.href && !(last.own && r.own)) || r.top < last.bottom - 4)) { last.bottom = Math.max(last.bottom, r.bottom); last.own = last.own || r.own; if (r.own) last.href = r.href; continue; }
+      const dyn = (h?: string) => !!h?.startsWith(DYNAMIC_HREF);
+      if (last && !last.cols && !r.cols && (dyn(last.href) || dyn(r.href) ? last.href === r.href : last.href === r.href || r.top < last.bottom - 4)) { last.bottom = Math.max(last.bottom, r.bottom); last.own = last.own || r.own; if (r.own) last.href = r.href; continue; }
       merged.push({ ...r });
     }
     const raw: { y0: number; y1: number; href?: string; cols?: (string | undefined)[] }[] = [];
@@ -144,6 +151,8 @@ export async function sliceEmail(htmlFile: string, outDir: string, meta: { subje
     for (const s of slices) for (const h of s.cols ? s.cols.map((c) => c.href) : [s.href]) if (h) (byHref.get(h) ?? byHref.set(h, []).get(h)!).push(s.i);
     const links: QcLink[] = [];
     for (const [href, idx] of byHref) {
+      if (href.startsWith(DYNAMIC_HREF)) { links.push({ href, slices: idx, status: "dynamic block", ok: true }); continue; }
+      if (/^mailto:/.test(href)) { links.push({ href, slices: idx, status: "email link", ok: true }); continue; }
       if (!/^https?:/.test(href)) { links.push({ href, slices: idx, status: "not a web link", ok: false }); continue; }
       try {
         const r = await fetch(href, { redirect: "follow", headers: { "user-agent": "Mozilla/5.0 (Fluid QC)" } });

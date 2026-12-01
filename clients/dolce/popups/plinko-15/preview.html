@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dolce · 15% off Plinko pop-up (preview)</title>
+<style>
+@font-face{font-family:'Bigola Display';src:url('../../brand/fonts/BigolaDisplay.woff');font-display:swap}
+@font-face{font-family:'Karl';src:url('../../brand/fonts/Karl.woff');font-display:swap}
+:root{--orange:#E03400;--ink:#1D1D1D;--cream:#F9F8F4;--peach:#FBE8DF;--matcha:#E4EACF;--muted:#6b6b6b}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:#ecebe6;color:var(--ink);font:16px/1.45 'Karl','Manrope',-apple-system,Helvetica,Arial,sans-serif;display:flex;flex-direction:column;align-items:center;padding:28px 12px 60px}
+.label{font-size:13px;color:var(--muted);margin:0 0 14px;text-align:center}
+.phone{width:375px;max-width:100%;height:740px;border-radius:44px;background:#111;padding:11px;position:relative}
+.screen{position:relative;width:100%;height:100%;border-radius:34px;overflow:hidden;background:var(--cream)}
+.site{position:absolute;inset:0;padding:54px 18px;filter:blur(2px);opacity:.6}
+.site img{height:26px;display:block;margin:0 auto 22px}
+.site i{display:block;background:rgba(0,0,0,.1);border-radius:10px;margin-bottom:12px}
+.shade{position:absolute;inset:0;background:rgba(29,29,29,.45)}
+.pop{position:absolute;left:14px;right:14px;top:50%;transform:translateY(-50%);background:var(--cream);border-radius:20px;padding:22px 18px 18px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.x{position:absolute;top:8px;right:12px;font-size:22px;line-height:1;color:#888;cursor:pointer;background:none;border:0;padding:6px}
+.logo{height:22px;display:block;margin:0 auto 10px}
+h3{font-family:'Bigola Display',Georgia,serif;font-weight:400;font-size:31px;line-height:1.05;margin:0 0 8px}
+.sm{font-size:16px;color:#444;margin:0 0 14px}
+.fine{font-size:11.5px;line-height:1.35;color:#777;margin:10px 0 0}
+input{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #d6d2c8;border-radius:8px;margin-bottom:10px;background:#fff}
+.btn{width:100%;font:inherit;font-weight:700;font-size:17px;border:0;border-radius:8px;padding:14px;background:var(--orange);color:#fff;cursor:pointer;min-height:50px}
+.btn:disabled{opacity:.6}
+.ghost{background:transparent;color:#666;font-weight:500;font-size:15px;min-height:36px;padding:8px}
+.choice{display:block;width:100%;font:inherit;font-size:17px;font-weight:600;border:1.5px solid var(--ink);border-radius:8px;padding:13px;margin-bottom:9px;background:#fff;cursor:pointer}
+.choice:hover{background:var(--peach);border-color:var(--orange)}
+.code{display:inline-block;border:2px dashed var(--orange);border-radius:8px;padding:9px 20px;font-weight:800;font-size:22px;letter-spacing:.1em;margin:2px 0 14px;background:#fff}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:12px}.dots b{width:7px;height:7px;border-radius:50%;background:#d8d4ca}.dots b.on{background:var(--orange)}
+.bowl{width:92px;display:block;margin:-6px auto 4px}
+/* board */
+.board{position:relative;height:262px;margin:4px 0 12px;border-radius:12px;background:var(--matcha);overflow:hidden}
+.peg{position:absolute;width:8px;height:8px;border-radius:50%;background:#3F5A17;opacity:.55;transform:translate(-50%,-50%)}
+.ball{position:absolute;width:18px;height:18px;border-radius:50%;background:var(--orange);box-shadow:0 2px 6px rgba(0,0,0,.3);transform:translate(-50%,-50%);transition:left .16s ease-in,top .16s ease-in;z-index:2}
+.buckets{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);gap:3px;padding:0 3px 3px}
+.bucket{background:#fff;border-radius:0 0 8px 8px;border-top:3px solid var(--orange);font-size:12px;font-weight:800;line-height:1.05;padding:6px 2px;min-height:42px;display:flex;align-items:center;justify-content:center}
+.bucket.win{background:var(--orange);color:#fff}
+.tab{position:absolute;left:14px;bottom:18px;background:var(--orange);color:#fff;font-weight:700;font-size:15px;border:0;border-radius:8px;padding:11px 16px;cursor:pointer;display:none;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+</style>
+</head>
+<body>
+<p class="label">Preview only. Nothing here is sent anywhere. Tap through every step, or close it to see the teaser tab.</p>
+<div class="phone"><div class="screen">
+  <div class="site"><img src="../../brand/assets/logo-dark.png" alt=""><i style="height:220px"></i><i style="height:18px;width:80%"></i><i style="height:18px;width:55%"></i><i style="height:120px;margin-top:20px"></i></div>
+  <div class="shade" id="shade"></div>
+  <div class="pop" id="pop"></div>
+  <button class="tab" id="tab">Get 15% Off</button>
+</div></div>
+<script>
+const $ = (id) => document.getElementById(id);
+const pop = $("pop"), LOGO = '<img class="logo" src="../../brand/assets/logo-dark.png" alt="Dolce Superfoods">';
+const X = '<button class="x" aria-label="Close">×</button>';
+const dots = (k) => '<div class="dots">' + [0,1,2,3].map((i) => '<b class="' + (i === k ? "on" : "") + '"></b>').join("") + "</div>";
+const close = () => { pop.style.display = "none"; $("shade").style.display = "none"; $("tab").style.display = "block"; };
+$("tab").onclick = () => { pop.style.display = ""; $("shade").style.display = ""; $("tab").style.display = "none"; };
+const wire = () => pop.querySelectorAll(".x").forEach((x) => x.onclick = close);
+
+// Step 0: the game. All five buckets are 15% off, so every drop wins the same real offer.
+function game() {
+  const B = Array(5).fill("15% OFF");
+  pop.innerHTML = X + LOGO + '<h3>Drop the ball<br>for 15% off</h3><p class="sm">Every slot wins. It takes two seconds.</p><div class="board" id="pb"><div class="ball" id="ball"></div><div class="buckets">' + B.map((b) => '<div class="bucket">' + b + "</div>").join("") + '</div></div><button class="btn" id="drop">Drop The Ball</button>';
+  wire();
+  const board = $("pb"), W = board.clientWidth, ROWS = 8, top0 = 16, gap = 23, xAt = (c) => (c + 0.5) * (W / 5);
+  for (let r = 0; r < ROWS; r++) for (let k = 0; k < (r % 2 ? 9 : 10); k++) { const p = document.createElement("div"); p.className = "peg"; p.style.left = ((k + (r % 2 ? 1 : 0.5)) * W / 10) + "px"; p.style.top = (top0 + 14 + r * gap) + "px"; board.appendChild(p); }
+  const ball = $("ball"); let c = 2; ball.style.left = xAt(c) + "px"; ball.style.top = top0 + "px";
+  $("drop").onclick = () => {
+    $("drop").disabled = true; let r = 0;
+    const tick = () => {
+      if (r < ROWS) { c = Math.min(4, Math.max(0, c + (Math.random() < 0.5 ? -0.5 : 0.5))); ball.style.left = xAt(c) + "px"; ball.style.top = (top0 + 14 + r * gap) + "px"; r++; return setTimeout(tick, 170); }
+      const b = Math.round(c); ball.style.left = xAt(b) + "px"; ball.style.top = (board.clientHeight - 30) + "px";
+      board.querySelectorAll(".bucket")[b].classList.add("win");
+      setTimeout(() => step(1), 900);
+    };
+    tick();
+  };
+}
+
+function step(k) {
+  if (k === 1) pop.innerHTML = X + '<img class="bowl" src="../../brand/assets/bowls/bulk-organic-matcha.png" alt=""><h3>You won 15% off!</h3><p class="sm">Where should we send your code?</p><input type="email" placeholder="Email address" aria-label="Email"><button class="btn">Claim My 15% Off</button><p class="fine">For your first order of one-time purchases.</p>' + dots(0);
+  if (k === 2) pop.innerHTML = X + '<h3>What are you stocking up on?</h3><p class="sm">Tap one so we send you the right tips.</p>' + ["Matcha", "Cacao and baking", "Smoothie boosts"].map((o) => '<button class="choice">' + o + "</button>").join("") + dots(1);
+  if (k === 3) pop.innerHTML = X + '<h3>Want it texted to you too?</h3><p class="sm">Restock reminders and first dibs on sales. A few texts a month.</p><input type="tel" placeholder="Phone number" aria-label="Phone"><button class="btn">Yes, Text Me</button><button class="btn ghost">No thanks, email is fine</button><p class="fine">By tapping Yes, Text Me you agree to get recurring automated marketing texts from Dolce Superfoods at this number. Consent is not a condition of purchase. Msg and data rates may apply. Reply STOP to cancel.</p>' + dots(2);
+  if (k === 4) pop.innerHTML = '<img class="bowl" src="../../brand/assets/bowls/bulk-organic-matcha.png" alt=""><h3>You\'re in.</h3><p class="sm">Here\'s your 15% off code. It\'s in your inbox too.</p><div class="code">DOLCE15</div><button class="btn">Start Shopping</button><button class="btn ghost" id="again">Play again</button>' + dots(3);
+  wire();
+  if (k === 1) pop.querySelector(".btn").onclick = () => step(2);
+  if (k === 2) pop.querySelectorAll(".choice").forEach((b) => b.onclick = () => step(3));
+  if (k === 3) pop.querySelectorAll(".btn").forEach((b) => b.onclick = () => step(4));
+  if (k === 4) $("again").onclick = game;
+}
+game();
+</script>
+</body>
+</html>
