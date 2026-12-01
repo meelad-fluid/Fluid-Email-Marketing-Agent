@@ -7,4 +7,4 @@ SEND: Mon Nov 30, 8:00 a.m. CT
 SEGMENTS: FC | Engaged 120
 EXCLUDE: FC | Placed Order 7d
 SUBJECT (pick): BFCM ends tonight at 11:59 p.m. CT
-PREVIEW (pick): Order before 1 p.m. CT and it ships today, too.
+PREVIEW (pick): Last day savings: 35% off your whole order with BFCM.
