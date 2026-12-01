@@ -1,7 +1,10 @@
 Talking to: the polished LA man (35-65) who dresses well at home and at the club, on a grey rainy day in Los Angeles when his plans got cancelled and he's indoors.
 Idea: Rainy day in Los Angeles. The rain cancelled the plans, so Georg Roth gives him a rain check: a $50 gift card, shown as a quiet editorial moment, not a coupon.
 
-Status: draft · needs approval · goes live Tue Dec 1, 2026
+Status: approved by Ed Mills on 2026-12-01 · goes live Tue Dec 1, 2026
+
+SUBJECT (pick): Rainy day in Los Angeles
+PREVIEW (pick): A $50 gift card for your next purchase when you order over $50 with RAINCHECK.
 
 - Campaign: LA Rain Check — $50 Gift Card
 - Subject: Rainy day in Los Angeles
