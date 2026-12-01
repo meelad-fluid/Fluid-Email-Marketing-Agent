@@ -2,9 +2,10 @@
 Review link: fluid-email-marketing-agent-production.up.railway.app/r/_u1xyrS2HkPfSFQWH3k0_mtx
 
 Status: draft · needs approval · goes live Tue Dec 1, 2026
-QC: passed
+QC: published with 1 open (the "A Malibu Rain Check from Georg Roth" subline is flagged as clever; kept because Ed asked for that line)
 
 - Copy: copy/2026-12-01-la-rain-check-50.md
-- Offer: order over $50 with code RAINCHECK, get a $50 gift card for a future order. Ends TONIGHT Tue Dec 1, 11:59 PM PT (Meelad). RAINCHECK not yet created in Shopify; gift card delivery and expiry to confirm.
-- Layout: white logo bar → navy headline band fading into a full-bleed photo of a man indoors in a warm lamp-lit LA living room (pearl grey Pima LS crew, coffee mug) looking out a rainy window, tilted $50 rain-check ticket (code RAINCHECK, ends tonight) + button in the right column → stone "How your rain check works" 3 numbered cards → white arch-masked 2-up Pima cards (LS crew, crew tee) + fit tip → navy close "ends TONIGHT" with button, fine print, footer
-- Style: warm inside / rainy outside LA home scene under a navy headline band, cream ticket-stub device floating on it, navy and stone below
+- Offer: order over $50 with code RAINCHECK, $50 gift card emailed for the next purchase. One per qualifying order. Ends Tue Dec 1, 11:59 p.m. PT. RAINCHECK not yet created in Shopify.
+- Links: all shopping links + product image → /collections/mens-tee-shirts-new/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core
+- Layout: stone/ivory intro (wordmark, "Spend $50, Get $50" kicker, serif "Get a $50 Gift Card", Malibu rain-check subline, RAINCHECK box, black button) → full-bleed Malibu blufftop editorial (man in Chocolate Pima LS crew, Pacific through glass) → white offer card overlapping the photo ($50, code, deadline) → sole product: Chocolate LS crew on travertine, copy, button, fit tip → black close with terms + footer
+- Style: quiet-luxury Malibu editorial, ivory/stone with refined serif type, one overlapping white offer card, black square buttons
