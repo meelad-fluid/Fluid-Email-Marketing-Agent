@@ -1,14 +1,14 @@
-# Site Abandonment Email #1 — How to tell us apart (2 hours after site visit)
+# Site Abandonment Email #1 — What You Can Actually Check (2 hours after site visit)
 Review link: fluid-email-marketing-agent-production.up.railway.app/r/u0T3mEgm_r0vD7Fi1mkeVPBt
 Status: draft · needs approval · goes live when the Site Abandonment flow is built in Customer.io
-Copy: copy/abandonment-flows.md (Site abandonment, Email #1)
-Subject: Comparing a few sites? · Preview: Here's what you can actually check
+Subject: Shopping around? Here's what you can actually check · Preview: Six questions to ask any company, with our answer beside each
 From: Precision Pep Co
-2026-12-01: per the flow strategy, no discount. Hero = "Comparing a few sites?" eyebrow → "Here's how to tell us apart" → Explore Protocols. QC open only on Precision Pep Co naming in the disclaimer (client rule).
+2026-12-01: rebuilt line by line from Gloria's site abandonment strategy (pasted in Slack). Six-question checklist (clinician, 503A, public listing, LegitScript, published prices, HIPAA intake), WELCOME10 one-line reminder (hero + close), button "See the protocols" → https://precisionpep.co/protocols. No competitor named, no new code.
+QC: published with open items: Precision Pep Co in the disclaimer/footer (client rule), headline kept as the strategy's topic.
 
-Layout: full-bleed dark hero (lone indigo vial apart from a row of plain vials, serif headline, copper button, tilted ticker card) → three overlapping browser tabs graphic → indigo "what you can check" speech bubbles with check badges (curved edges) → two photo cards "the protocol, the prescriber, the pharmacy" with italic numerals (updated 2026-11-26: no retail) → question card → footer
-Style: moody midnight editorial, speech-bubble proof on indigo, curved section edges
+Layout: full-bleed dark hero (lone vial, serif headline, copper button, WELCOME10 line) → indigo numbered checklist card, question left / our answer right / copper check → curved edge into cream close with button + dashed WELCOME10 box → footer
+Style: moody midnight editorial with a numbered checklist card on indigo
 
 Notes
-- WELCOME10 mention for pop-up sign-ups is a Liquid line the builder adds (`{% if customer.popup_answer %}`), not in the design
-- Closing card links to /faq; "reply" works from the sender address
+- LegitScript row links to the LegitScript checker for precisionpeptidecompany.com; swap for their exact verification URL if they have one
+- Listing row links to thecse.com

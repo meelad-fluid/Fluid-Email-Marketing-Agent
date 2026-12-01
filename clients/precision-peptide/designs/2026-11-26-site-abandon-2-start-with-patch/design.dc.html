@@ -5,105 +5,118 @@
 body{background:#e9e5df;font-family:Inter,Arial,sans-serif}
 .email{width:600px;margin:0 auto;background:#F7F3EE;overflow:hidden}
 a{text-decoration:none;color:inherit}
-.btn{display:inline-block;background:#D4A27F;color:#14121F;font-weight:700;font-size:16px;padding:17px 44px;border-radius:10px}
+.btn{display:inline-block;background:#D4A27F;color:#14121F;font-weight:700;font-size:16px;padding:17px 40px;border-radius:10px}
 .btn--dark{background:#1A1838;color:#F7F3EE}
+.btn--line{background:transparent;border:2px solid #1A1838;color:#1A1838;padding:15px 34px}
 .serif{font-family:'Playfair Display',Georgia,serif}
 
 .bar{background:#1A1838;text-align:center;padding:18px 0}
 .bar img{height:40px}
-.top{position:relative;padding:38px 40px 0;text-align:center}
-.top h1{font-size:35px;line-height:1.18;font-weight:500;color:#1A1838}
-.top h1 em{color:#A8774F}
-.top h1 s{text-decoration-color:#D4A27F;text-decoration-thickness:3px;color:#9F9AC2}
-.top .sub{margin:14px auto 0;max-width:450px;font-size:16px;line-height:1.55;color:#4A4760}
-.top .btn{margin-top:18px}
+.top{position:relative;padding:36px 40px 0;text-align:center}
 .top .eyebrow{font-size:15px;letter-spacing:2.5px;font-weight:700;text-transform:uppercase;color:#A8774F}
-.top h1.big{margin-top:8px;font-size:40px;line-height:1.12;font-weight:700}
-.top h1.big em{display:block;font-weight:500}
-.top .code{display:inline-block;margin:18px 10px 0 0;border:2px dashed #D4A27F;border-radius:10px;padding:13px 24px;font-size:16px;color:#1A1838;letter-spacing:1px;vertical-align:top}
-.top .code b{font-size:20px;letter-spacing:2px;color:#A8774F;margin-left:6px}
-.pc .was{font-size:15px;color:#9F9AC2;padding-bottom:2px}
-.pc .was s{text-decoration-color:#D4A27F}
-.arch{position:relative;margin:34px auto 0;width:520px;height:440px;border-radius:260px 260px 26px 26px;overflow:hidden;background:radial-gradient(circle at 50% 60%,#5a5296 0%,#2a2668 45%,#141228 85%);box-shadow:0 18px 36px rgba(26,24,56,.2)}
-.arch .v{position:absolute;bottom:30px;width:200px;height:300px;background-repeat:no-repeat;background-position:center;background-size:auto 150%}
-.arch .v1{left:40px;bottom:50px;transform:rotate(-6deg)}
-.arch .v2{left:160px;height:340px;z-index:2}
-.arch .v3{right:40px;bottom:50px;transform:rotate(6deg)}
-.tagp{position:absolute;z-index:3;background:#F7F3EE;color:#1A1838;border-radius:12px;padding:8px 12px;font-size:12px;font-weight:700;box-shadow:0 8px 18px rgba(0,0,0,.3)}
-.tagp b{display:block;font-family:'Playfair Display',serif;font-size:16px}
+.top h1{margin-top:8px;font-size:40px;line-height:1.12;font-weight:700;color:#1A1838}
+.top h1 em{display:block;font-weight:500;color:#A8774F}
+.top .sub{margin:14px auto 0;max-width:460px;font-size:16px;line-height:1.55;color:#4A4760}
+.pills{margin-top:16px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.pills span{background:#EDE7DF;color:#1A1838;border-radius:30px;padding:8px 14px;font-size:15px;font-weight:600}
+.top .btns{margin-top:20px}
+.top .btns .btn{margin:0 5px}
+.arch{position:relative;margin:30px auto 0;width:520px;height:300px;border-radius:260px 260px 0 0;overflow:hidden;background:radial-gradient(circle at 50% 70%,#5a5296 0%,#2a2668 45%,#1A1838 85%)}
+.arch .v{position:absolute;bottom:-10px;width:200px;height:280px;background-repeat:no-repeat;background-position:center;background-size:auto 150%}
+.arch .v1{left:40px;transform:rotate(-6deg)}
+.arch .v2{left:160px;height:310px;z-index:2}
+.arch .v3{right:40px;transform:rotate(6deg)}
 
-.best{position:relative;margin-top:44px;background:#1A1838;padding:76px 26px 50px;text-align:center}
-.best:before{content:"";position:absolute;left:0;right:0;top:-1px;height:46px;background:#F7F3EE;border-radius:0 0 50% 50%/0 0 100% 100%}
-.best h2{position:relative;font-family:'Playfair Display',serif;font-size:32px;font-weight:500;color:#F7F3EE;margin-bottom:30px}
-.best h2 em{color:#E9C3A4}
-.grid{display:flex;gap:12px;align-items:flex-end}
-.pc{flex:1;border-radius:20px;background:#24214A;padding:0 0 20px;position:relative;overflow:hidden}
-.pc .img{height:200px;background:radial-gradient(circle at 50% 55%,#5a5296 0%,#2a2668 50%,#1d1a40 85%)}
-.pc .vv{width:100%;height:100%;background-repeat:no-repeat;background-position:center 55%;background-size:auto 140%}
-.pc.feat{transform:translateY(-14px)}
-.pc.feat .img{height:230px}
-.pc .nm{font-family:'Playfair Display',serif;font-size:21px;color:#F7F3EE;padding:12px 6px 2px}
-.pc .pr{font-size:16px;color:#E9C3A4;font-weight:700;padding-bottom:12px}
-.pc .btn{font-size:14px;padding:12px 20px}
+.menu{background:#1A1838;padding:40px 26px 46px;color:#F7F3EE;text-align:center}
+.menu h2{font-family:'Playfair Display',serif;font-size:31px;font-weight:500}
+.menu h2 em{color:#E9C3A4}
+.menu .lead{margin-top:8px;font-size:16px;color:#CFCBE0}
+.grp{margin-top:22px;background:#F7F3EE;border-radius:20px;padding:6px 20px 8px;text-align:left;color:#1A1838}
+.grp .gh{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0 8px;border-bottom:2px solid #1A1838}
+.grp .gh b{font-family:'Playfair Display',serif;font-size:22px}
+.grp .gh span{font-size:15px;color:#A8774F;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.pr{display:flex;align-items:center;padding:13px 0;border-bottom:1px dashed #D9CFC3;font-size:16px}
+.pr:last-child{border-bottom:0}
+.pr .nm{flex:1;font-weight:700}
+.pr .fm{flex:0 0 120px;color:#6A6680;font-size:15px}
+.pr .pz{flex:0 0 160px;text-align:right;color:#1A1838}
+.pr .pz small{font-size:15px;color:#6A6680}
+.pr .pz b{font-size:17px}
+.grp.patch{background:#F1E4D8}
 
-.steps{position:relative;background:#F7F3EE;padding:70px 30px 46px;text-align:center}
-.steps{padding-top:46px}
-.steps h2{position:relative;font-family:'Playfair Display',serif;font-size:29px;font-weight:500;color:#1A1838}
-.srow{display:flex;gap:12px;margin-top:26px;position:relative}
-.srow:before{content:"";position:absolute;left:70px;right:70px;top:40px;height:2px;background:repeating-linear-gradient(90deg,#D4A27F 0 6px,transparent 6px 12px)}
-.s{flex:1;position:relative}
-.s .c{margin:0 auto;width:80px;height:80px;border-radius:50%;background:#2A2668;color:#F7F3EE;font-family:'Playfair Display',serif;font-size:36px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 20px rgba(26,24,56,.2)}
-.s p{margin-top:12px;font-size:15px;font-weight:600;line-height:1.4;color:#1A1838}
-.steps .btn{margin-top:26px}
+.behind{position:relative;background:#F7F3EE;padding:44px 40px 50px;text-align:center}
+.behind .seal{margin:0 auto;width:74px;height:74px;border-radius:50%;background:#2A2668;color:#E9C3A4;font-family:'Playfair Display',serif;font-size:30px;display:flex;align-items:center;justify-content:center;transform:rotate(-8deg);box-shadow:0 10px 20px rgba(26,24,56,.2)}
+.behind p.big{margin-top:18px;font-family:'Playfair Display',serif;font-size:24px;line-height:1.3;color:#1A1838}
+.behind .btns{margin-top:24px}
+.behind .btns .btn{margin:0 5px}
+.code{margin:28px auto 0;max-width:470px;border:2px dashed #D4A27F;border-radius:14px;padding:16px 20px;font-size:16px;line-height:1.5;color:#1A1838}
+.code b{color:#A8774F;letter-spacing:1.5px}
 
-.foot{position:relative;background:#0b0a16;color:#8d89a6;text-align:center;padding:30px 44px 34px;font-size:11.5px;line-height:1.6}
+.foot{position:relative;background:#0b0a16;color:#8d89a6;text-align:center;padding:34px 44px 34px;font-size:11.5px;line-height:1.6}
 .foot .logo{height:38px}
 .foot .tag{font-family:'Playfair Display',serif;font-style:italic;color:#E9C3A4;font-size:17px;margin:12px 0 14px}
 .foot .links{margin-top:12px;color:#c9c5dd}
 </style>
 
-<a href="https://www.precisionpeptidecompany.com"><div class="bar"><img src="https://www.precisionpeptidecompany.com/images/logo/logo-full-light.svg" alt="Precision Pep Co"></div></a>
+<a href="https://precisionpep.co/protocols"><div class="bar"><img src="https://www.precisionpeptidecompany.com/images/logo/logo-full-light.svg" alt="Precision Pep Co"></div></a>
 
-<a href="https://www.precisionpeptidecompany.com/protocols"><div class="top">
-  <div class="eyebrow">No call needed</div>
-  <h1 class="serif big">Every price, <em>before you fill in a form</em></h1>
-  <p class="sub">Most sites make you book a call to see a price. Ours are all here. Semaglutide, Sermorelin, NAD+ and more, starting from $159.67 a month.</p>
-  <span class="btn">View Protocols</span>
-  <div class="arch">
+<div class="top">
+  <a href="https://precisionpep.co/protocols">
+  <div class="eyebrow">The full menu</div>
+  <h1 class="serif">Every price, <em>before you fill in a form</em></h1>
+  <p class="sub">Every protocol and what it costs, all on one page.</p>
+  <p style="margin-top:12px;font-size:16px;font-weight:600;color:#1A1838">See prices with no form or call · No insurance needed · Free delivery</p>
+  </a>
+  <div class="btns"><a href="https://precisionpep.co/protocols"><span class="btn">See all protocols</span></a></div>
+  <a href="https://precisionpep.co/protocols"><div style="display:inline-block;margin-top:16px;background:#E9C3A4;border-radius:12px;padding:12px 24px;font-size:18px;font-weight:700;color:#1A1838">10% off your first order: <span style="font-size:24px;letter-spacing:2px">WELCOME10</span></div></a>
+  <a href="https://precisionpep.co/protocols"><div class="arch">
     <div class="v v1" style="background-image:url('https://www.precisionpeptidecompany.com/images/products/product-new-sermorelin.png')"></div>
     <div class="v v2" style="background-image:url('https://www.precisionpeptidecompany.com/images/products/product-semaglutide.png')"></div>
     <div class="v v3" style="background-image:url('https://www.precisionpeptidecompany.com/images/products/product-new-nad-plus.png')"></div>
-  </div>
-</div></a>
+  </div></a>
+</div>
 
-<div class="best">
-  <h2>Prices for our <em>top protocols</em></h2>
-  <div class="grid">
-    <a class="pc" href="https://www.precisionpeptidecompany.com/protocols/sermorelin#intake"><div class="img"><div class="vv" style="background-image:url('https://www.precisionpeptidecompany.com/images/products/product-new-sermorelin.png')"></div></div><div class="nm">Sermorelin</div><div class="was">Starting from</div><div class="pr">$199/month</div><span class="btn">Get Started</span></a>
-    <a class="pc feat" href="https://www.precisionpeptidecompany.com/protocols/semaglutide#intake"><div class="img"><div class="vv" style="background-image:url('https://www.precisionpeptidecompany.com/images/products/product-semaglutide.png')"></div></div><div class="nm">Semaglutide</div><div class="was">Starting from</div><div class="pr">$159.67/month</div><span class="btn">Get Started</span></a>
-    <a class="pc" href="https://www.precisionpeptidecompany.com/protocols/nad-plus#intake"><div class="img"><div class="vv" style="background-image:url('https://www.precisionpeptidecompany.com/images/products/product-new-nad-plus.png')"></div></div><div class="nm">NAD+</div><div class="was">Starting from</div><div class="pr">$179/month</div><span class="btn">Get Started</span></a>
+<div class="menu">
+  <h2>Every protocol, <em>every price</em></h2>
+  <p class="lead">Grouped by plan, with the format and the monthly price.</p>
+
+  <div class="grp">
+    <div class="gh"><b>Weight loss</b></div>
+    <a class="pr" href="https://precisionpep.co/protocols"><div class="nm">Semaglutide</div><div class="fm">Injection</div><div class="pz"><small>from </small><b>$159.67</b><small>/mo</small></div></a>
+    <a class="pr" href="https://precisionpep.co/protocols"><div class="nm">Tirzepatide</div><div class="fm">Injection</div><div class="pz"><small>from </small><b>$233</b><small>/mo</small></div></a>
+  </div>
+
+  <div class="grp">
+    <div class="gh"><b>Performance</b></div>
+    <a class="pr" href="https://precisionpep.co/protocols"><div class="nm">Sermorelin</div><div class="fm">Injection</div><div class="pz"><small>from </small><b>$199</b><small>/mo</small></div></a>
+    <a class="pr" href="https://precisionpep.co/protocols"><div class="nm">BPC-157</div><div class="fm">Injection</div><div class="pz"><small>from </small><b>$139</b><small>/mo</small></div></a>
+    <a class="pr" href="https://precisionpep.co/protocols"><div class="nm">TB-500</div><div class="fm">Injection</div><div class="pz"><small>from </small><b>$125</b><small>/mo</small></div></a>
+  </div>
+
+  <div class="grp">
+    <div class="gh"><b>Longevity</b></div>
+    <a class="pr" href="https://precisionpep.co/protocols"><div class="nm">NAD+</div><div class="fm">Injection</div><div class="pz"><small>from </small><b>$179</b><small>/mo</small></div></a>
+    <a class="pr" href="https://precisionpep.co/protocols"><div class="nm">Epitalon</div><div class="fm">Injection</div><div class="pz"><small>from </small><b>$199</b><small>/mo</small></div></a>
+    <a class="pr" href="https://precisionpep.co/protocols"><div class="nm">MOTS-c</div><div class="fm">Injection</div><div class="pz"><small>from </small><b>$199</b><small>/mo</small></div></a>
+    <a class="pr" href="https://precisionpep.co/protocols"><div class="nm">Semax</div><div class="fm">Nasal spray</div><div class="pz"><small>from </small><b>$249</b><small>/mo</small></div></a>
+  </div>
+
+  <div class="grp patch">
+    <div class="gh"><b>Needle-free</b><span>No prescription</span></div>
+    <a class="pr" href="https://store.precisionpep.co/supplements/recovery-patch"><div class="nm">Recovery Patch</div><div class="fm">Patch, box of 10</div><div class="pz"><b>$375</b></div></a>
   </div>
 </div>
 
-<a href="https://www.precisionpeptidecompany.com/protocols"><div class="steps">
-  <h2>Three steps to your protocol</h2>
-  <div class="srow">
-    <div class="s"><div class="c">1</div><p>Health assessment</p></div>
-    <div class="s"><div class="c">2</div><p>Medical review within 24 hours</p></div>
-    <div class="s"><div class="c">3</div><p>Pharmacy fulfillment, discreetly packaged</p></div>
+<div class="behind">
+  <a href="https://precisionpep.co/protocols">
+  <p class="big" style="margin-top:0">Behind every price: a US-licensed clinician and a US 503A pharmacy.</p>
+  </a>
+  <div class="btns">
+    <a href="https://precisionpep.co/protocols"><span class="btn btn--dark">See all protocols</span></a>
+    <a href="https://precisionpep.co/getstarted"><span class="btn btn--line">Get Started</span></a>
   </div>
-  <span class="btn btn--dark">Get Started</span>
-</div></a>
-
-<a href="https://store.precisionpep.co/supplements/recovery-patch"><div style="margin:0 30px 44px;background:#1A1838;border-radius:24px;padding:30px 28px;display:flex;align-items:center;gap:22px;color:#F7F3EE">
-  <div style="flex:0 0 190px;height:190px;border-radius:50%;background:#F7F3EE url('https://lh3.googleusercontent.com/d/1gQpcKx3Ni3SeEbUcBflUsw7eEsHQr1i5=w1000') center/88% auto no-repeat"></div>
-  <div>
-    <div style="font-size:15px;letter-spacing:2px;font-weight:700;color:#E9C3A4;text-transform:uppercase">Rather skip the needle?</div>
-    <div style="margin-top:8px;font-family:'Playfair Display',serif;font-size:28px;line-height:1.15">Try the Recovery Patch</div>
-    <p style="margin-top:10px;font-size:16px;line-height:1.5;color:#DAD6EA">Dissolvable microneedles, gone in 20 minutes. No syringes, no mixing, no fridge. Easy to travel with.</p>
-    <span class="btn" style="margin-top:14px">Shop Now</span>
-  </div>
-</div></a>
+  <a href="https://precisionpep.co/protocols"><div class="code">Already have our welcome code? <b>WELCOME10</b> still takes 10% off your first order.</div></a>
+</div>
 
 <div class="foot">
   <img class="logo" src="https://www.precisionpeptidecompany.com/images/logo/logo-full-light.svg" alt="Precision Pep Co">
