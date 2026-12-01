@@ -27,6 +27,7 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-12-01 · Meelad asked for "Holiday Gift With Purchase" + "Reviews From People Who Gave Up Dairy". Gift email was already built and approved (Dec 10), so I re-shared that link. Built the Dec 15 reviews email (copy/2026-12-15-reviews-gave-up-dairy.md, designs/2026-12-15-reviews-gave-up-dairy/), QC passed after 2 rounds: QC wants the hero to say what Panacheeza is, every button on the Original, and short review quotes only. Layout: dark pasta hero → 4 photo + floating review cards → red 5-ingredients block.
 - 2026-12-01 · found: 1 lb bag label lists "Raw Cashews" and "Apple Cider Vinegar", not organic cashews / vinegar powder as on the site. Reviews email says "cashews… vinegar" until this is confirmed.
 - 2026-12-01 · Meelad asked again to build the gift-with-purchase email in Klaviyo. Push refused: Klaviyo is still read-only, so an admin has to allow drafts.
+- 2026-12-01 · third push attempt for the gift-with-purchase email, still refused (Klaviyo read-only).
 - 2026-11-26 · brand book fonts (Playfair Display / Lato / script accent) and colours are proposed from packaging; confirm from their Drive assets.
 
 ## Open questions
