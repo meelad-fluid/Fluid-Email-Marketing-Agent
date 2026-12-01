@@ -15,9 +15,9 @@ LEGAL_LINE and TAGLINE: same as the Welcome flow (includes the compounded-medica
 
 # Site abandonment (2 emails)
 
-**2026-12-01 (Gloria: build it to the welcome standard):** both emails now lead with the offer, matching Welcome #1. Sender Precision Pep Co, no "peptide" in subjects, no expiry.
-- #1 SUBJECT: Comparing a few sites? Here's 15% off · PREVIEW: And how to check who you're buying from · EYEBROW: Comparing a few sites? · HEADLINE: 15% Off / Your First Month · SUB: We're a publicly listed company, so you can look up who you're buying from. Use code WELCOME15 on Semaglutide, Sermorelin, NAD+ and more. · CODE: WELCOME15 · BUTTON: Explore Protocols
-- #2 SUBJECT: Every price, now 15% off month one · PREVIEW: Semaglutide from $135.72 with WELCOME15 · EYEBROW: Every price, up front · HEADLINE: 15% Off / Your First Month · SUB: No call to book just to see a price. Pick Sermorelin, Semaglutide or NAD+, use code WELCOME15, and a licensed US clinician reviews your intake. · CARDS: Starting from $199 → $169.15 / $159.67 → $135.72 / $179 → $152.15 month one · Recovery Patch cross-sell kept
+**2026-12-01 (Gloria: "work with the strategy"):** NO discount in site abandonment (the flow strategy puts offers only on Welcome, Browse #3, Checkout #4 and Winback #2). Sender Precision Pep Co, no "peptide" anywhere.
+- #1 SUBJECT: Comparing a few sites? · PREVIEW: Here's what you can actually check · EYEBROW: Comparing a few sites? · HEADLINE: Here's how to tell us apart · SUB: We're a publicly listed company, so you can look up who you're buying from. Semaglutide, Sermorelin, NAD+ and more, each reviewed by a licensed US clinician. · BUTTON: Explore Protocols
+- #2 SUBJECT: Every price, before you fill in a form · PREVIEW: No call needed to see what it costs · EYEBROW: No call needed · HEADLINE: Every price, before you fill in a form · SUB: Most sites make you book a call to see a price. Ours are all here. Semaglutide, Sermorelin, NAD+ and more, starting from $159.67 a month. · CARDS (Prices for our top protocols): Starting from $199 / $159.67 / $179 a month · steps · Recovery Patch cross-sell last (client rule)
 The older lines below are superseded where they differ.
 
 ## Email #1: How to tell us apart (2 hours later)
