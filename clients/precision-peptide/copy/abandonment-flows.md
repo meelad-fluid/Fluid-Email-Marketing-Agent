@@ -15,6 +15,11 @@ LEGAL_LINE and TAGLINE: same as the Welcome flow (includes the compounded-medica
 
 # Site abandonment (2 emails)
 
+**2026-12-01 (Gloria: build it to the welcome standard):** both emails now lead with the offer, matching Welcome #1. Sender Precision Pep Co, no "peptide" in subjects, no expiry.
+- #1 SUBJECT: Comparing a few sites? Here's 15% off · PREVIEW: And how to check who you're buying from · EYEBROW: Comparing a few sites? · HEADLINE: 15% Off / Your First Month · SUB: We're a publicly listed company, so you can look up who you're buying from. Use code WELCOME15 on Semaglutide, Sermorelin, NAD+ and more. · CODE: WELCOME15 · BUTTON: Explore Protocols
+- #2 SUBJECT: Every price, now 15% off month one · PREVIEW: Semaglutide from $135.72 with WELCOME15 · EYEBROW: Every price, up front · HEADLINE: 15% Off / Your First Month · SUB: No call to book just to see a price. Pick Sermorelin, Semaglutide or NAD+, use code WELCOME15, and a licensed US clinician reviews your intake. · CARDS: Starting from $199 → $169.15 / $159.67 → $135.72 / $179 → $152.15 month one · Recovery Patch cross-sell kept
+The older lines below are superseded where they differ.
+
 ## Email #1: How to tell us apart (2 hours later)
 Talking to: the careful first-timer, who's comparing peptide sites that all look the same, when they have three tabs open on their lunch break
 Idea: every tab says "premium"; here's what you can actually check.
