@@ -1,7 +1,45 @@
-# Welcome flow: copy (pop-up + 7 emails + 2 SMS)
-_Client: The Precision Peptide Company · Platform: Customer.io · Written 2026-11-24 · Rewritten 2026-11-26 to match precisionpeptidecompany.com_
-Status: draft · needs approval · goes live once built in Customer.io
-From: Sarah from The Precision Peptide Company (proposed persona) · founder note from Pratap Sandhu
+# Welcome flow: copy (pop-up + 8 emails + 2 SMS)
+_Client: Precision Pep Co · Platform: Customer.io · Written 2026-11-24 · Rewritten 2026-11-26 · Updated 2026-12-01 to the client's answers_
+Status: draft · needs approval (client approvals channel) · goes live once built in Customer.io
+From: Precision Pep Co (company voice, no persona, no CEO)
+
+## Client rules, 2026-12-01 (override anything below that disagrees)
+- Never write the word "peptide" anywhere: subject, preview, body, image text, alt text, SMS. Company in text = "Precision Pep Co"; the full name only appears as the logo image. Logo alt = "Precision Pep Co".
+- Voice = the company ("we"). No Sarah, no Pratap, no CEO. Sign-off: "The Precision Pep Co team".
+- "Supports" only; no promised results.
+- Publicly listed is a trust point. Footer: logo, then "CSE: BPC | OTCQB: PNGAF" right under it. Never stock price, investing or "buy" talk.
+- Codes don't expire: no "ends in X days", no countdowns. Code lines say "No expiry date." Loud discounts are fine.
+- Two lines, segmented and cross-sold: Rx (precisionpeptidecompany.com) for people who know what they're after, hero = done properly; Recovery Patch (store.precisionpep.co) for nervous beginners who hate needles, hero = needle-free.
+- Patch facts: dissolvable microneedles, gone in 20 minutes, no syringes, no mixing, no fridge, travel-friendly. 2mg BPC per patch, 20mg per box of 10; a vial holds 5mg. Never knock needles, never "as good as an injection".
+- Emails with the patch add: "The Recovery Patch does not require a prescription. These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease."
+- Portal-only products stay out. US English.
+
+**Pop-up Step 1 (new):** HEADLINE "Get 15% off your first order" · answers Weight loss (`weight_loss`) · Performance (`performance`) · Longevity (`longevity`) · No needles, please (`needle_free`) · Not sure yet (`not_sure`). Step 4: "Here's 15% off your first order." · terms "One use per customer. No expiry date."
+**Routing:** not_sure → #1 v1 · weight_loss → #1 v2 · performance → #1 v3 · longevity → #1 v4 · needle_free → #1 v5 (patch)
+**Codes for the client's devs:** WELCOME15 = 15% off first month of any protocol (precisionpeptidecompany.com) AND 15% off a first order on store.precisionpep.co. No expiry, one use per customer.
+
+## Email #1 v5 (answered `needle_free`) · design 2026-12-01-welcome-1e-needle-free
+Talking to: the beginner who wants what BPC offers but freezes at the sight of a syringe, when they're reading about it and quietly closing the tab at "reconstitute"
+Idea: everything they were dreading, gone: no syringe, no mixing, no fridge.
+SUBJECT: 15% off the needle-free Recovery Patch
+PREVIEW: No syringes, no mixing, no fridge. Code WELCOME15.
+KICKER: Welcome to Precision Pep Co
+HERO: 15% off · the needle-free Recovery Patch · "No syringes. No mixing. No fridge. Use code WELCOME15 on your first order." · BUTTON Shop Now
+CODE CARD: WELCOME15 · 15% off your first order of the Recovery Patch · One use per customer. No expiry date.
+WHAT'S IN THE BOX: 10 patches, each with 2mg of BPC. That's 20mg of BPC in one box. · A BPC vial holds 5mg. One box of patches holds four times that. · Shop Now
+WHY CHOOSE THE PATCH: 20 minutes (the tiny microneedles dissolve in 20 minutes) · 0 syringes (no syringes and no mixing) · 0 fridge (no fridge, easy to travel with)
+CROSS-SELL: Prefer injections? We also offer prescription protocols like Semaglutide, Sermorelin and NAD+, issued by a licensed US clinician after a clinical review. · Explore Protocols
+
+## Changes applied to the other welcome emails (2026-12-01)
+- All: alt text, footer (ticker under logo, "Precision Pep Co · A publicly listed company · address"), disclaimer names Precision Pep Co, "Ends 14 days / ends in 11 days" → "No expiry date."
+- #1 v1 (not sure): Recovery Patch cross-sell card ("Rather skip the needle?") above the trust row
+- #1 v4: kicker "Welcome to Precision Pep Co"
+- #2: now "A note from all of us" in the company voice; Pratap removed; patch line for needle-shy readers; P.S. "Your 15% off has no expiry date."
+- #3: new FAQ "Is there a needle-free option?"; "stock exchanges" line → "We're a publicly listed company, so anyone can check who we are."
+- #4: "Prescription protocols" (no "peptide"); Recovery Patch card (2mg/20mg) after the nine protocols
+- #5: "No expiry date." replaces "It ends in 11 days."
+- SMS #2: "Precision Pep Co: your 15% off your first month is still waiting. Use WELCOME15 on any protocol, prescription still required: https://www.precisionpeptidecompany.com/protocols"
+- SMS #1 prefix: "Precision Pep Co:"
 
 **What changed (2026-11-26, Gloria):** the website sells prescription protocols only. Every retail product (Recovery Patch, KPV, BPC capsules), the "retail range", the needle-free angle and the WELCOME10 / WELCOME15 codes are gone. Products are the nine protocols on /protocols, with the site's prices, names, CTAs and messaging. No discounts (prescription protocols are never discounted).
 
