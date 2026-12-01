@@ -1,7 +1,7 @@
 # LA Rain Check — $50 Gift Card (campaign)
 Review link: fluid-email-marketing-agent-production.up.railway.app/r/_u1xyrS2HkPfSFQWH3k0_mtx
 
-Status: draft · needs approval · goes live Tue Dec 1, 2026
+Status: approved by Ed Mills on 2026-12-01 (v9) · goes live Tue Dec 1, 2026
 QC: published with 2 open (headline "Rainy day in Los Angeles" doesn't state the offer, so the subline carries it). Kept because Ed asked for that exact headline
 
 - Copy: copy/2026-12-01-la-rain-check-50.md
