@@ -23,6 +23,7 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-11-27 · Meelad asked for the updated onboarding: added §7 (design style + pop-up style choices, lean Balanced / Plinko or Pick 3) to the onboarding doc, Alia pop-up styles + prize ladder (≤15%) to the flow plan, rewrote the month-1 plan in calendar format and published all three. Style test (3 welcome styles) and pop-up style page not generated yet: /fluid style-options and /fluid popups.
 - 2026-11-30 · weekly report Nov 23–29: email $2,359 / 56 orders / 6 sends (47% of $4,993 store). Thanksgiving recipe send $706; S&S resend with new subject "More Flavor, 20% Less" $503 vs $26 original. (strategy/reports/2026-11-23-to-2026-11-29.md)
 - 2026-12-01 · Meelad asked for the onboarding as just the onboarding doc + campaign calendar (no flow plan in the handover). Republished both; Dec calendar still needs client approval.
+- 2026-12-01 · Meelad asked again for only the onboarding doc + month 1 plan; shared the doc link and the month 1 plan as a calendar page.
 - 2026-11-26 · brand book fonts (Playfair Display / Lato / script accent) and colours are proposed from packaging; confirm from their Drive assets.
 
 ## Open questions
