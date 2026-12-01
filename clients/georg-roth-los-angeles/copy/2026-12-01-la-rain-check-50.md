@@ -12,10 +12,9 @@ Status: draft · needs approval · goes live Tue Dec 1, 2026
 - All shopping links + product image: https://georgrothlosangeles.com/collections/mens-tee-shirts-new/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core
 
 ## Hero
-Kicker: Spend $50, Get $50
-Headline: Get a $50 Gift Card
-Subline: A Malibu Rain Check from Georg Roth
-Line: Order over $50 with code RAINCHECK. We'll email you a $50 gift card for your next purchase.
+Headline: A Malibu Rain Check
+Subline: A $50 gift card for your next purchase
+Line: Order over $50 with code RAINCHECK and we’ll email you a $50 gift card for your next purchase.
 Code box: RAINCHECK
 Button: Shop the Pima Long-Sleeve Crew
 IMAGE: man in the Chocolate TCLS-Core Pima long-sleeve crew, three-quarter profile, Malibu blufftop residence, Pacific through floor-to-ceiling glass, marine layer, post-rain light, travertine
