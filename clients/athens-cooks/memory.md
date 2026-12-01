@@ -19,6 +19,8 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-11-26 · Proposed sender persona: Lucy from Athens Cooks (or Courtney herself if she agrees). Founder notes from Courtney and Grady
 - 2026-11-30 · weekly report Nov 23–29: email $4,155 / 32 orders / 5 sends (campaigns $3,818, flows $337), store $24,016. Top: Pink House Alchemy ($1,530), Shun $275→$175 ($1,290, 10 orders). Engaged sends ~$0.35–0.41 RPR vs <$0.02 for full-list 15.6k blast (strategy/reports/2026-11-23-to-2026-11-29.md)
 - 2026-11-26 · Onboarding done: brand book v1 (draft, colours/fonts are placeholders), onboarding doc, month-1 plan (Nov 27–Dec 26), flow plan (Fix welcome/browse/cart/winback, Build site abandonment, Keep post-purchase)
+- 2026-12-01 · December calendar drafted (Dec 2–31, 14 emails + 4 SMS, needs approval), strategy/2026-12-01-december-calendar.md. Angles: One Maker One Price, Gifts That Land, Athens Cooks in Person, Thank the Regulars. Asked by Meelad
+- 2026-12-01 · verified: full-list sends (15.5k–20.9k) earned $0.01–0.08 RPR vs $0.15–0.41 engaged; Staub $170 off to 15,492 on Nov 30 = 14% open, $115. Only FC | Engaged 180D and VIP 2025 exist in Klaviyo; Engaged 120 / Non-Buyers / Placed Order 7d / Lapsed / VIP $358+ still to build
 
 ## Open questions
 - Brand assets Google Drive folder is private: need access for fonts, hex colours, logos, photos
