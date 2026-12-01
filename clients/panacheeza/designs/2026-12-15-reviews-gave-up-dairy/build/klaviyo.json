@@ -1,0 +1,29 @@
+{
+  "template_id": "RHsf6f",
+  "template_name": "FC | FC | \"Best Dairy Free Cheese Ever\" (sliced)",
+  "images": [
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/c77dde8b-9968-4e92-86ad-1cb950ec2431.jpeg",
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/43e06a11-4209-4eaf-b9b2-011fcf71e3a0.jpeg",
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/a7425066-4c23-4ede-8a2e-b27010b700de.jpeg",
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/69a75aac-f0fc-49bd-8353-1dad1fc1a86c.jpeg",
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/e9326dfd-8229-4615-8888-f849b66e048a.jpeg",
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/c40bd505-e312-4c42-8814-a0d1d71e3b76.jpeg"
+  ],
+  "audiences": {
+    "included": [
+      "FC | Engaged 90"
+    ],
+    "excluded": [
+      "FC | Placed Order 14d"
+    ]
+  },
+  "missing_audiences": [],
+  "suggestions": {},
+  "campaign": {
+    "id": "01M8SYMYGWN337MHMDK7Y0CF6G",
+    "name": "DRAFT · FC | \"Best Dairy Free Cheese Ever\"",
+    "message_id": "01M8SYMYH87RX0HNC5G3DRCCRP",
+    "status": "Draft",
+    "url": "https://www.klaviyo.com/campaign/01M8SYMYGWN337MHMDK7Y0CF6G/wizard"
+  }
+}
