@@ -1,7 +1,7 @@
 # FC | "Best Dairy Free Cheese Ever"
 Review link: fluid-email-marketing-agent-production.up.railway.app/r/SERc2mwnioQC2-dy9tlEL-Xx
 
-Status: draft, needs approval · goes live Tue Dec 15, 2026
+Status: approved by Meelad on 2026-12-01 (v2) · goes live Tue Dec 15, 2026
 QC: passed
 Copy: ../../copy/2026-12-15-reviews-gave-up-dairy.md
 Subject: "Best Dairy Free Cheese Ever"
