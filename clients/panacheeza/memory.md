@@ -24,6 +24,8 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-11-30 · weekly report Nov 23–29: email $2,359 / 56 orders / 6 sends (47% of $4,993 store). Thanksgiving recipe send $706; S&S resend with new subject "More Flavor, 20% Less" $503 vs $26 original. (strategy/reports/2026-11-23-to-2026-11-29.md)
 - 2026-12-01 · Meelad asked for the onboarding as just the onboarding doc + campaign calendar (no flow plan in the handover). Republished both; Dec calendar still needs client approval.
 - 2026-12-01 · Meelad asked again for only the onboarding doc + month 1 plan; shared the doc link and the month 1 plan as a calendar page.
+- 2026-12-01 · Meelad asked for "Holiday Gift With Purchase" + "Reviews From People Who Gave Up Dairy". Gift email was already built and approved (Dec 10), so I re-shared that link. Built the Dec 15 reviews email (copy/2026-12-15-reviews-gave-up-dairy.md, designs/2026-12-15-reviews-gave-up-dairy/), QC passed after 2 rounds: QC wants the hero to say what Panacheeza is, every button on the Original, and short review quotes only. Layout: dark pasta hero → 4 photo + floating review cards → red 5-ingredients block.
+- 2026-12-01 · found: 1 lb bag label lists "Raw Cashews" and "Apple Cider Vinegar", not organic cashews / vinegar powder as on the site. Reviews email says "cashews… vinegar" until this is confirmed.
 - 2026-11-26 · brand book fonts (Playfair Display / Lato / script accent) and colours are proposed from packaging; confirm from their Drive assets.
 
 ## Open questions
