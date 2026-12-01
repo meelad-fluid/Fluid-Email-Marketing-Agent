@@ -1,0 +1,39 @@
+{
+  "template_id": "WwUmei",
+  "template_name": "FC | FC | Free Shaker With Any Bulk Bundle (sliced)",
+  "images": [
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/6755779e-fe42-4389-9366-18fd122ec348.jpeg",
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/92c41ab8-5f1c-4d2e-8442-eed2a7c5d412.jpeg",
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/e28b37f1-b52c-4fb9-89a6-089d443e53aa.jpeg",
+    [
+      "https://cdn.klaviyomail.com/company/R2VyLi/images/71d49838-67f9-427b-81bc-998a0385f8b6.jpeg",
+      "https://cdn.klaviyomail.com/company/R2VyLi/images/cb324f47-5ebf-4406-a3ea-f6be5e8e5f69.jpeg"
+    ],
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/8dfbb1f1-987c-4ee3-aa84-3901a459c444.jpeg",
+    [
+      "https://cdn.klaviyomail.com/company/R2VyLi/images/58834bdd-67e0-4963-9164-63a41a154414.jpeg",
+      "https://cdn.klaviyomail.com/company/R2VyLi/images/5e53e543-4e42-458e-add0-a60f8d56827d.jpeg",
+      "https://cdn.klaviyomail.com/company/R2VyLi/images/76e552b3-83dc-4399-b70e-95df4c1232ce.jpeg"
+    ],
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/760b8772-8149-4450-bf18-fb876b665a52.jpeg"
+  ],
+  "audiences": {
+    "included": [
+      "Newsletter"
+    ],
+    "excluded": [
+      "FC | Placed Order 7d",
+      "B2B Contacts",
+      "FS Outreach"
+    ]
+  },
+  "missing_audiences": [],
+  "suggestions": {},
+  "campaign": {
+    "id": "01M8SYP740BAQ0CKVFV0EJXFKC",
+    "name": "DRAFT · FC | Free Shaker With Any Bulk Bundle",
+    "message_id": "01M8SYP74AGZYHQD11QK4G3KKQ",
+    "status": "Draft",
+    "url": "https://www.klaviyo.com/campaign/01M8SYP740BAQ0CKVFV0EJXFKC/wizard"
+  }
+}
