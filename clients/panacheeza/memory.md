@@ -32,6 +32,7 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-12-01 · fourth push attempt for the gift-with-purchase email, still refused (Klaviyo read-only, no admin change yet).
 - 2026-12-01 · Meelad approved + Approve & build on Dec 15 reviews email. Created FC | Engaged 90 (YtqfkR) and FC | Placed Order 14d (TxT8Kf) segments in Klaviyo, then pushed the draft campaign "FC | "Best Dairy Free Cheese Ever"" (Engaged 90, excl. Placed Order 14d). Klaviyo drafts now work.
 - 2026-12-01 · pushed the gift-with-purchase email to Klaviyo as draft "FC | Free Shaker With Any Bulk Bundle": Newsletter, excluding FC | Placed Order 7d (WDyBJd, built today), B2B Contacts and FS Outreach. Note: in Klaviyo the hero FREE sticker links to the 3 lb bundle, not the Truffle page. The offer is still a Shopify setup item (auto-applied free shaker, one per order).
+- 2026-12-01 · Meelad asked for the December campaign strategy: wrote strategy/2026-12-01-december-campaign-strategy.md (Dec 2–31, 13 emails + 5 SMS, evidence Sep–Nov + 4 angles: Dairy-Free Gift, Refill the Shaker, Quick Holiday Uses, Proof and Story). Moved Save Your Shaker to Dec 2, added Dec 31 subscribe & save send (from the "More Flavor, 20% Less" resend win). Published as a calendar; needs client approval.
 - 2026-11-26 · brand book fonts (Playfair Display / Lato / script accent) and colours are proposed from packaging; confirm from their Drive assets.
 
 ## Open questions
