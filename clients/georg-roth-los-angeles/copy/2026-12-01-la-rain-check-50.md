@@ -10,18 +10,18 @@ Status: draft · needs approval · goes live Tue Dec 1, 2026
 - Alt subject: The course is closed. Your rain check isn't.
 - Sender: Georg Roth Los Angeles
 - Audience: FC | Engaged L180D (confirm)
-- Offer: spend over $50, get a $50 gift card for a future order. Ends Sun Dec 6, 11:59 PM PT. One gift card per order.
+- Offer: spend over $50 with code RAINCHECK, get a $50 gift card for a future order. Ends TONIGHT Tue Dec 1, 11:59 PM PT. One gift card per order.
 
 ## Hero
 Eyebrow: YOUR LA RAIN CHECK
 Headline: Rainy day in LA? Get a $50 gift card.
-Ticket: RAIN CHECK · $50 GIFT CARD · With any order over $50 · Ends Sun, Dec 6, 11:59 PM PT
+Ticket: RAIN CHECK · $50 GIFT CARD · With any order over $50 · Use code RAINCHECK · Ends TONIGHT 11:59 PM PST
 Button: Shop Pima Tees
-IMAGE: bright LA living room, rain on the big window, man in a Pima long-sleeve crew with coffee, golf bag leaning by the door
+IMAGE (behind the headline): gloomy rainy LA street, man outside under an awning in a capri Pima tee, smirking
 
 ## How it works
 Title: How your rain check works
-1. Order anything over $50.
+1. Order over $50 with code RAINCHECK.
 2. We email you a $50 gift card.
 3. Use it on your next order.
 Line: Every Pima tee counts. One $98 tee gets you a $50 gift card for next time.
@@ -33,13 +33,13 @@ Title: Pima tees for a rainy day at home
 Fit tip: Trim fit. Between sizes? Go up one.
 
 ## Close
-Headline: Your rain check ends Sunday.
-Line: Order over $50 and get a $50 gift card. Free U.S. shipping over $150.
+Headline: Your rain check ends TONIGHT.
+Line: Order over $50 with code RAINCHECK and get a $50 gift card. Free U.S. shipping over $150.
 Button: Claim My Rain Check
-Fine print: One $50 gift card per order. The gift card is for a future order. Ends Sun, Dec 6, 11:59 PM PT.
+Fine print: One $50 gift card per order. The gift card is for a future order. Ends Tues, Dec 1, 11:59 PM PT.
 
 ## SMS
-Georg Roth LA: Rained out? Here's your rain check. Order over $50 and get a $50 gift card, ends Sun 11:59 PM PT. [link]
+Georg Roth LA: Rained out? Here's your rain check. Order over $50 with code RAINCHECK and get a $50 gift card. Ends tonight 11:59 PM PT. [link]
 
 ## NOTES
 - Avatar: Avatar 1 + 3 (business owner / weekend golfer), current situation: stuck home, course closed. Framework: AIDA.
