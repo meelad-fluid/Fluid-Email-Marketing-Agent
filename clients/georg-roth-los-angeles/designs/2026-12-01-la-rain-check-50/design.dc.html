@@ -1,0 +1,127 @@
+<div class="email">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Montserrat:wght@400;500;600;700;800&display=swap');
+.email,.email *{box-sizing:border-box;margin:0;padding:0}
+.email{width:600px;margin:0 auto;background:#FFFFFF;overflow:hidden;font-family:'Montserrat',Helvetica,Arial,sans-serif;color:#111111}
+.email a{text-decoration:none;color:inherit;display:block}
+.email a.gr-btn{display:inline-block;background:#FFFFFF;color:#111111;font-weight:700;font-size:18px;letter-spacing:1px;padding:18px 44px}
+.email a.gr-btn.dark{background:#111111;color:#FFFFFF}
+
+.gr-logo{background:#FFFFFF;text-align:center;padding:20px 0 18px}
+.gr-logo .gr{font-weight:800;font-size:30px;letter-spacing:-1px;display:inline-block;vertical-align:middle;margin-right:12px}
+.gr-logo .wm{display:inline-block;vertical-align:middle;text-align:left}
+.gr-logo .wm .t{font-size:22px;font-weight:500;letter-spacing:2px}
+.gr-logo .wm .t b{font-weight:500;color:#1F2A44}
+.gr-logo .wm .s{font-size:10px;letter-spacing:7px;color:#6B6B6B}
+
+.gr-hero{background:#1F2A44;color:#FFFFFF;text-align:center;padding:34px 40px 0;position:relative}
+.gr-eyebrow{font-size:16px;font-weight:700;letter-spacing:3px;color:#E9E4DC}
+.gr-hero h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:56px;line-height:1;margin-top:14px}
+.gr-hero h1 em{display:block;font-style:italic;color:#E9E4DC}
+
+.gr-ticket{position:relative;display:flex;margin:24px auto 0;width:470px;background:#E9E4DC;color:#111111;border-radius:6px}
+.gr-ticket:before,.gr-ticket:after{content:'';position:absolute;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;background:#1F2A44}
+.gr-ticket:before{left:-13px}
+.gr-ticket:after{right:-13px}
+.gr-ticket .main{flex:1.25;padding:16px 10px 14px 24px;text-align:center}
+.gr-ticket .main .k{font-size:16px;font-weight:800;letter-spacing:3px;color:#1F2A44}
+.gr-ticket .main .v{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:76px;line-height:1;margin-top:2px}
+.gr-ticket .main .g{font-size:16px;font-weight:800;letter-spacing:3px;margin-top:6px}
+.gr-ticket .stub{flex:1;border-left:3px dashed #1F2A44;padding:18px 22px 14px 18px;text-align:left;display:flex;flex-direction:column;justify-content:center}
+.gr-ticket .stub .a{font-size:16px;font-weight:700;line-height:1.3}
+.gr-ticket .stub .d{font-size:15px;font-weight:500;line-height:1.35;margin-top:10px;color:#111111}
+.gr-hero .gr-btn{margin-top:24px}
+
+.gr-photo{position:relative;height:600px;background:#E9E4DC url('asset:brand/assets/generated/2026-12-01-la-rain-man-capri-pima-tee-window.jpg') center 28%/cover}
+.gr-photo .curve{position:absolute;left:-60px;right:-60px;top:-1px;height:70px;background:#1F2A44;border-radius:0 0 50% 50%}
+.gr-photo .imglink{position:absolute;left:0;top:0;width:600px;height:600px}
+
+.gr-how{background:#E9E4DC;padding:46px 36px 44px;text-align:center}
+.gr-how h2{font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:700;line-height:1.05}
+.gr-how h2 em{color:#1F2A44}
+.gr-steps{display:flex;gap:14px;margin-top:28px}
+.gr-step{flex:1;background:#FFFFFF;padding:22px 12px 20px}
+.gr-step .n{width:46px;height:46px;border-radius:50%;background:#1F2A44;color:#FFFFFF;font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;line-height:44px;margin:0 auto}
+.gr-step p{font-size:16px;font-weight:600;line-height:1.35;margin-top:14px}
+.gr-how .line{font-size:16px;font-weight:500;margin-top:24px}
+.gr-how .line b{font-weight:800}
+
+.gr-prods{background:#FFFFFF;padding:50px 34px 46px;text-align:center}
+.gr-prods h2{font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:700;line-height:1.05}
+.gr-prods h2 em{color:#1F2A44}
+.gr-cards{display:flex;gap:20px;margin-top:28px}
+.gr-card{flex:1;text-align:center}
+.gr-card .img{height:300px;background-color:#E9E4DC;background-size:cover;background-position:center 20%;border-radius:150px 150px 0 0}
+.gr-card h3{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:700;margin-top:14px}
+.gr-card .price{font-size:17px;font-weight:700;margin-top:4px}
+.gr-card .use{font-size:15px;line-height:1.4;color:#6B6B6B;margin-top:8px;min-height:42px}
+.gr-card .mini{display:inline-block;margin-top:12px;font-size:15px;font-weight:700;letter-spacing:.5px;border-bottom:2px solid #111111;padding-bottom:3px}
+.gr-fit{margin-top:26px;font-size:15px;font-weight:500;color:#6B6B6B}
+
+.gr-close{background:#1F2A44;color:#FFFFFF;text-align:center;padding:52px 40px 30px;position:relative}
+.gr-close h2{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:50px;font-weight:700;line-height:1.05}
+.gr-close p{font-size:16px;color:#E9E4DC;margin-top:14px;line-height:1.45}
+.gr-close .gr-btn{margin-top:24px}
+.gr-fine{font-size:12px;color:#C9C3B9;line-height:1.6;margin-top:24px}
+.gr-foot{border-top:1px solid #3A4560;margin-top:28px;padding-top:22px;font-size:12px;letter-spacing:3px;font-weight:600}
+.gr-foot .links{font-size:12px;color:#C9C3B9;margin-top:10px;letter-spacing:1px;font-weight:400}
+</style>
+
+  <a href="https://georgrothlosangeles.com/"><div class="gr-logo"><span class="gr">GR</span><span class="wm"><div class="t">GEORG<b>ROTH</b></div><div class="s">LOS ANGELES</div></span></div></a>
+
+  <div class="gr-hero">
+    <a href="https://georgrothlosangeles.com/"><div class="gr-eyebrow">YOUR LA RAIN CHECK</div></a>
+    <a href="https://georgrothlosangeles.com/"><h1>Rainy day in LA? <em>Get a $50 gift card.</em></h1></a>
+    <a href="https://georgrothlosangeles.com/"><div class="gr-ticket">
+      <div class="main"><div class="k">RAIN CHECK</div><div class="v">$50</div><div class="g">GIFT CARD</div></div>
+      <div class="stub"><div class="a">With any order<br>over $50</div><div class="d">Ends Sun, Dec 6<br>11:59 PM PT</div></div>
+    </div></a>
+    <a class="gr-btn" href="https://georgrothlosangeles.com/">Shop Pima Tees</a>
+    <div style="height:40px"></div>
+  </div>
+
+  <div class="gr-photo">
+    <div class="curve"></div>
+    <a class="imglink" href="https://georgrothlosangeles.com/products/3-pack-tcss-5102-capri-luxury-crew-neck-short-sleeves-pima"></a>
+  </div>
+
+  <div class="gr-how">
+    <a href="https://georgrothlosangeles.com/"><h2>How your <em>rain check</em> works</h2></a>
+    <div class="gr-steps">
+      <a class="gr-step" href="https://georgrothlosangeles.com/"><div class="n">1</div><p>Order anything over $50.</p></a>
+      <a class="gr-step" href="https://georgrothlosangeles.com/"><div class="n">2</div><p>We email you a $50 gift card.</p></a>
+      <a class="gr-step" href="https://georgrothlosangeles.com/"><div class="n">3</div><p>Use it on your next order.</p></a>
+    </div>
+    <a href="https://georgrothlosangeles.com/"><p class="line">Every Pima tee counts. <b>One $98 tee gets you a $50 gift card for next time.</b></p></a>
+  </div>
+
+  <div class="gr-prods">
+    <a href="https://georgrothlosangeles.com/"><h2>Pima tees for a <em>rainy day at home</em></h2></a>
+    <div class="gr-cards">
+      <a class="gr-card" href="https://georgrothlosangeles.com/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-dyed">
+        <div class="img" style="background-image:url('asset:brand/assets/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-dyed/2.jpg')"></div>
+        <h3>Pima Long-Sleeve Crew</h3>
+        <div class="price">$138</div>
+        <div class="use">Soft enough for the couch, sharp enough for the video call.</div>
+        <span class="mini">Shop Long-Sleeve</span>
+      </a>
+      <a class="gr-card" href="https://georgrothlosangeles.com/products/luxury-crew-neck-short-sleeves-pima-cotton-mens-garment-tvss-dyes">
+        <div class="img" style="background-image:url('asset:brand/assets/products/luxury-crew-neck-short-sleeves-pima-cotton-mens-garment-tvss-dyes/3.jpg')"></div>
+        <h3>Pima Crew Tee</h3>
+        <div class="price">$98</div>
+        <div class="use">The one you'll grab when the sun comes back.</div>
+        <span class="mini">Shop Short-Sleeve</span>
+      </a>
+    </div>
+    <a href="https://georgrothlosangeles.com/"><div class="gr-fit">Trim fit. Between sizes? Go up one.</div></a>
+  </div>
+
+  <div class="gr-close">
+    <a href="https://georgrothlosangeles.com/"><h2>Your rain check ends Sunday.</h2></a>
+    <p>Order over $50 and get a $50 gift card.<br>Free U.S. shipping over $150.</p>
+    <a class="gr-btn" href="https://georgrothlosangeles.com/">Claim My Rain Check</a>
+    <p class="gr-fine">One $50 gift card per order. The gift card is for a future order.<br>Ends Sun, Dec 6, 11:59 PM PT.</p>
+    <div class="gr-foot"><a href="https://georgrothlosangeles.com/">GEORG ROTH LOS ANGELES</a><div class="links">Manage preferences &nbsp;|&nbsp; Unsubscribe</div></div>
+  </div>
+
+</div>
