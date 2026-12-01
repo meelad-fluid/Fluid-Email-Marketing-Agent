@@ -74,7 +74,10 @@ STEPS_BUTTON: Get Started
 
 ---
 
-# Browse abandonment (3 emails + 1 SMS)
+# Browse abandonment: REPLACED 2026-12-01
+Gloria's new brief (Slack 2026-12-01) replaces the copy below. Email only, 3 emails (+ patch version of #2). Final copy lives in the designs: designs/2026-12-01-browse-1-take-another-look, -2-what-happens-next, -2b-patch-whats-in-the-box, -3-still-here (subjects in each README).
+
+# Browse abandonment, old version (3 emails + 1 SMS)
 
 ## Email #1: Still looking at it? (2 hours later)
 Talking to: the careful first-timer, who's been let down by sellers before, when they're reading reviews of one that went dark
