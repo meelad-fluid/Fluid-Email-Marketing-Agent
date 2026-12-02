@@ -1,0 +1,160 @@
+<div class="email">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e9e6e0;font-family:'Inter',Helvetica,Arial,sans-serif;color:#111111}
+a{color:inherit;text-decoration:none}
+.email{display:block;width:600px;margin:0 auto;background:#FFFFFF;position:relative}
+
+/* HERO: copy on a full-bleed photo */
+.hero{position:relative;height:640px;background:#111111 url('asset:brand/assets/generated/2026-12-02-fw-welcome-closet-morning.jpg') center 18%/cover no-repeat;color:#FFFFFF;text-align:center}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,17,.35) 0%,rgba(17,17,17,0) 16%,rgba(17,17,17,0) 30%,rgba(17,17,17,.78) 52%,rgba(17,17,17,.94) 72%,#111111 100%)}
+.hero .logo{position:absolute;top:26px;left:0;right:0;font-weight:800;font-size:22px;letter-spacing:-.5px;color:#FFFFFF}
+.hero .copy{position:absolute;left:44px;right:44px;bottom:34px}
+.hero h1{font-weight:700;font-size:34px;line-height:1.12;letter-spacing:-1px}
+.hero h1 em{display:block;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:50px;line-height:1.05;letter-spacing:-.5px;margin-top:4px;color:#F4F1EC}
+.hero p{font-size:15px;line-height:1.5;margin:16px auto 0;max-width:500px;color:#F4F1EC}
+.hero p b{color:#FFFFFF}
+.btn{display:inline-block;height:52px;line-height:52px;padding:0 40px;border-radius:8px;font-weight:700;font-size:15px;letter-spacing:1.2px}
+.btn--light{background:#FFFFFF;color:#111111}
+.btn--dark{background:#111111;color:#FFFFFF}
+.hero .btn{margin-top:20px}
+
+/* WHY: calm icon row */
+.why{padding:52px 36px 46px;text-align:center;background:#FFFFFF}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:2px;color:#111111;opacity:.6}
+.h2{font-weight:700;font-size:28px;letter-spacing:-.8px;line-height:1.2;margin-top:8px}
+.icons{display:flex;gap:16px;margin-top:30px}
+.icons a{flex:1;display:block;background:#F4F1EC;border-radius:14px;padding:24px 14px 22px}
+.icons svg{width:44px;height:44px;display:block;margin:0 auto 14px}
+.icons h3{font-size:16px;font-weight:700;line-height:1.25;letter-spacing:-.2px}
+.icons p{font-size:15px;line-height:1.45;margin-top:8px;color:#111111;opacity:.8}
+
+/* BEST SELLERS: inset ink panel with cards */
+.sell{padding:0 24px 0;background:#FFFFFF}
+.panel{background:#111111;border-radius:18px;padding:40px 24px 32px;color:#FFFFFF;text-align:center}
+.panel .eyebrow{color:#F4F1EC}
+.panel .h2{color:#FFFFFF}
+.cards{margin-top:26px;text-align:left}
+.card{display:flex;align-items:center;background:#F4F1EC;color:#111111;border-radius:12px;overflow:hidden;margin-bottom:14px}
+.card img{width:150px;height:150px;object-fit:cover;display:block;flex:0 0 150px}
+.card .t{padding:14px 20px}
+.card h3{font-size:20px;font-weight:800;letter-spacing:-.4px}
+.card p{font-size:15px;line-height:1.42;margin-top:5px}
+.card .price{display:block;margin-top:8px;font-size:15px;font-weight:600;line-height:1.35}
+.panel .btn{margin-top:14px}
+
+/* PROOF: quote card overlapping a lifestyle photo (the one middle moment) */
+.proof{position:relative;padding:56px 0 52px;background:#FFFFFF}
+.proof .photo{display:block;margin-left:24px;width:552px;height:370px;border-radius:16px;background:url('asset:brand/assets/generated/2026-12-02-fw-welcome-walk-outdoors.jpg') 30% 40%/cover no-repeat}
+.quote{position:relative;display:block;margin:-96px 48px 0 auto;width:350px;background:#FFFFFF;border-radius:14px;padding:26px 28px 24px;box-shadow:0 18px 40px rgba(17,17,17,.18)}
+.quote .mark{font-family:'Instrument Serif',Georgia,serif;font-size:64px;line-height:.6;height:30px;color:#111111}
+.quote .stars{font-size:15px;letter-spacing:3px;color:#111111;margin-bottom:8px}
+.quote blockquote{font-size:20px;font-weight:600;line-height:1.35;letter-spacing:-.3px}
+.quote .name{font-size:14px;font-weight:500;margin-top:14px;opacity:.75}
+.proof .eyebrow{position:absolute;top:22px;left:0;right:0;text-align:center}
+
+/* CLOSE */
+.close{background:#F4F1EC;text-align:center;padding:56px 48px 54px;border-radius:28px 28px 0 0}
+.close .step{display:inline-block;font-weight:800;font-size:13px;letter-spacing:2px;border:1.5px solid #111111;border-radius:999px;padding:7px 16px}
+.close h2{font-weight:700;font-size:32px;line-height:1.15;letter-spacing:-1px;margin:18px auto 24px;max-width:440px}
+
+/* FOOTER */
+.foot{background:#111111;color:#F4F1EC;padding:38px 40px 36px;text-align:center}
+.foot .logo{font-weight:800;font-size:20px;letter-spacing:-.5px;color:#FFFFFF}
+.foot .legal{font-size:11px;line-height:1.6;margin-top:16px;opacity:.8}
+.foot .addr{font-size:11px;line-height:1.6;margin-top:12px;opacity:.8}
+.foot .unsub{text-decoration:underline}
+</style>
+
+  <!-- HERO -->
+  <a class="hero" style="display:block" href="https://start.yourframework.com/start-online-visit/weightloss">
+    <div class="logo">framework</div>
+    <div class="copy">
+      <h1>Welcome! Your first step takes <em>less than 3 minutes.</em></h1>
+      <p>Same diet, same workouts, different body? You're not doing it wrong. Framework pairs you with a licensed provider, a GLP-1 if prescribed, and real people who answer. <b>One clear price. $0 membership fees.</b></p>
+      <span class="btn btn--light">GET STARTED</span>
+    </div>
+  </a>
+
+  <!-- WHY FRAMEWORK -->
+  <div class="why">
+    <div class="eyebrow">WHY FRAMEWORK</div>
+    <div class="icons">
+      <a href="https://start.yourframework.com/start-online-visit/weightloss">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 24.5 23.5 9H38a2 2 0 0 1 2 2v14.5L24.5 41a2 2 0 0 1-2.8 0L8 27.3a2 2 0 0 1 0-2.8z"/><circle cx="32" cy="17" r="3"/></svg>
+        <h3>One clear price.</h3>
+        <p>No membership fee on top.</p>
+      </a>
+      <a href="https://start.yourframework.com/start-online-visit/weightloss">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M40 23c0 8.3-7.2 15-16 15-2.4 0-4.6-.5-6.6-1.3L8 39l2.6-7.4C9 29.3 8 26.3 8 23 8 14.7 15.2 8 24 8s16 6.7 16 15z"/><path d="M17 22h.01M24 22h.01M31 22h.01"/></svg>
+        <h3>Real people who answer.</h3>
+        <p>Our support team gets named in reviews for fast, kind help.</p>
+      </a>
+      <a href="https://start.yourframework.com/start-online-visit/weightloss">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="15" r="7"/><path d="M10 40c1.5-8 7.2-12 14-12s12.5 4 14 12"/><path d="m30 36 3 3 6-6"/></svg>
+        <h3>A plan around you.</h3>
+        <p>Licensed clinicians, a dietitian and check-ins are included.</p>
+      </a>
+    </div>
+  </div>
+
+  <!-- BEST SELLERS -->
+  <div class="sell">
+    <div class="panel">
+      <div class="h2">Start with our best sellers</div>
+      <div class="cards">
+        <a class="card" href="https://start.yourframework.com/start-online-visit/weightloss">
+          <img src="asset:brand/assets/generated/2026-12-02-fw-welcome-weekly-planner.jpg" alt="Weekly planner with one day circled">
+          <div class="t">
+            <h3>Tirzepatide</h3>
+            <p>Our most chosen GLP-1. A weekly shot that helps you feel full sooner, if prescribed.</p>
+            <span class="price">One clear price, $0 membership fees</span>
+          </div>
+        </a>
+        <a class="card" href="https://start.yourframework.com/start-online-visit/weightloss">
+          <img src="asset:brand/assets/generated/2026-12-02-fw-welcome-closet-morning.jpg" style="object-position:62% 22%" alt="Morning light on a row of clothes">
+          <div class="t">
+            <h3>Semaglutide</h3>
+            <p>A weekly GLP-1 that helps quiet the cravings, if prescribed.</p>
+            <span class="price">One clear price, $0 membership fees</span>
+          </div>
+        </a>
+        <a class="card" href="https://start.yourframework.com/start-online-visit/weightloss">
+          <img src="asset:brand/assets/generated/2026-12-02-fw-welcome-dinner-plate.jpg" alt="A home-cooked plate of salmon, vegetables and grains">
+          <div class="t">
+            <h3>Dietitian support</h3>
+            <p>Someone to help with what's on your plate, in every plan.</p>
+            <span class="price">Included</span>
+          </div>
+        </a>
+      </div>
+      <a class="btn btn--light" href="https://start.yourframework.com/start-online-visit/weightloss">START MY VISIT</a>
+    </div>
+  </div>
+
+  <!-- PROOF -->
+  <a class="proof" style="display:block" href="https://start.yourframework.com/start-online-visit/weightloss">
+    <div class="eyebrow">WHAT CUSTOMERS SAY</div>
+    <div class="photo"></div>
+    <div class="quote">
+      <div class="mark">&ldquo;</div>
+      <blockquote>I was doing everything right, nothing worked. This finally did.</blockquote>
+      <div class="name">Karen S., 43, CA</div>
+    </div>
+  </a>
+
+  <!-- CLOSE -->
+  <div class="close">
+    <h2>Your first step takes less than 3 minutes.</h2>
+    <a class="btn btn--dark" href="https://start.yourframework.com/start-online-visit/weightloss">GET STARTED</a>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="foot">
+    <div class="logo">framework</div>
+    <p class="legal">Prescription required. A licensed provider decides if treatment is right for you. Individual results vary. The products offered by Framework are compounded medications prepared by licensed compounding pharmacies. Compounded medications are not FDA-approved and have not been evaluated by the FDA for safety or efficacy. Framework does not make or distribute Zepbound, Mounjaro, Wegovy or Ozempic, and has no affiliation with Eli Lilly or Novo Nordisk.</p>
+    <p class="addr">Framework LLC, 151 C. de San Francisco, San Juan, PR 00646 · (888) 412-0666 · support@yourframework.com · <a class="unsub" href="{% unsubscribe_url %}">Unsubscribe</a></p>
+  </div>
+
+</div>

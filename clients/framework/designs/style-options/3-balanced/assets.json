@@ -1,0 +1,8 @@
+{
+  "assets": [
+    {"id": "fw-welcome-closet-morning", "path": "brand/assets/generated/2026-12-02-fw-welcome-closet-morning.jpg", "use": "hero background (copy on photo) + Semaglutide card crop", "source": "generated"},
+    {"id": "fw-welcome-weekly-planner", "path": "brand/assets/generated/2026-12-02-fw-welcome-weekly-planner.jpg", "use": "Tirzepatide card", "source": "generated"},
+    {"id": "fw-welcome-dinner-plate", "path": "brand/assets/generated/2026-12-02-fw-welcome-dinner-plate.jpg", "use": "Dietitian support card", "source": "generated"},
+    {"id": "fw-welcome-walk-outdoors", "path": "brand/assets/generated/2026-12-02-fw-welcome-walk-outdoors.jpg", "use": "proof photo under the overlapping quote card", "source": "generated"}
+  ]
+}

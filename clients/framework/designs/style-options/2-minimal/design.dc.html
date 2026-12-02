@@ -1,0 +1,131 @@
+<div class="email">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #e9e6e0; font-family: 'Inter', Helvetica, Arial, sans-serif; color: #111111; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+.email { width: 600px; margin: 0 auto; background: #FFFFFF; }
+
+/* type: 3 sizes only — 38 headline, 17 body, 13 small */
+.h { font-size: 38px; line-height: 1.15; font-weight: 300; letter-spacing: -0.8px; }
+.b { font-size: 17px; line-height: 1.55; font-weight: 400; }
+.s { font-size: 15px; line-height: 1.5; font-weight: 600; letter-spacing: 2.2px; text-transform: uppercase; }
+
+.btn { display: inline-block; background: #111111; color: #FFFFFF; font-size: 15px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; padding: 18px 40px; border-radius: 8px; min-height: 54px; }
+
+/* HERO: copy on the full-bleed photo */
+.hero { position: relative; height: 745px; background: url("asset:brand/assets/generated/2026-12-02-minimal-hero-morning-window.jpg") center top / cover no-repeat; }
+.hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(250,247,242,0.92) 0%, rgba(250,247,242,0.82) 38%, rgba(250,247,242,0) 62%); }
+.hero-in { position: relative; padding: 36px 56px 0; text-align: center; }
+.logo { display: block; font-size: 17px; font-weight: 700; letter-spacing: 6px; text-transform: uppercase; }
+.hero .h { margin-top: 58px; }
+.hero .b { margin: 20px auto 0; max-width: 470px; color: #2a2a2a; }
+.hero .btn { margin-top: 28px; }
+
+/* WHY: big numbers on white, thin rules */
+.why { padding: 72px 56px 72px; text-align: center; }
+.why .h { margin-top: 14px; }
+.points { margin-top: 40px; border-top: 1px solid #d8d3cb; }
+.pt { display: flex; align-items: baseline; gap: 28px; padding: 26px 0; border-bottom: 1px solid #d8d3cb; text-align: left; }
+.num { flex: 0 0 64px; font-size: 38px; font-weight: 300; letter-spacing: -1px; color: #111111; }
+.pt .b { flex: 1; }
+.pt strong { font-weight: 600; }
+
+/* BEST SELLERS: one strong photo, then a clean list */
+.photo { display: block; width: 600px; height: 402px; object-fit: cover; }
+.best { padding: 64px 56px 72px; text-align: center; background: #F4F1EC; }
+.best .h { margin-top: 14px; }
+.list { margin-top: 36px; border-top: 1px solid #d8d3cb; text-align: left; }
+.item { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 24px 0; border-bottom: 1px solid #d8d3cb; }
+.item .name { font-size: 17px; font-weight: 600; }
+.item .b { margin-top: 4px; color: #3a3a3a; }
+.item { display: block; }
+.item .tag { display: block; margin-top: 10px; font-size: 13px; font-weight: 600; letter-spacing: 1.6px; text-transform: uppercase; color: #111111; line-height: 1.4; }
+.best .btn { margin-top: 40px; }
+
+/* QUOTE */
+.quote { padding: 80px 64px; text-align: center; }
+.quote .h { font-size: 38px; }
+.quote .s { margin-top: 26px; color: #5a5a5a; }
+
+/* CLOSE: full-bleed photo, headline in the wall area */
+.close { position: relative; height: 402px; background: url("asset:brand/assets/generated/2026-12-02-minimal-close-sofa-laptop.jpg") center / cover no-repeat; text-align: center; }
+.close::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(244,241,236,0.45) 0%, rgba(244,241,236,0) 55%); }
+.close-in { position: relative; padding: 52px 36px 0 236px; }
+.close .btn { margin-top: 24px; }
+
+/* FOOTER */
+.foot { background: #111111; color: #FFFFFF; padding: 52px 48px 48px; text-align: center; }
+.foot .logo { color: #FFFFFF; }
+.legal { margin-top: 24px; font-size: 12px; line-height: 1.6; color: #c9c6c0; }
+.links { margin-top: 20px; font-size: 12px; color: #FFFFFF; }
+.links a { text-decoration: underline; }
+</style>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-in">
+      <a class="logo" href="https://yourframework.com">Framework</a>
+      <h1 class="h">Welcome! Your first step takes less than 3 minutes.</h1>
+      <p class="b">Same diet, same workouts, different body? You're not doing it wrong. Framework pairs you with a licensed provider, a GLP-1 if prescribed, and real people who answer. One clear price. $0 membership fees.</p>
+      <a class="btn" href="https://start.yourframework.com/start-online-visit/weightloss">GET STARTED</a>
+    </div>
+  </div>
+
+  <!-- WHY FRAMEWORK -->
+  <a href="https://start.yourframework.com/start-online-visit/weightloss" style="display:block">
+  <div class="why">
+    <p class="s">Why Framework</p>
+    <div class="points">
+      <div class="pt"><span class="num">01</span><p class="b">One clear price. No membership fee on top.</p></div>
+      <div class="pt"><span class="num">02</span><p class="b">Real people who answer. Our support team gets named in reviews for fast, kind help.</p></div>
+      <div class="pt"><span class="num">03</span><p class="b">A plan around you. Licensed clinicians, a dietitian and check-ins are included.</p></div>
+    </div>
+  </div>
+  </a>
+
+  <!-- BEST SELLERS -->
+  <a href="https://start.yourframework.com/start-online-visit/weightloss"><img class="photo" src="asset:brand/assets/generated/2026-12-02-minimal-kitchen-plate.jpg" alt="A simple plate of salmon, greens and berries on a stone counter"></a>
+  <div class="best">
+    <h2 class="h">Start with our best sellers</h2>
+    <p class="b" style="margin-top:14px;color:#3a3a3a">One clear price, $0 membership fees.</p>
+    <div class="list">
+      <a class="item" href="https://start.yourframework.com/start-online-visit/weightloss">
+        <div><p class="name">Tirzepatide</p><p class="b">Our most chosen GLP-1. A weekly shot that helps you feel full sooner, if prescribed.</p></div>
+      </a>
+      <a class="item" href="https://start.yourframework.com/start-online-visit/weightloss">
+        <div><p class="name">Semaglutide</p><p class="b">A weekly GLP-1 that helps quiet the cravings, if prescribed.</p></div>
+      </a>
+      <a class="item" href="https://start.yourframework.com/start-online-visit/weightloss">
+        <div><p class="name">Dietitian support · Included</p><p class="b">Someone to help with what's on your plate, in every plan.</p></div>
+      </a>
+    </div>
+    <a class="btn" href="https://start.yourframework.com/start-online-visit/weightloss">START MY VISIT</a>
+  </div>
+
+  <!-- QUOTE -->
+  <a href="https://start.yourframework.com/start-online-visit/weightloss" style="display:block">
+  <div class="quote">
+    <p class="s">What customers say</p>
+    <p class="h" style="margin-top:22px">“I was doing everything right, nothing worked. This finally did.”</p>
+    <p class="s">Karen S., 43, CA</p>
+  </div>
+  </a>
+
+  <!-- CLOSE -->
+  <div class="close">
+    <div class="close-in">
+      <h2 class="h">Your first step takes less than 3 minutes.</h2>
+      <a class="btn" href="https://start.yourframework.com/start-online-visit/weightloss">GET STARTED</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="foot">
+    <a class="logo" href="https://yourframework.com">Framework</a>
+    <p class="legal">Prescription required. A licensed provider decides if treatment is right for you. Individual results vary. The products offered by Framework are compounded medications prepared by licensed compounding pharmacies. Compounded medications are not FDA-approved and have not been evaluated by the FDA for safety or efficacy. Framework does not make or distribute Zepbound, Mounjaro, Wegovy or Ozempic, and has no affiliation with Eli Lilly or Novo Nordisk.</p>
+    <p class="legal">Framework LLC, 151 C. de San Francisco, San Juan, PR 00646 · <a href="tel:+18884120666">(888) 412-0666</a> · <a href="mailto:support@yourframework.com">support@yourframework.com</a></p>
+    <p class="links"><a href="{% unsubscribe_url %}">Unsubscribe</a></p>
+  </div>
+</div>
+

@@ -1,0 +1,8 @@
+{
+  "assets": [
+    {"id": "fw-hero-closet-morning", "path": "brand/assets/generated/2026-12-02-fw-hero-closet-morning.jpg", "source": "generated", "use": "hero arch photo"},
+    {"id": "fw-phone-support-table", "path": "brand/assets/generated/2026-12-02-fw-phone-support-table.jpg", "source": "generated", "use": "Why Framework polaroid"},
+    {"id": "fw-weekly-planner", "path": "brand/assets/generated/2026-12-02-fw-weekly-planner.jpg", "source": "generated", "use": "Tirzepatide feature card; Semaglutide circle (coffee crop)"},
+    {"id": "fw-balanced-plate", "path": "brand/assets/generated/2026-12-02-fw-balanced-plate.jpg", "source": "generated", "use": "Dietitian support circle"}
+  ]
+}
