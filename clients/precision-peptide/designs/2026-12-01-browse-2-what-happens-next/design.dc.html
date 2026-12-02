@@ -20,15 +20,16 @@ a{text-decoration:none;color:inherit}
 .hero .sub{margin:14px auto 0;max-width:420px;font-size:16px;line-height:1.5;color:#DAD6EA}
 .hero .btn{margin-top:22px}
 
-.prod{margin:44px 30px 0;background:#F7F3EE;border:2px solid #1A1838;border-radius:8px;display:flex;align-items:center;color:#1A1838;overflow:hidden}
-.prod .img{flex:0 0 200px;height:250px;background:#EDE7DF}
-.prod .img div{width:100%;height:100%;background:url('https://lh3.googleusercontent.com/d/1OVNaUQ0vpTBempdMgZ6dX_tCGeX8x8gd=w1000') center 55%/auto 140% no-repeat}
-.prod .tx{flex:1;padding:22px 26px}
-.prod .nm{font-family:'Playfair Display',serif;font-size:32px;font-weight:700}
-.prod .pr{margin-top:6px;font-size:16px;color:#4A4760}
-.prod .pr b{font-size:22px;color:#A8774F}
-.prod .btn{margin-top:16px;padding:15px 30px}
-.prod .re{margin-top:10px;font-size:15px;color:#4A4760;line-height:1.4}
+.grid{margin:44px 30px 0;color:#1A1838;text-align:center}
+.grid .gh{font-family:'Playfair Display',serif;font-size:28px;font-weight:500}
+.grid .row{display:flex;gap:12px;margin-top:20px}
+.grid .cell{flex:1;width:0;background:#fff;border:2px solid #1A1838;border-radius:8px;padding:0 0 18px;overflow:hidden;display:block}
+.grid .v{height:190px;background-color:#EDE7DF;background-position:center 55%;background-size:auto 140%;background-repeat:no-repeat}
+.grid .g{margin-top:14px;font-size:15px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#A8774F}
+.grid .nm{margin-top:4px;font-family:'Playfair Display',serif;font-size:22px;font-weight:700}
+.grid .pr{margin-top:6px;font-size:15px;color:#4A4760;line-height:1.35}
+.grid .pr b{display:block;font-size:20px;color:#1A1838}
+.grid .re{margin-top:16px;font-size:16px;color:#4A4760;line-height:1.4}
 
 .steps{padding:50px 34px 30px}
 .steps h2{text-align:center;font-family:'Playfair Display',serif;font-size:30px;font-weight:500;color:#1A1838}
@@ -54,35 +55,35 @@ a{text-decoration:none;color:inherit}
 
 <a href="https://www.precisionpeptidecompany.com/protocols"><div class="bar"><img src="https://www.precisionpeptidecompany.com/images/logo/logo-full-light.svg" alt="Precision Pep Co"></div></a>
 
-<a href="https://www.precisionpeptidecompany.com/protocols/semaglutide"><div class="hero">
+<a href="https://www.precisionpeptidecompany.com/protocols"><div class="hero">
   <div class="eye">Before you start</div>
   <h1>What happens <em>when you start</em></h1>
-  <p class="sub">Semaglutide, as low as $159.67/month. Here's each step, from the assessment to your door.</p>
-  <span class="btn">View Protocol</span>
+  <p class="sub">Whichever protocol caught your eye, here's each step, from the assessment to your door.</p>
+  <span class="btn">View Protocols</span>
 </div></a>
 
-<a href="https://www.precisionpeptidecompany.com/protocols/semaglutide"><div class="prod">
-  <div class="img"><div></div></div>
-  <div class="tx">
-    <div class="nm">Semaglutide</div>
-    <div class="pr">As low as <b>$159.67</b>/month</div>
-    <span class="btn btn--dark">View Protocol</span>
-    <div class="re">If the clinician says it's not right for you, you don't pay for the medication.</div>
+<div class="grid">
+  <div class="gh">Protocols for every goal</div>
+  <div class="row">
+    <a href="https://www.precisionpeptidecompany.com/protocols/semaglutide" class="cell"><div class="v" style="background-image:url('https://lh3.googleusercontent.com/d/1OVNaUQ0vpTBempdMgZ6dX_tCGeX8x8gd=w1000')"></div><div class="g">Weight loss</div><div class="nm">Semaglutide</div><div class="pr">Starting from <b>$159.67</b>/mo</div></a>
+    <a href="https://www.precisionpeptidecompany.com/protocols/sermorelin" class="cell"><div class="v" style="background-image:url('https://lh3.googleusercontent.com/d/11kgyQpHEuvSVUvVi4urioYCxqNInCqQE=w1000')"></div><div class="g">Performance</div><div class="nm">Sermorelin</div><div class="pr">Starting from <b>$199</b>/mo</div></a>
+    <a href="https://www.precisionpeptidecompany.com/protocols/nad-plus" class="cell"><div class="v" style="background-image:url('https://lh3.googleusercontent.com/d/1xgjV6lUuqU4F4duqI1pNsN_cbZKZgfYN=w1000')"></div><div class="g">Longevity</div><div class="nm">NAD+</div><div class="pr">Starting from <b>$179</b>/mo</div></a>
   </div>
-</div></a>
+  <a href="https://www.precisionpeptidecompany.com/protocols"><div class="re">If the clinician says it's not right for you, you don't pay for the medication.</div></a>
+</div>
 
-<a href="https://www.precisionpeptidecompany.com/protocols/semaglutide"><div class="steps">
+<a href="https://www.precisionpeptidecompany.com/protocols"><div class="steps">
   <h2>Three steps, start to finish</h2>
   <div class="st"><div class="n">1</div><div><h3>The assessment</h3><p>A short, secure set of questions about your goals and your medical history.</p></div></div>
   <div class="line"></div>
-  <div class="st"><div class="n">2</div><div><h3>Who reviews it</h3><p>A licensed US clinician. They decide if this protocol is right for you. If it isn't, your care team tells you.</p></div></div>
+  <div class="st"><div class="n">2</div><div><h3>Who reviews it</h3><p>A licensed US clinician. They decide if a protocol is right for you. If it isn't, your care team tells you.</p></div></div>
   <div class="line"></div>
   <div class="st"><div class="n">3</div><div><h3>If it's prescribed</h3><p>A US 503A pharmacy fills it and ships it free, in discreet packaging, with the supplies and step-by-step instructions.</p></div></div>
   <div class="band">Self-pay. No insurance needed. No hidden fees.</div>
 </div></a>
 
 <div class="cta">
-  <a href="https://www.precisionpeptidecompany.com/protocols/semaglutide"><span class="btn btn--dark">View Protocol</span></a>
+  <a href="https://www.precisionpeptidecompany.com/protocols"><span class="btn btn--dark">View Protocols</span></a>
   <a href="https://www.precisionpeptidecompany.com/contact"><p style="margin-top:16px;font-size:16px;font-weight:700;color:#A8774F">Questions first? Talk to us →</p></a>
 </div>
 
