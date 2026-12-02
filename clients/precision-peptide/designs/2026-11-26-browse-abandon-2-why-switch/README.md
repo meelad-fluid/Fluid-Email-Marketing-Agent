@@ -1,6 +1,6 @@
 # Browse Abandonment Email #2 — Why people switch (1 day after #1)
 Review link: fluid-email-marketing-agent-production.up.railway.app/r/ufznx3TQPdlnYHSKup65nxCz
-Status: replaced 2026-12-01 by designs/2026-12-01-browse-2-what-happens-next + 2b patch · do not build
+Status: deleted 2026-12-02 (Gloria: "delete this whole email") · replaced by designs/2026-12-01-browse-2-what-happens-next + 2b patch · do not build or push
 Copy: copy/abandonment-flows.md (Browse abandonment, Email #2) · rewritten 2026-11-26 (no code)
 Subject: The difference you can actually check · Preview: Ticker, clinicians, testing
 From: Sarah from The Precision Peptide Company

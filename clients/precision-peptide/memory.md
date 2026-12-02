@@ -117,6 +117,7 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-12-02 · Gloria: "the product you used has no logo, use the one with logo" → site renders (/images/products/*.png) have NO logo on the label; always use the Drive ALPHA shots. Swapped in Site Abandonment #2 (hero arch) and Browse #2. Republished + resolved logo comments; "stick to v3" left open (v3 not saved).
 - 2026-12-02 · Gloria browse comments: #1 rebuilt for Recovery Patch viewers (box on plinth, $375/$528, Save $153, needle-free line, View Patch → store, icon bar removed); #2 heading centered + sub + View Protocol above the fold, product card below the photo on plain cream bg, logo vial, trust icons → ✓ (no CSE/MD letter circles); #3 now Recovery Patch ($375 → $318.75 with WELCOME15, WELCOME15 line in hero, icon bar removed). All republished + resolved. QC open: Precision Pep Co naming (client rule), $153 off = 29% > 25% max (store's own price), 20-min figure (client answer 12-01).
 - 2026-12-02 · preference (Gloria): product images must show the brand logo on the packaging.
+- 2026-12-02 · Gloria comment on old Browse #2 "Why people switch" (2026-11-26): "delete this whole email" → marked deleted in its README (do not build/push), comments resolved. Not republished. Can't remove the page itself; it may still show on the browse flow page until an admin removes it.
 
 ## Open questions
 - Which products are "portal-only"? (client: keep them out of emails)
