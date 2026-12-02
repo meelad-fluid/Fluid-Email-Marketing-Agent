@@ -120,6 +120,7 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-12-02 · Gloria comment on old Browse #2 "Why people switch" (2026-11-26): "delete this whole email" → marked deleted in its README (do not build/push), comments resolved. Not republished. Can't remove the page itself; it may still show on the browse flow page until an admin removes it.
 
 - 2026-12-02 · Gloria pop-up feedback (CTIA/Twilio): Step 3 consent adds "Message frequency varies. Reply HELP for help." + SMS Terms (→ /terms-of-service §8, the site has no separate SMS page) and Privacy Policy (→ /privacy-policy) links; sub → "We only message about your orders and new offers."; Steps 1 + 4 "first order" → "first month" (rule: always "first month" for WELCOME15). Republished. QC still open only on Precision Pep Co naming (client rule).
+- 2026-12-02 · Gloria comment on Site Abandonment #1: hero button → "Get Started Now" (links precisionpep.co/getstarted); bottom button stays "View Protocols and Pricing". Republished + resolved. QC open: headline vague (her verbatim), Precision Pep Co disclaimer (client rule), top vs bottom CTA mismatch.
 
 ## Open questions
 - Which products are "portal-only"? (client: keep them out of emails)
