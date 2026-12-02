@@ -1,0 +1,119 @@
+<div class="email">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap');
+.email,.email *{box-sizing:border-box;margin:0;padding:0}
+.email{width:600px;margin:0 auto;background:#FFFFFF;overflow:hidden;font-family:'Montserrat',Helvetica,Arial,sans-serif;color:#111111}
+.email a{text-decoration:none;color:inherit;display:block}
+.email a.btn{display:inline-block;font-weight:600;font-size:15px;letter-spacing:.4px;padding:15px 28px}
+.email a.btn--light{background:#FFFFFF;color:#111111}
+.email a.btn--dark{background:#111111;color:#FFFFFF}
+
+/* 1. Offer bar */
+.bar{background:#111111;color:#FFFFFF;text-align:center;font-size:13px;font-weight:500;letter-spacing:.3px;padding:11px 16px}
+.bar b{font-weight:700;letter-spacing:1.5px}
+
+/* 2. Hero: logo, headline, offer and button on the photo */
+.hero{position:relative;height:620px;overflow:hidden;color:#FFFFFF}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 8%}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,10,10,.55) 0%,rgba(10,10,10,0) 18%,rgba(10,10,10,0) 40%,rgba(10,10,10,.6) 62%,rgba(10,10,10,.88) 100%)}
+.hero .logo{position:absolute;top:22px;left:0;right:0;text-align:center;z-index:2}
+.hero .logo .t{font-size:20px;font-weight:500;letter-spacing:6px}
+.hero .logo .s{font-size:9px;letter-spacing:8px;opacity:.8;margin-top:3px}
+.hero .copy{position:absolute;left:36px;right:36px;bottom:34px;z-index:2;text-align:center}
+.hero h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:56px;line-height:1}
+.hero h1 em{font-style:italic;font-weight:500}
+.hero .sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px;margin-top:8px}
+.hero p{font-size:16px;line-height:1.5;margin:10px auto 0;max-width:440px}
+.hero p b{font-weight:700}
+.hero .code{display:inline-block;margin-top:16px;border:1px solid rgba(255,255,255,.85);padding:11px 26px;font-size:14px;font-weight:700;letter-spacing:4px}
+.hero .btn{margin-top:14px}
+
+/* 3. Brand band */
+.band{background:#E9E4DC;text-align:center;padding:42px 44px 40px}
+.band .k{font-size:12px;font-weight:700;letter-spacing:4px}
+.band h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:44px;line-height:1.02;margin-top:10px}
+.band h2 em{font-style:italic}
+.band p{font-size:16px;line-height:1.55;margin-top:14px}
+.band .fit{font-size:14px;color:#6B6B6B;margin-top:10px}
+
+/* 4. Two-up product grid */
+.grid{display:flex;gap:10px;padding:10px 10px 36px;background:#FFFFFF}
+.grid .p{flex:1;text-align:center}
+.grid .ph{background:#EDEDED;height:340px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.grid .ph img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.grid .n{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;margin-top:14px;line-height:1.1}
+.grid .m{font-size:13px;font-weight:600;letter-spacing:2px;margin-top:6px}
+.grid .btn{display:block !important;margin-top:14px}
+
+/* 5. Offer card floating on a lifestyle photo */
+.scene{position:relative;height:620px;overflow:hidden}
+.scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 10%}
+.scene .card{position:absolute;left:28px;bottom:30px;width:330px;background:#FFFFFF;padding:24px 24px 22px;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.scene .k{font-size:11px;font-weight:700;letter-spacing:3.5px}
+.scene .v{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:78px;line-height:.95;margin-top:6px}
+.scene .g{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;line-height:1.1}
+.scene .o{font-size:14px;line-height:1.5;margin-top:10px}
+.scene .code{display:inline-block;margin-top:12px;border:1px solid #111111;padding:9px 18px;font-size:16px;font-weight:700;letter-spacing:4px}
+.scene .d{font-size:12px;font-weight:600;margin-top:10px;color:#444444}
+
+/* 6. Close */
+.close{background:#111111;color:#FFFFFF;text-align:center;padding:40px 24px 30px}
+.close .t{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:30px}
+.fine{font-size:12px;color:#C9C3B9;line-height:1.7;margin-top:14px}
+.foot{border-top:1px solid #333333;margin-top:26px;padding-top:20px;font-size:12px;letter-spacing:4px;font-weight:600}
+.foot .links{font-size:12px;color:#C9C3B9;margin-top:10px;letter-spacing:1px;font-weight:400}
+</style>
+
+  <a href="https://georgrothlosangeles.com/collections/mens-tee-shirts-new/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core"><div class="bar">Today only: a $50 gift card on orders over $50 · Code <b>RAINCHECK</b></div></a>
+
+  <div class="hero">
+    <img src="asset:brand/assets/generated/2026-12-01-man-white-pima-ls-front-tuck-cognac-belt-window-v2.jpg" alt="Man in the white Georg Roth Pima Long-Sleeve Crew looking out a rain-streaked window">
+    <a href="https://georgrothlosangeles.com/"><div class="logo"><div class="t">GEORG ROTH</div><div class="s">LOS ANGELES</div></div></a>
+    <div class="copy">
+      <a href="https://georgrothlosangeles.com/collections/mens-tee-shirts-new/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core"><h1>Rainy day in <em>Los Angeles</em></h1>
+      <div class="sub">A $50 gift card for your next purchase</div>
+      <p>Order over $50 with code <b>RAINCHECK</b> and we’ll email you a $50 gift card for your next purchase.</p>
+      <div class="code">RAINCHECK</div></a><br>
+      <a class="btn btn--light" href="https://georgrothlosangeles.com/collections/mens-tee-shirts-new/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core">Shop the Pima Long-Sleeve Crew</a>
+    </div>
+  </div>
+
+  <a href="https://georgrothlosangeles.com/collections/mens-tee-shirts-new/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core"><div class="band">
+    <div class="k">THE ONE TO WEAR</div>
+    <h2>The Pima <em>Long-Sleeve</em> Crew</h2>
+    <p>Cut from 100% Pima cotton with a tailored fit, it's soft enough to wear on its own and polished enough to wear under a sport coat.</p>
+    <div class="fit">Trim fit. Between sizes? Go up one.</div>
+  </div></a>
+
+  <div class="grid">
+    <div class="p">
+      <a href="https://georgrothlosangeles.com/collections/mens-tee-shirts-new/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core"><div class="ph"><img src="asset:brand/assets/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core/1.jpg" alt="Georg Roth Pima Long-Sleeve Crew in White"></div>
+      <div class="n">The Pima Long-Sleeve Crew</div><div class="m">WHITE · $138</div></a>
+      <a class="btn btn--dark" href="https://georgrothlosangeles.com/collections/mens-tee-shirts-new/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core">Shop White</a>
+    </div>
+    <div class="p">
+      <a href="https://georgrothlosangeles.com/collections/mens-tee-shirts-new/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core"><div class="ph"><img src="https://georgrothlosangeles.com/cdn/shop/files/TCLS-80532_Chocolate_1NP.png?v=1788112226" alt="Georg Roth Pima Long-Sleeve Crew in Chocolate"></div>
+      <div class="n">The Pima Long-Sleeve Crew</div><div class="m">CHOCOLATE · $138</div></a>
+      <a class="btn btn--dark" href="https://georgrothlosangeles.com/collections/mens-tee-shirts-new/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core">Shop Chocolate</a>
+    </div>
+  </div>
+
+  <a href="https://georgrothlosangeles.com/collections/mens-tee-shirts-new/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core"><div class="scene">
+    <img src="asset:brand/assets/generated/2026-12-01-man-white-pima-ls-tuck-cognac-belt-rainy-window.jpg" alt="The white Pima Long-Sleeve Crew, tucked with a cognac belt, by a rainy window">
+    <div class="card">
+      <div class="k">YOUR RAIN CHECK</div>
+      <div class="v">$50</div>
+      <div class="g">gift card for your next purchase</div>
+      <div class="o">Place an order over $50 with code RAINCHECK and we'll email you a $50 gift card.</div>
+      <div class="code">RAINCHECK</div>
+      <div class="d">Ends Tuesday, December 1 at 11:59 p.m. PT</div>
+    </div>
+  </div></a>
+
+  <div class="close">
+    <a href="https://georgrothlosangeles.com/collections/mens-tee-shirts-new/products/luxury-crew-neck-long-sleeves-pima-cotton-tcls-core"><div class="t">With love from Los Angeles</div>
+    <p class="fine">One $50 gift card per qualifying order. Offer ends Tuesday, December 1 at 11:59 p.m. PT.<br>Complimentary U.S. shipping on orders over $150.</p></a>
+    <div class="foot"><a href="https://georgrothlosangeles.com/">GEORG ROTH LOS ANGELES</a><div class="links">Manage preferences &nbsp;|&nbsp; Unsubscribe</div></div>
+  </div>
+
+</div>

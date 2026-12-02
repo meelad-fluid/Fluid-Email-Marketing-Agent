@@ -16,6 +16,29 @@ The biggest lesson from Fluid's past designs. It outranks every rule below.
 
 QA: scroll the render and ask of each section "is there a visual here doing the explaining?" Any section that is mostly text gets redesigned before anyone sees it.
 
+## 0b. The top of the email: consider an overlay (Meelad, 2026-12-01)
+
+Situational, not a rule for every email. The common miss is a **blocky top**: text block →
+flat photo in a frame → text block, with each piece in its own box. When the reference and the
+photo allow it, put the hero copy **on** the photo instead: headline, subline, button (and code)
+in the photo's quiet area over a gradient scrim, never over a face or the product, crop ~560–620px
+so the button stays in the first 650px. A serif headline with an italic phrase works well there.
+
+It's one hero option among the others (split hero, type-led hero, product on a color field).
+Pick by what the chosen reference does and what the photo can carry.
+
+**Below the hero the email flows like a regular email**, following the chosen reference's
+sections: product grids, icon rows, comparison blocks, reviews, offer card. A healthy mix:
+an occasional section title or offer on a texture or photo is fine, but never overlay text on
+every image. Over-overlaid emails feel generated.
+
+**Always start from a reference**, never from scratch: the style picked from Fluid's email library
+(style_options / choose_style) and the client's own past designs (brand/library.md). The hero
+treatment and the section order come from that reference, adapted to the brand.
+
+Hero overlay examples: `references/examples/overlays/` (internal, layout only; never name its source).
+Approved worked example (Meelad, 2026-12-01): Georg Roth `designs/2026-12-01-la-rain-check-50-example`. Offer bar → overlay hero → brand-color band → two-up product grid → offer card floating on a lifestyle photo → footer, built from a library reference. Compare with the blocky `designs/2026-12-01-la-rain-check-50`.
+
 ## 1. Above the fold: headline, subheadline, offer, button
 
 Every designed email opens with these four, in this order, before anything else of
@@ -30,7 +53,7 @@ drive the click to the website.
 - **Button**: one primary button.
 
 The fold: keep the button within roughly the first **650px** of the 600px-wide email
-(the preview script checks this). The hero image goes **behind** the text or **after**
+(the preview script checks this). The hero image goes **behind** the text (rule 0b) or **after**
 the button, never between the headline and the button. A big product shot above the
 offer pushes it out of view.
 

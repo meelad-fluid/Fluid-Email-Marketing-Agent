@@ -18,7 +18,7 @@
 //   ],
 //   "exit_if_ordered": true                              → flow filter: has not placed an order since starting this flow
 // }
-import { metricByName } from "./metrics";
+import { orderMetric } from "./metrics";
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join, resolve, sep } from "node:path";
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -169,9 +169,9 @@ export async function buildFlow(o: { clientsDir: string; folder: string; planRel
   const entry = compile(plan.steps, ctx, actions);
   let profile_filter: any = null;
   if (plan.exit_if_ordered) {
-    const placed = await metricByName(key, "Placed Order");
+    const placed = await orderMetric(o.db, client.id, key);
     if (placed) profile_filter = { condition_groups: [{ conditions: [{ type: "profile-metric", metric_id: placed.id, measurement: "count", measurement_filter: { type: "numeric", operator: "equals", value: 0 }, timeframe_filter: { type: "date", operator: "flow-start" } }] }] };
-    else manual.push('Add the flow filter "Placed Order zero times since starting this flow" (no Placed Order metric found).');
+    else manual.push('Add the flow filter "Placed Order zero times since starting this flow" (no order metric found).');
   }
   const name = `FC | ${plan.name} (draft)${o.freshCopy ? ` ${new Date().toISOString().slice(0, 10)}` : ""}`;
   const body = (pf: any) => ({ data: { type: "flow", attributes: { name, definition: { triggers: [trigger], profile_filter: pf, entry_action_id: entry, actions } } } });

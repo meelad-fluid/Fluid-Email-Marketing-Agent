@@ -22,3 +22,5 @@ Read before any work for this client. Append (dated) after every change. Rules h
 
 ## Assets
 <!-- - brand/assets/<file> — what it is, how it was made -->
+
+- 2026-12-01: Order metric switched to the API "Ordered Product" metric (SNNJpX) via the new `/fluid order-metric` setting. The API "Placed Order" has events but $0 value, which is why recaps showed orders with $0 revenue. Reporting sync, Placed Order / lapsed segments and flow "hasn't ordered" filters now use it. Note: "Order Paid" (API) carries ~2.3x more value over 90 days ($1.6M vs $681K); worth confirming with the client which one matches their real revenue.

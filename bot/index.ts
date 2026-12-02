@@ -332,6 +332,44 @@ app.command("/fluid", async ({ command, ack, respond }) => {
     await audit({ team_id: TEAM_ID, channel_id: command.channel_id, user_id: command.user_id, client_id: c.id, outcome: "setting", reason: `proactive = ${JSON.stringify(p)}` });
     return reply(`Done. ${show()}`);
   }
+  // Which Klaviyo metric counts as an order for this client (reporting revenue, purchase segments, flow exits).
+  if (sub === "order-metric") {
+    const c = await clientForChannel(command.channel_id, TEAM_ID);
+    if (!c) return reply("Run this inside the client's channel.");
+    const { keyFor } = await import("../lib/klaviyo/audiences");
+    const { klaviyoAll } = await import("../lib/klaviyo/api");
+    const { metricActivity, orderMetric, orderMetricSetting, pickActiveMetric, ORDER_METRIC_QUESTION } = await import("../lib/klaviyo/metrics");
+    let key: string;
+    try { key = await keyFor(db(), c.id); } catch { return reply(`${c.name} has no Klaviyo connection yet.`); }
+    const metrics = (await klaviyoAll<any>(key, "/metrics/")).data;
+    const label = (m: any) => `${m.attributes.name} (${m.attributes.integration?.name ?? "API"}, \`${m.id}\`)`;
+    const want = command.text.trim().split(/\s+/).slice(1).join(" ").trim();
+    if (!want) {
+      const set = await orderMetricSetting(db(), c.id);
+      const cur = await orderMetric(db(), c.id, key, metrics).catch(() => undefined);
+      const cands = metrics.filter((m: any) => /order|purchase|paid/i.test(m.attributes.name) && !/refund|cancel|void|flag|fulfil/i.test(m.attributes.name));
+      const lines: string[] = [];
+      for (const m of cands) { const a = await metricActivity(key, m.id); lines.push(`• ${label(m)}: ${a ? `${a.count.toLocaleString()} events, $${Math.round(a.value).toLocaleString()} in 90 days` : "no data"}`); }
+      return reply(`${c.name}'s order metric: *${cur ? label(cur) : "none found"}*${set ? "" : " (default)"}.\nOrder-like metrics:\n${lines.join("\n")}\nAdmins: \`/fluid order-metric <name or id>\`, or \`/fluid order-metric default\` to go back to Placed Order.`);
+    }
+    if (!config.adminUserIds().includes(command.user_id)) return reply("Only Fluid admins can change that.");
+    if (want.toLowerCase() === "default") {
+      await db().from("profile_answers").delete().eq("client_id", c.id).eq("question_id", ORDER_METRIC_QUESTION);
+    } else {
+      const byId = metrics.find((m: any) => m.id === want);
+      const hits = byId ? [byId] : metrics.filter((m: any) => m.attributes.name.toLowerCase() === want.toLowerCase());
+      if (!hits.length) return reply(`No metric called "${want}" in ${c.name}'s Klaviyo. Run \`/fluid order-metric\` to see the options.`);
+      const m = await pickActiveMetric(key, hits);
+      const { error } = await db().from("profile_answers").upsert({ client_id: c.id, question_id: ORDER_METRIC_QUESTION, answer: { id: m.id, name: m.attributes.name, integration: m.attributes.integration?.name ?? "API" }, updated_at: new Date().toISOString() });
+      if (error) return reply(`Couldn't save it: ${error.message}`);
+    }
+    const now = await orderMetric(db(), c.id, key, metrics).catch(() => undefined);
+    await audit({ team_id: TEAM_ID, channel_id: command.channel_id, user_id: command.user_id, client_id: c.id, outcome: "setting", reason: `order_metric = ${now?.id ?? "none"}` });
+    await reply(`Done. ${c.name}'s orders and revenue now come from ${now ? label(now) : "Placed Order"}. Re-syncing the reporting data now…`);
+    const { syncKlaviyo } = await import("../lib/klaviyo/sync");
+    const r = await syncKlaviyo(c.id).catch((e: any) => ({ ok: false as const, error: e.message as string }));
+    return reply(r.ok ? `Re-sync done for ${c.name}. Reports, segments and flow exits use the new metric from now on.` : `The re-sync failed: ${(r as any).error}`);
+  }
   if (["shopify", "shopify-discounts", "klaviyo-drafts"].includes(sub)) {
     if (!config.adminUserIds().includes(command.user_id)) return reply("Only Fluid admins can do that.");
     const c = await clientForChannel(command.channel_id, TEAM_ID);
@@ -361,7 +399,7 @@ app.command("/fluid", async ({ command, ack, respond }) => {
     await audit({ team_id: TEAM_ID, channel_id: command.channel_id, user_id: command.user_id, client_id: c.id, outcome: "linked", reason: existing && existing.id !== c.id ? `relinked from ${existing.folder}` : undefined });
     return reply(`Linked. This channel now belongs to *${c.name}*, and I'll only work on ${c.name} here.`);
   }
-  return reply("`/fluid onboard Client Name` (inside the client's internal channel) links the channel to the client and posts an upload link for their onboarding doc and Klaviyo or Customer.io key. Mention me with what you need for this channel's client, like `@Fluid write the copy for the cacao guide`, then reply in the thread to keep going.\n`/fluid status` shows which client this channel belongs to. Admins: `/fluid link <folder>`, `/fluid unlink`, `/fluid shopify` (connect link), `/fluid klaviyo-drafts on|off`, `/fluid shopify-discounts on|off`, `/fluid proactive` (weekly report, wins, approval reminders), `/fluid timezone`, `/fluid style-options` (the welcome email in three design styles for the client to pick the account's look), `/fluid popups` (the client's pop-up style page), `/fluid keys` (update the stored Klaviyo, Customer.io or Shopify keys).");
+  return reply("`/fluid onboard Client Name` (inside the client's internal channel) links the channel to the client and posts an upload link for their onboarding doc and Klaviyo or Customer.io key. Mention me with what you need for this channel's client, like `@Fluid write the copy for the cacao guide`, then reply in the thread to keep going.\n`/fluid status` shows which client this channel belongs to. Admins: `/fluid link <folder>`, `/fluid unlink`, `/fluid shopify` (connect link), `/fluid klaviyo-drafts on|off`, `/fluid shopify-discounts on|off`, `/fluid proactive` (weekly report, wins, approval reminders), `/fluid timezone`, `/fluid order-metric` (which Klaviyo metric counts as an order), `/fluid style-options` (the welcome email in three design styles for the client to pick the account's look), `/fluid popups` (the client's pop-up style page), `/fluid keys` (update the stored Klaviyo, Customer.io or Shopify keys).");
 });
 
 // After a client submits the onboarding form: audits, then the onboarding skill, posted in their channel.

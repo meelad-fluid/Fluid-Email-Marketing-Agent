@@ -59,3 +59,5 @@ Read before any work for this client. Append (dated) after every change. Rules h
 
 Email platform: Klaviyo
 Website: https://georgrothlosangeles.com/
+- 2026-12-01 · design · Meelad: the raincheck v1 top was blocky (text → flat photo → text). Overlaying the hero copy on the photo is an option to consider for the top, situational, not every email; the rest flows like a regular email from a library reference, a healthy mix. He didn't like an all-overlay generated version (deleted). Approved v9 untouched.
+- 2026-12-01 · design · Built designs/2026-12-01-la-rain-check-50-example for Meelad: same approved copy, structure from a library reference (overlay hero → stone band → two-up White/Chocolate grid → $50 card on a lifestyle photo). Example only, not published.

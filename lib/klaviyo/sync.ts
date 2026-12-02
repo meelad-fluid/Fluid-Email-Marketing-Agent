@@ -1,5 +1,5 @@
 import { supabaseAdmin } from "../supabase/admin";
-import { metricByName } from "./metrics";
+import { orderMetric } from "./metrics";
 import { klaviyo, klaviyoAll } from "./api";
 
 // Copies one client's Klaviyo campaigns (email + SMS), campaign stats, flows and flow stats into
@@ -33,9 +33,9 @@ const add = (c: Counts, s: Record<string, number>) => {
   c.spam_complaints += s.spam_complaints ?? 0;
 };
 
-async function placedOrderMetric(key: string): Promise<string> {
-  const metric = await metricByName(key, "Placed Order");
-  if (!metric) throw new Error("No 'Placed Order' metric in this Klaviyo account, so revenue can't be attributed");
+async function placedOrderMetric(db: { from: (t: string) => any }, clientId: string, key: string): Promise<string> {
+  const metric = await orderMetric(db, clientId, key);
+  if (!metric) throw new Error("No 'Placed Order' metric in this Klaviyo account, so revenue can't be attributed. If orders are tracked on another metric, an admin can set it with /fluid order-metric");
   return metric.id;
 }
 
@@ -208,7 +208,7 @@ export async function syncKlaviyo(clientId: string, startedBy?: string): Promise
     const { data: key, error } = await db.rpc("get_connection_secret", { p_client: clientId, p_provider: "klaviyo" });
     if (error || !key) throw new Error("This client hasn't connected Klaviyo");
     const now = new Date().toISOString();
-    const metricId = await placedOrderMetric(key);
+    const metricId = await placedOrderMetric(db, clientId, key);
 
     // Campaigns + their lifetime stats
     const campaigns = [...(await fetchCampaigns(key, "email")), ...(await fetchCampaigns(key, "sms"))];

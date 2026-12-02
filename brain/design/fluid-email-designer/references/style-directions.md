@@ -20,7 +20,7 @@ Heavily designed, a lot going on, every section a visual moment.
 
 ## 2. Clean & minimal
 Just great images and text. Calm, premium, lots of space.
-- **Imagery does the work:** big full-width photography or one strong product shot per section; no cutouts floating on color, no stickers, no ingredients scattered around.
+- **Imagery does the work:** big full-width photography or one strong product shot per section; no cutouts floating on color, no stickers, no ingredients scattered around. The hero copy can sit on the photo (rule 0b in design-rules.md) when the reference calls for it.
 - **Type:** the brand's fonts only, at 2–3 sizes; no script accents, no tilted or stacked words.
 - **Layout:** one column, generous white space (60–80px between sections), straight section edges, thin rules or plain color fields at most.
 - **Devices per email:** 1–2, all from layout and photography (a full-bleed photo, a split row, a big number). **No floating elements, stickers or badges** beyond real trust marks in the footer.
