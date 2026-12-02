@@ -14,7 +14,8 @@ From: Precision Pep Co (company voice, no persona, no CEO)
 - Emails with the patch add: "The Recovery Patch does not require a prescription. These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease."
 - Portal-only products stay out. US English.
 
-**Pop-up Step 1 (new):** HEADLINE "Get 15% off your first order" · answers Weight loss (`weight_loss`) · Performance (`performance`) · Longevity (`longevity`) · No needles, please (`needle_free`) · Not sure yet (`not_sure`). Step 4: "Here's 15% off your first order." · terms "One use per customer. No expiry date."
+**Pop-up Step 1 (new):** HEADLINE "Get 15% off your first month" · answers Weight loss (`weight_loss`) · Performance (`performance`) · Longevity (`longevity`) · No needles, please (`needle_free`) · Not sure yet (`not_sure`). Step 4: "Here's 15% off your first month." · terms "One use per customer. No expiry date."
+**Pop-up Step 3 (2026-12-02, Gloria, CTIA):** SUB "We only message about your orders and new offers." · CONSENT "By submitting you agree to receive recurring automated marketing texts from Precision Pep Co. Consent is not a condition of purchase. Msg & data rates may apply. Message frequency varies. Reply HELP for help. Reply STOP to cancel. See our SMS Terms and Privacy Policy." · LINKS: SMS Terms → https://www.precisionpeptidecompany.com/terms-of-service (§8 "Electronic Communications and SMS"; the site has no separate SMS terms page) · Privacy Policy → https://www.precisionpeptidecompany.com/privacy-policy
 **Routing:** not_sure → #1 v1 · weight_loss → #1 v2 · performance → #1 v3 · longevity → #1 v4 · needle_free → #1 v5 (patch)
 **Codes for the client's devs:** WELCOME15 = 15% off first month of any protocol (precisionpeptidecompany.com) AND 15% off a first order on store.precisionpep.co. No expiry, one use per customer.
 
