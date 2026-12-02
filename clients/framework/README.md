@@ -1,6 +1,6 @@
 # Framework
 
-<One line: what they sell, who for, replenishable or one-off.> Site: <url> · <platform> · <ESP>. Max discount <x>%.
+Prescription telehealth: compounded GLP-1s (tirzepatide, semaglutide) at one honest price, for women 35–65; replenishable (monthly subscription). Site: https://yourframework.com · custom site · Customer.io. Max discount 15%.
 
 **Read `memory.md` first.**
 

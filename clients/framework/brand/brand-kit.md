@@ -1,0 +1,52 @@
+# Framework: brand book (v1, draft, updated 2026-12-02)
+
+> Generated from the brand book in Fluid's backend. Change it with save_brand_book, never by editing this file.
+
+- **Colors:**
+  - Ink (placeholder, confirm from brand assets) #111111: Headlines, buttons. Placeholder until the Drive brand assets are shared
+  - White #FFFFFF: Backgrounds, button text
+  - Warm Stone (placeholder) #F4F1EC: Section backgrounds. Placeholder
+- **Fonts:**
+  - headings: Inter (Google Font), fallback Helvetica, Arial, sans-serif. Placeholder: the site's font could not be read. Confirm from brand assets.
+  - body: Inter (Google Font), fallback Helvetica, Arial, sans-serif. Placeholder
+- **Buttons:** rounded, 8px radius, fill #111111, text #FFFFFF. **CTA casing: ALL CAPS**. Site buttons read GET STARTED (repeated), with the caption 'Takes Less than 3 Minutes' under them. Header uses 'Start Now'. Fill/shape are placeholders.
+- **Logos:**
+  - Framework wordmark: Not received yet: in the client's Google Drive brand assets folder
+- **Imagery:**
+  - Real women 35–65 in everyday moments (site testimonials: Kathy, 37, NY; Karen, 43, CA)
+  - Simple graphics for appetite and timeline (site home)
+  - No before/after body photos, scales or needle close-ups unless the client supplies and approves them
+- **Voice:**
+  - Helpful and results oriented (onboarding form)
+  - Plain, direct, honest about price: 'One clear price. $0 membership fees.'
+  - Speaks to someone who's tried before: 'Stop Starting Over. Start Losing Weight That Stays Off.'
+  - Warm and personal, like their support team that customers name in reviews
+- **Do:**
+  - Lead with honest, transparent pricing
+  - Show the support team as real people (customers name them in reviews)
+  - Say 'if prescribed' and 'a licensed provider decides'
+  - Use the compounded disclaimer on any email that names a medication or shows results
+- **Don't:**
+  - Never say FDA-approved, clinically proven or generic Ozempic/Wegovy/Zepbound
+  - Never use brand drug names outside the footer disclaimer
+  - Never promise pounds by a date without substantiation
+  - Never name a patient's medication in subject lines, previews or SMS
+- **Claims we can use:**
+  - One clear price, $0 membership fees
+  - GLP 1s for as low as $25/week
+  - Online visit in less than 3 minutes
+  - Licensed clinicians
+  - Dietitian and nutrition support included
+  - 4.7 on Trustpilot
+- **Never say:**
+  - FDA-approved
+  - Clinically proven
+  - Generic/same as Ozempic, Wegovy, Zepbound, Mounjaro
+  - Guaranteed results
+  - No side effects
+  - Treats menopause or hormones
+- **Notes:**
+  - The uploaded 'Brand Guidelines' PDF is the onboarding form: no visual guidelines inside. Colors, fonts and logo are placeholders until the Drive brand assets folder is shared.
+  - CTA casing: ALL CAPS (site: GET STARTED).
+  - Max discount 15% (onboarding form).
+- **Sources:** Onboarding form (Dec 2 2026) · yourframework.com home + terms · Trustpilot (145 reviews)
