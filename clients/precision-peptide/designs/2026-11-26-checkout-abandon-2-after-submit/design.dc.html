@@ -18,7 +18,7 @@ a{text-decoration:none;color:inherit}
 .hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(rgba(247,243,238,0),#F7F3EE)}
 .hero-in{position:relative;z-index:2;padding:46px 44px 0 44px}
 .q{font-family:'Playfair Display',serif;font-size:21px;font-style:italic;color:#E9C3A4}
-.hero h1{margin-top:10px;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:35px;line-height:1.1;letter-spacing:-.4px;white-space:nowrap}
+.hero h1{margin-top:10px;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:40px;line-height:1.1;letter-spacing:-.4px}
 .hero .sub{margin-top:16px;max-width:430px;font-size:16.5px;line-height:1.55;color:#DAD6E8}
 .hero .btn{margin-top:22px}
 .lic{position:absolute;z-index:3;left:46px;top:560px;background:#F7F3EE;color:#1A1838;border-radius:14px;padding:14px 18px;transform:rotate(-4deg);box-shadow:0 14px 28px rgba(0,0,0,.4);font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
@@ -44,7 +44,11 @@ a{text-decoration:none;color:inherit}
 .tlnote{margin:26px 20px 0;text-align:center;font-family:'Playfair Display',serif;font-style:italic;font-size:20px;color:#2A2668}
 
 /* checkout card */
-.cart{margin:40px 30px 0;background:#1A1838;border-radius:24px;padding:28px 26px 26px;position:relative;color:#fff}
+.cohead{padding:46px 34px 0;text-align:center}
+.cohead .lbl{font-size:12px;letter-spacing:3px;font-weight:700;color:#A8774F;text-transform:uppercase}
+.cohead h2{margin-top:8px;font-family:'Playfair Display',serif;font-weight:700;font-size:32px;color:#1A1838}
+.cart{margin:20px 30px 0;background:#1A1838;border-radius:24px;padding:18px;position:relative;color:#fff;box-shadow:0 14px 30px rgba(26,24,56,.18)}
+.cocta{margin:22px 30px 0}
 .tab{position:absolute;right:26px;top:-16px;background:#D4A27F;color:#14121F;font-size:11px;font-weight:700;letter-spacing:1.8px;padding:8px 14px;border-radius:10px 10px 0 0;text-transform:uppercase}
 .row{display:flex;align-items:center;gap:18px;background:rgba(247,243,238,.06);border:1px solid #3b3772;border-radius:16px;padding:12px 18px 12px 12px}
 .ph{flex:0 0 120px;height:130px;border-radius:12px;background:url('https://lh3.googleusercontent.com/d/1PTDAQNR8MWDpeu6zWLyN9FVy-l0cYgTp=w800') center 50%/auto 150% no-repeat,radial-gradient(circle at 50% 50%,#5a5296 0%,#2a2668 50%,#1d1a40 85%)}
@@ -69,8 +73,8 @@ a{text-decoration:none;color:inherit}
 <a href="https://www.precisionpeptidecompany.com"><div class="bar"><img src="https://www.precisionpeptidecompany.com/images/logo/logo-full-light.svg" alt="Precision Pep Co"></div></a>
 
 <a href="{{event.checkout_url}}"><div class="hero"><div class="hero-in">
-  <div class="q">Wondering who reads your intake?</div>
-  <h1>A licensed US clinician does.</h1>
+  <div class="q">Your intake answers are saved</div>
+  <h1>Submit today.<br>Hear back in 24 hours.</h1>
   <p class="sub">Submit your saved answers today and they're typically reviewed within 24 hours. If it isn't right for you, you're not charged for the medication.</p>
   <span class="btn">Finish My Checkout</span>
   <div style="margin-top:12px;font-size:16px;color:#E9C3A4">Free, discreet shipping if prescribed.</div>
@@ -82,15 +86,20 @@ a{text-decoration:none;color:inherit}
   <h2>The next 24 hours</h2>
   <div class="ev"><div class="when"><b>Now</b><small>You</small></div><div class="rail"><i></i></div><div class="card"><h3>You hit submit</h3><p>Your saved answers go to a private, HIPAA-compliant intake. No insurance, no labwork.</p></div></div>
   <div class="ev mid"><div class="when"><b>24h</b><small>Typically</small></div><div class="rail"><i></i></div><div class="card"><h3>A clinician reviews it</h3><p>A US-licensed clinician reads your history and decides if the protocol fits. Not a fit? You're not charged for the medication.</p></div></div>
-  <div class="ev"><div class="when"><b>Then</b><small>If prescribed</small></div><div class="rail"><i></i></div><div class="card"><h3>It ships free</h3><p>From a 503A pharmacy, with supplies and step-by-step instructions, in a discreet box.</p></div></div>
+  <div class="ev"><div class="when"><b>Then</b><small>If prescribed</small></div><div class="rail"><i></i></div><div class="card"><h3>It ships free</h3><p>From a licensed US pharmacy, with supplies and step-by-step instructions, in a discreet box.</p></div></div>
   <p class="tlnote">The only step left is yours.</p>
 </div></a>
 
-<a href="{{event.checkout_url}}"><div class="cart">
-  <span class="tab" style="font-size:15px">Still in your checkout</span>
-  <div class="row"><div class="ph"></div><div><div class="nm">Ready to submit</div><div class="pr">Your answers are saved.<br>Free shipping included.</div></div></div>
-  <span class="btn btn--full">Finish My Checkout</span>
+<a href="{{event.checkout_url}}"><div class="cohead">
+  <div class="lbl">Saved for you</div>
+  <h2>Still in your checkout</h2>
 </div></a>
+
+<a href="{{event.checkout_url}}"><div class="cart">
+  <div class="row"><div class="ph"></div><div><div class="nm">Your prescription protocol: ready to submit</div><div class="pr">Your answers are saved.<br>Free shipping included.</div></div></div>
+</div></a>
+
+<a href="{{event.checkout_url}}"><div class="cocta"><span class="btn btn--full">Finish My Checkout</span></div></a>
 
 <a href="https://www.precisionpeptidecompany.com/contact"><div class="help">
   <div class="bub"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E9C3A4" stroke-width="1.6"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div>
