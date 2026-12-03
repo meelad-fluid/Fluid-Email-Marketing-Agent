@@ -51,6 +51,7 @@ _Sources: Klaviyo audit Nov 28, email report Nov 20–30 (synced Dec 1)._
 ## The calendar
 
 **Fri Dec 4 · Email · Your December layer**
+- Approved: meelad, 2026-12-03
 - Type: value
 - Angle: Dressed by Color
 - Message: The Pima long-sleeve crew is the one piece that works under a jacket, a quarter-zip and on its own, so December takes one shirt, not five
