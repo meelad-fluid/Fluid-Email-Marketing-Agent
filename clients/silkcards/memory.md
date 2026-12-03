@@ -20,6 +20,8 @@ Read before any work for this client. Append (dated) after every change. Rules h
 <!-- - … -->
 - 2026-11-30 · Weekly recap (Nov 23–29) held: sync shows orders (152 store, 55 email) but $0 revenue everywhere, including store total. Order value isn't reaching Klaviyo/reporting; needs fixing before recaps go out. 2026-12-01: likely cause, the reporting reads Placed Order but silkcards converts on the custom "Ordered Product" metric; the reporting sync needs to be pointed at it (admin side).
 
+- 2026-12-03 · Revenue fixed: email_report now returns revenue on the Ordered Product metric (Nov 1–Dec 3: email $87,845 / 412 orders, store $253,472, synced Dec 2). Nov 30 recap blocker resolved (checked for Meelad).
+
 ## Assets
 <!-- - brand/assets/<file> — what it is, how it was made -->
 
