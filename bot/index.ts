@@ -471,6 +471,7 @@ async function reviewAction(a: ReviewAction) {
   // One open message in the channel that turns into the result when the work is done (chat.update), no thread intro.
   const intro = a.kind === "style" ? `${a.author} chose the ${a.title.split(/\s+[—–-]\s+/).slice(1).join(" — ") || short} style. Locking it in…`
     : a.kind === "comments" ? `Working on the comments for ${short}…`
+    : a.kind === "calendar" ? `${a.author} approved ${a.title} from the calendar. Building it now…`
     : a.kind === "build_flow" ? `Building the ${a.flow!.toLowerCase()} as a draft…`
     : `Building ${short} as a draft…`;
   const posted = await web.chat.postMessage({ channel, text: intro });
@@ -479,6 +480,8 @@ async function reviewAction(a: ReviewAction) {
     ? `${a.author} clicked "Choose this style" on "${a.title}" (${a.designPath}), one of the onboarding style options. Lock it in as this client's design style, following ../../brain/design/fluid-email-designer/references/style-directions.md ("The onboarding style test"): put the line "Design style: <style name> (chosen by ${a.author}, <today>, from the onboarding style options)" at the top of brand/direction.md (replace any older Design style line; create the file if missing), add 3–5 bullets under it on what this option does (hero, type, imagery, how busy it is), and add a dated memory.md line. Don't build anything in Klaviyo. Reply in one or two lines like a teammate: which style is locked in and what that means for their emails.`
     : a.kind === "comments"
     ? `${a.author} clicked "Submit comments" on the review page for "${a.title}" (${a.designPath}). Call design_comments, make every change in design.dc.html, publish_design (note = what changed), reply_to_comment under each comment saying what you did (resolve=true), then reply here like a teammate: "Updated [<email>](<link>): <changes>. Take a look."`
+    : a.kind === "calendar"
+    ? `${a.author} clicked "Approve & build" on the campaign calendar (${a.calendarPath}) for the ${a.sendChannel === "sms" ? "SMS" : a.sendChannel === "email+sms" ? "email + SMS" : "email"} "${a.title}" on ${a.sendDate}. Its brief is under that send's header in the calendar file (now marked "- Approved: ${a.author}, …"). Build it out now from that brief, following the normal process: write the copy${a.sendChannel !== "sms" ? ", design the email and call publish_design" : ""}${a.sendChannel !== "email" ? ", write the SMS" : ""}. Don't build or schedule anything in Klaviyo or Customer.io yet; that happens after it's approved on the review page. Then add a "- Design: <review link>" line under the "- Approved" line for this send in the calendar file so the calendar links to it. Reply like a teammate in one or two lines: "Here's the [<name>](<link>)" plus what it is.`
     : a.kind === "build_flow" ? `${a.author} approved every email in the ${a.flow} on the review page and clicked "Approve & build". Build the flow in Klaviyo now: write the flow plan from the flow strategy and copy (emails: ${a.designs!.join(", ")}) and call build_klaviyo_flow. Reply with the Klaviyo link and any manual steps.`
     : `${a.author} approved "${a.title}" on the review page and clicked "Approve & build". Build it now as a draft in the client's email platform (push_to_klaviyo, or push_to_customerio for Customer.io clients) with design folder ${a.designPath} and the audiences in its copy file. Reply in one or two lines with the result.`;
   const key = `${channel}:${threadTs}`;
@@ -489,7 +492,7 @@ async function reviewAction(a: ReviewAction) {
   } catch (e: any) { console.error("[review]", e.message); }
   finally {
     busy.delete(key);
-    if (a.kind === "style") { /* nothing to reset */ }
+    if (a.kind === "style" || a.kind === "calendar") { /* nothing to reset */ }
     else if (a.kind === "comments") await db().from("design_reviews").update({ working_since: null }).eq("id", a.reviewId);
     else {
       const { data: last } = await db().from("slack_audit").select("outcome").eq("channel_id", channel).eq("thread_ts", threadTs).order("at", { ascending: false }).limit(1).maybeSingle();

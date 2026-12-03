@@ -7,7 +7,7 @@
 // The year comes from the document title/status line (e.g. "Nov 23 → Dec 22, 2026"), rolling over at January.
 
 export type SendType = "value" | "promo";
-export type CalendarSend = { date: string; channel: "email" | "sms" | "email+sms"; type: SendType; title: string; note?: string; fields: { label: string; value: string }[]; link?: string };
+export type CalendarSend = { date: string; channel: "email" | "sms" | "email+sms"; type: SendType; title: string; note?: string; fields: { label: string; value: string }[]; link?: string; approved?: string; line: number };
 export type Calendar = { title: string; status?: string; sends: CalendarSend[]; sections: { heading: string; markdown: string }[] };
 
 const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
@@ -47,7 +47,7 @@ export function parseCalendarMarkdown(md: string, fallbackYear = new Date().getF
       if (lastMonth >= 0 && mi < lastMonth) year += 1; // Dec → Jan
       lastMonth = mi;
       const ch = h[3].toLowerCase();
-      cur = { date: `${year}-${String(mi + 1).padStart(2, "0")}-${h[2].padStart(2, "0")}`, channel: /email/.test(ch) && /sms/.test(ch) ? "email+sms" : /sms/.test(ch) ? "sms" : "email", type: "value", title: h[4].replace(/\*+/g, "").trim(), note: h[5].replace(/^\(|\)$/g, "").trim() || undefined, fields: [] };
+      cur = { date: `${year}-${String(mi + 1).padStart(2, "0")}-${h[2].padStart(2, "0")}`, channel: /email/.test(ch) && /sms/.test(ch) ? "email+sms" : /sms/.test(ch) ? "sms" : "email", type: "value", title: h[4].replace(/\*+/g, "").trim(), note: h[5].replace(/^\(|\)$/g, "").trim() || undefined, fields: [], line: i };
       sends.push(cur);
       return;
     }
@@ -68,7 +68,8 @@ export function parseCalendarMarkdown(md: string, fallbackYear = new Date().getF
     const angle = s.fields.find((f) => /^angle$/i.test(f.label))?.value ?? "";
     const hasOffer = s.fields.some((f) => /^offer/i.test(f.label) && !/^(none|no offer)/i.test(f.value));
     s.type = t ? (/promo|sale|sales/.test(t) ? "promo" : "value") : hasOffer || PROMO.test(`${s.title} ${angle}`) ? "promo" : "value";
-    s.fields = orderFields(s.fields.filter((f) => !/^type$/i.test(f.label)));
+    s.approved = s.fields.find((f) => /^approved$/i.test(f.label))?.value; // "- Approved: Nick, 2026-12-02" (the calendar page's Approve button writes it)
+    s.fields = orderFields(s.fields.filter((f) => !/^(type|approved)$/i.test(f.label)));
     const link = [s.note, ...s.fields.map((f) => f.value)].join(" ").match(/https?:\/\/\S+?(?=[)\s]|$)/);
     if (link) s.link = link[0];
   }

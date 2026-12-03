@@ -28,7 +28,7 @@ import { readdirSync } from "node:fs";
 
 type Notify = (channel: string, thread: string | null, text: string) => Promise<void>;
 /** Work the review page hands to the bot: build an approved email/flow, or apply submitted comments. */
-export type ReviewAction = { kind: "build" | "build_flow" | "comments" | "style"; reviewId: string; clientId: string; title: string; designPath: string; author: string; channel: string | null; thread: string | null; flow?: string; designs?: string[]; count?: number };
+export type ReviewAction = { kind: "build" | "build_flow" | "comments" | "style" | "calendar"; reviewId: string; clientId: string; title: string; designPath: string; author: string; channel: string | null; thread: string | null; flow?: string; designs?: string[]; count?: number; calendarPath?: string; sendDate?: string; sendChannel?: string };
 const TYPES: Record<string, string> = { ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".gif": "image/gif", ".svg": "image/svg+xml", ".woff": "font/woff", ".woff2": "font/woff2", ".ttf": "font/ttf", ".otf": "font/otf" };
 const hits = new Map<string, number[]>();
 const POPUP_PAGE = join(fileURLToPath(new URL(".", import.meta.url)), "pages", "popup-styles.html");
@@ -155,7 +155,30 @@ export function startWeb(notify: Notify, onFormSubmitted: (r: { clientId: string
       }
 
       // ── Campaign calendar: month grid of a strategy doc's sends, colour-coded, click a send for its brief ──
-      const cm = url.pathname.match(/^\/c\/([A-Za-z0-9_-]{16,64})(\/data)?$/);
+      const cm = url.pathname.match(/^\/c\/([A-Za-z0-9_-]{16,64})(\/data|\/approve)?$/);
+      if (cm && cm[2] === "/approve" && req.method === "POST") {
+        // "Approve & build" on one send: write "- Approved: <name>, <date>" under it in the calendar file, save, and start the bot on it.
+        if (limited(ip)) return json(res, 429, { error: "Too many requests, try again in a few minutes." });
+        const b = await body(req);
+        const author = String(b.author ?? "").replace(/[\r\n*·]+/g, " ").trim().slice(0, 80);
+        if (!author) return json(res, 400, { error: "Add your name first." });
+        const { data: d } = await db().from("doc_links").select("client_id, path, clients(name, folder)").eq("token", cm[1]).maybeSingle();
+        if (!d) return json(res, 404, { error: "This calendar isn't available." });
+        const c: any = (d as any).clients;
+        const base = join(CLIENTS_DIR, c.folder), file = resolve(base, d.path);
+        if (!file.startsWith(base + sep) || !existsSync(file)) return json(res, 404, { error: "This calendar isn't available." });
+        const md = readFileSync(file, "utf8");
+        const s = parseCalendarMarkdown(md).sends.find((x) => x.date === String(b.date) && x.title === String(b.title));
+        if (!s) return json(res, 409, { error: "This send changed since you opened the page. Reload and try again." });
+        if (s.approved) return json(res, 200, { ok: true, already: true, approved: s.approved });
+        const approved = `${author}, ${new Date().toISOString().slice(0, 10)}`;
+        const lines = md.split("\n");
+        lines.splice(s.line + 1, 0, `- Approved: ${approved}`);
+        writeFileSync(file, lines.join("\n"));
+        await saveClientFolder(c.folder, `${c.folder}: calendar send "${s.title}" (${s.date}) approved by ${author} (via calendar)`).catch(() => {});
+        onReviewAction({ kind: "calendar", reviewId: "", clientId: (d as any).client_id, title: s.title, designPath: "", author, channel: null, thread: null, calendarPath: d.path, sendDate: s.date, sendChannel: s.channel });
+        return json(res, 200, { ok: true, approved });
+      }
       if (cm && req.method === "GET") {
         const { data: d } = await db().from("doc_links").select("path, title, clients(name, folder)").eq("token", cm[1]).maybeSingle();
         if (!d) return send(res, 404, "Not found");
@@ -165,7 +188,7 @@ export function startWeb(notify: Notify, onFormSubmitted: (r: { clientId: string
         if (!file.startsWith(base + sep) || !existsSync(file)) return json(res, 404, { error: "This calendar isn't available." });
         const cal = parseCalendarMarkdown(readFileSync(file, "utf8"));
         const clientName = c.name === c.name.toLowerCase() ? c.name.replace(/\b[a-z]/g, (ch: string) => ch.toUpperCase()) : c.name; // "silkcards" → "Silkcards"; "SilkCards" stays
-        return json(res, 200, { client: clientName, title: cal.title, status: cal.status ?? null, sends: cal.sends, sections: cal.sections.map((x) => ({ heading: x.heading, html: marked.parse(x.markdown) as string })) });
+        return json(res, 200, { client: clientName, title: cal.title, status: cal.status ?? null, sends: cal.sends.map(({ line, ...x }) => x) });
       }
 
       // ── Choose your pop-up style (onboarding): examples only, nothing here talks to the pop-up platform ──
@@ -605,7 +628,8 @@ button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:8
 .chip{display:block;width:100%;text-align:left;border:0;border-left:3px solid;border-radius:6px;padding:7px 9px;font-size:15px;line-height:1.3;cursor:pointer;white-space:normal;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
 .chip.value{background:var(--value-bg);border-color:var(--value);color:#0f4f40}.chip.promo{background:var(--promo-bg);border-color:var(--promo);color:#8a2512}.chip.sms{background:var(--sms-bg);border-color:var(--sms);color:#3d2a8a}
 .chip b{font-weight:650;margin-right:5px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75}
-.extra{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:16px;margin-top:28px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 24px;font-size:17px;line-height:1.55}.card h3{margin:0 0 8px;font-size:21px}.card ul{padding-left:18px;margin:6px 0}.card p{margin:6px 0}
+.chip .ok{float:right;margin-left:4px;font-weight:700}
+.approve{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:4px 0 22px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#faf8f4}.approve button.go{background:var(--value);border-color:var(--value);color:#fff;font-weight:650;padding:11px 20px}.approve button.go:disabled{opacity:.6;cursor:default}.approve .msg{font-size:16px;color:var(--muted)}.approve.done{background:var(--value-bg);border-color:#bfe3d7}.approve.done .msg{color:#0f4f40;font-weight:600}
 .agenda{display:none}
 #scrim{position:fixed;inset:0;background:rgba(20,18,15,.35);opacity:0;pointer-events:none;transition:opacity .15s}#scrim.on{opacity:1;pointer-events:auto}
 #drawer{position:fixed;top:0;right:0;bottom:0;width:min(600px,100%);background:var(--panel);transform:translateX(100%);visibility:hidden;transition:transform .2s ease,visibility 0s .2s;overflow-y:auto;padding:28px 30px 48px;z-index:5}#drawer.on{transform:none;visibility:visible;box-shadow:-10px 0 40px rgba(0,0,0,.15);transition:transform .2s ease}
@@ -618,14 +642,14 @@ a.open{display:inline-block;margin-top:16px;background:var(--ink);color:#fff;tex
 </style></head><body><div class="wrap">
 <header><h1 id="t">Loading…<small id="sub"></small></h1><div class="legend"><span><i class="dot" style="background:var(--value)"></i>Value / education / social proof</span><span><i class="dot" style="background:var(--promo)"></i>Sales / promo</span><span><i class="dot" style="background:var(--sms)"></i>SMS</span></div></header>
 <div class="nav"><h2 id="m"></h2><button id="prev" aria-label="Previous month">←</button><button id="today">Today</button><button id="next" aria-label="Next month">→</button></div>
-<div class="grid" id="grid"></div><div class="agenda" id="agenda"></div><div class="extra" id="extra"></div></div>
+<div class="grid" id="grid"></div><div class="agenda" id="agenda"></div></div>
 <div id="scrim"></div><aside id="drawer" aria-hidden="true"></aside>
 <script>
 const token=location.pathname.split("/")[2];let D=null,view=null;const $=(id)=>document.getElementById(id);
 const esc=(s)=>String(s??"").replace(/[&<>"]/g,(c)=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const iso=(d)=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const todayIso=iso(new Date());const MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
-function chips(date){const out=[];D.sends.forEach((s,k)=>{if(s.date!==date)return;if(s.channel!=="sms")out.push('<button class="chip '+s.type+'" data-k="'+k+'" title="'+esc(s.title)+'"><b>'+(s.type==="promo"?"Promo":"Email")+'</b>'+esc(s.title)+'</button>');if(s.channel!=="email")out.push('<button class="chip sms" data-k="'+k+'" title="'+esc(s.title)+'"><b>SMS</b>'+esc(s.title)+'</button>')});return out.join("")}
+function chips(date){const out=[];D.sends.forEach((s,k)=>{if(s.date!==date)return;if(s.channel!=="sms")out.push('<button class="chip '+s.type+'" data-k="'+k+'" title="'+esc(s.title)+(s.approved?" (approved)":"")+'">'+(s.approved?'<span class="ok" aria-label="approved">✓</span>':'')+'<b>'+(s.type==="promo"?"Promo":"Email")+'</b>'+esc(s.title)+'</button>');if(s.channel!=="email")out.push('<button class="chip sms" data-k="'+k+'" title="'+esc(s.title)+(s.approved?" (approved)":"")+'">'+(s.approved?'<span class="ok" aria-label="approved">✓</span>':'')+'<b>SMS</b>'+esc(s.title)+'</button>')});return out.join("")}
 function render(){const y=view.getFullYear(),mo=view.getMonth();$("m").textContent=MON[mo]+" "+y;
 const first=new Date(y,mo,1),start=new Date(first);start.setDate(1-((first.getDay()+6)%7));
 let h=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(d=>'<div class="dow">'+d+'</div>').join("");
@@ -637,8 +661,12 @@ document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>open(+b.dataset.k))}
 function open(k){const s=D.sends[k];const d=new Date(s.date+"T12:00");
 $("drawer").innerHTML='<div class="top"><div class="when">'+d.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric",year:"numeric"})+'</div><button id="close" aria-label="Close">✕</button></div><h3>'+esc(s.title)+'</h3>'+(s.note?'<div class="when">'+esc(s.note)+'</div>':'')+
 '<div class="badges"><span class="badge '+s.type+'">'+(s.type==="promo"?"Sales / promo":"Value")+'</span>'+(s.channel!=="sms"?'<span class="badge email">Email</span>':'')+(s.channel!=="email"?'<span class="badge sms">SMS</span>':'')+'</div>'+
-'<dl>'+s.fields.map(f=>'<div><dt>'+esc(f.label)+'</dt><dd'+(f.value?'':' class="unset"')+'>'+(f.value?esc(f.value):'Not set')+'</dd></div>').join("")+'</dl>'+(s.link?'<a class="open" href="'+esc(s.link)+'" target="_blank" rel="noopener">Open the design</a>':'');
-$("drawer").classList.add("on");$("drawer").setAttribute("aria-hidden","false");$("scrim").classList.add("on");$("close").onclick=close;$("close").focus()}
+approveBox(s)+'<dl>'+s.fields.map(f=>'<div><dt>'+esc(f.label)+'</dt><dd'+(f.value?'':' class="unset"')+'>'+(f.value?esc(f.value):'Not set')+'</dd></div>').join("")+'</dl>'+(s.link?'<a class="open" href="'+esc(s.link)+'" target="_blank" rel="noopener">Open the design</a>':'');
+$("drawer").classList.add("on");$("drawer").setAttribute("aria-hidden","false");$("scrim").classList.add("on");$("close").onclick=close;if($("ap"))$("ap").onclick=()=>approve(k);$("close").focus()}
+function approveBox(s){return s.approved?'<div class="approve done"><span class="msg">✓ Approved by '+esc(s.approved.replace(/,\\s*\\d{4}-\\d\\d-\\d\\d$/,""))+(s.link?'.':'. Fluid is building it and will share the design for review.')+'</span></div>':'<div class="approve"><button class="go" id="ap">Approve &amp; build</button><span class="msg" id="apm">Fluid writes and designs it, then shares it for review. Nothing is sent.</span></div>'}
+function who(){let n=localStorage.getItem("fluid-review-name");if(!n){n=(prompt("Your name (shown next to your approval):")||"").trim();if(n)localStorage.setItem("fluid-review-name",n)}return n}
+async function approve(k){const s=D.sends[k],n=who();if(!n)return;if(!confirm("Approve \u201c"+s.title+"\u201d and have Fluid start building it?"))return;$("ap").disabled=true;$("apm").textContent="Approving…";
+try{const r=await fetch(location.pathname+"/approve",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({author:n,date:s.date,title:s.title})});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||"Something went wrong");s.approved=j.approved;render();open(k)}catch(e){$("ap").disabled=false;$("apm").textContent=e.message}}
 function close(){$("drawer").classList.remove("on");$("drawer").setAttribute("aria-hidden","true");$("scrim").classList.remove("on")}
 $("scrim").onclick=close;addEventListener("keydown",e=>{if(e.key==="Escape")close()});
 $("prev").onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()-1,1);render()};$("next").onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()+1,1);render()};$("today").onclick=()=>{view=new Date();view.setDate(1);render()};
@@ -647,7 +675,7 @@ document.title=j.client+" campaign calendar";$("t").firstChild.nodeValue=j.clien
 const e=j.sends.filter(s=>s.channel!=="sms").length,sm=j.sends.filter(s=>s.channel!=="email").length,pr=j.sends.filter(s=>s.type==="promo"&&s.channel!=="sms").length;
 $("sub").textContent=e+" emails · "+sm+" SMS · "+pr+" promo emails"+(j.status?" · "+j.status:"");
 const now=new Date(),inRange=j.sends.some(s=>s.date.slice(0,7)===todayIso.slice(0,7));view=inRange||!j.sends.length?new Date(now.getFullYear(),now.getMonth(),1):new Date(j.sends[0].date.slice(0,7)+"-01T12:00");
-$("extra").innerHTML=j.sections.map(x=>'<div class="card"><h3>'+esc(x.heading)+'</h3>'+x.html+'</div>').join("");render()}).catch(()=>{document.body.innerHTML="<p style='padding:24px'>Couldn't load this calendar.</p>"});
+render()}).catch(()=>{document.body.innerHTML="<p style='padding:24px'>Couldn't load this calendar.</p>"});
 </script></body></html>`;
 }
 
