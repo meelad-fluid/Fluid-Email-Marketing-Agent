@@ -19,32 +19,30 @@ Fluid can't log into ConvertFlow, so this is the exact setup to click in. Design
 
 ## Prizes
 
-The visitor flips 3 of 6 cards. Their best card is their offer.
+The visitor flips 3 of 6 cards. Every visitor wins the same prize (decided by Gloria, Dec 3, 2026).
 
-- **15% off first order:** code WIN15
-- **10% off first order:** code WELCOME10
-- **Free U.S. shipping on first order:** code SHIPFREE
-- All single use, first order only, never stackable with each other
-- Set the odds in the game so most people land 10% or 15%
+- **Winner (always):** 10% off first order · code WELCOME10
+- **Other two flipped cards:** "So close / not this one"
+- Single use, first order only
 
 ## Step 1: The game
 
-- **Headline:** Pick 3 cards. Win up to 15% off
-- **Sub:** Six sealed lot cards. Flip any 3. Your best card is your offer.
+- **Headline:** Pick 3 cards. Find your 10% off
+- **Sub:** Six sealed lot cards. Flip any 3. One of them hides 10% off your first order.
 - **Cards:** 6 notched "LOT 01–06" tickets, teal→blue gradient
 - **Button:** Flip My 3 Cards
-- **Fine print:** One prize per researcher. First order only.
+- **Fine print:** One code per researcher. First order only.
 - **Research line:** For laboratory research only, not human or veterinary use.
 
 ## Step 2: Reveal + email
 
-- **Headline:** You won [prize]
-- **Reveal:** the 3 flipped cards, best one large and glowing, labelled "Your best card"
+- **Headline:** You won 10% off
+- **Reveal:** the 3 flipped cards, the 10% card large and glowing, labelled "Winning card"; the other two "So close"
 - **Sub:** Where should we send your code?
 - **Field:** Email (required)
 - **Question:** What do you want to order? → Vials / Blends & bundles / Bulk
   - Saves `popup_interest` = "Single-compound vials" / "Blends & bundles" / "Lab or bulk supply"
-- **Button:** Send My [prize] Code
+- **Button:** Send My 10% Code
 - **Research line:** For laboratory research only, not human or veterinary use.
 - **The code is never shown in the pop-up.** It only goes by email.
 
@@ -59,7 +57,7 @@ The visitor flips 3 of 6 cards. Their best card is their offer.
 ## Step 4: Check your inbox
 
 - **Headline:** Check your inbox
-- **Sub:** Your [prize] code is on its way to the email you entered.
+- **Sub:** Your 10% code is on its way to the email you entered.
 - **Button:** Open My Inbox → link to their email provider (Gmail, Outlook, Yahoo) from the domain they entered; otherwise close the pop-up
 - **Small line:** Not there in a minute? Check spam or promotions.
 
@@ -67,14 +65,13 @@ The visitor flips 3 of 6 cards. Their best card is their offer.
 
 - **On step 2 submit:**
   - Identify the person by email
-  - Set `popup_interest` and `popup_prize` (15, 10 or free_shipping)
+  - Set `popup_interest`
   - Send event `newsletter_signup`
 - **On step 3 submit:** set `phone` and `sms_consent` = true (with timestamp)
-- **Welcome flow:** Email #1 must send the code that matches `popup_prize` (needs 15% and free-shipping versions next to today's WELCOME10 version)
+- **Welcome flow:** Email #1 already sends WELCOME10, no new versions needed
 
 ## Before it goes live
 
-- WIN15, WELCOME10 and SHIPFREE created in WooCommerce
-- Welcome #1 versions for each prize
-- Client approves prizes and SMS consent wording
+- WELCOME10 created in WooCommerce
+- Client approves the pop-up and SMS consent wording
 - Customer.io Welcome automation published and started
