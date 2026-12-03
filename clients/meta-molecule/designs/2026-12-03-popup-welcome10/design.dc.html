@@ -1,149 +1,163 @@
 <div class="email">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#E9ECEF;font-family:'Inter',Arial,sans-serif;color:#0E1B24}
+body{background:#0E1B24;font-family:'Inter',Arial,sans-serif;color:#FFFFFF}
 a{text-decoration:none;color:inherit}
-.email{width:600px;margin:0 auto;background:#E9ECEF;overflow:hidden}
-.stage{background:linear-gradient(160deg,#0E8478 0%,#1268A0 100%);padding:26px 40px 40px;position:relative}
-.label{font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;letter-spacing:1.5px;color:#FFFFFF;text-transform:uppercase;margin-bottom:12px;opacity:.9}
-.label.dark{color:#0E1B24;opacity:.7}
-.modal{background:#FFFFFF;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(14,27,36,.35);position:relative}
-.photo{display:block;height:176px;position:relative;overflow:hidden}
-.h1{display:block}
-.photo img{width:100%;height:100%;object-fit:cover;display:block}
-.chip{position:absolute;left:18px;top:16px;background:#FFFFFF;border-radius:12px;padding:8px 12px;box-shadow:0 6px 16px rgba(14,27,36,.2)}
-.chip img{height:30px;display:block}
-.x{position:absolute;right:14px;top:14px;width:32px;height:32px;border-radius:50%;background:#FFFFFF;color:#0E1B24;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(14,27,36,.2)}
-.x.ink{background:#E9ECEF;box-shadow:none}
-.mb{padding:24px 30px 22px;text-align:center}
-.h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:30px;line-height:1.08;letter-spacing:-.5px}
-.h1 .big{display:block;font-size:64px;line-height:1.1;letter-spacing:-2px;color:#0E8478;margin-bottom:2px}
-.q{font-size:17px;font-weight:600;margin-top:16px;color:#0E1B24}
-.opt{display:block;margin-top:10px;border:2px solid #0E1B24;border-radius:12px;padding:13px 0;font-weight:700;font-size:17px;background:#FFFFFF;text-align:center}
-.opt.first{background:#0E1B24;color:#FFFFFF}
-.nothanks{display:block;font-size:15px;color:#0E1B24;text-decoration:underline;margin-top:12px}
-.row{display:flex;gap:16px;padding:34px 40px 0}
+.email{width:600px;margin:0 auto;background:#0E1B24;overflow:hidden}
+.label{font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600;letter-spacing:1.5px;color:#5CE1C6;text-transform:uppercase;margin-bottom:12px}
+.stage{position:relative;padding:24px 34px 34px}
+.stage .bg{position:absolute;inset:0;background:url('asset:brand/assets/generated/2026-11-19-mm-hplc-vial-rack-dark.jpg') center/cover;filter:blur(6px);opacity:.45}
+.stage .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,27,36,.55),rgba(14,27,36,.95))}
+.stage > .in{position:relative}
+.modal{position:relative;border-radius:24px;overflow:hidden;background:linear-gradient(165deg,#12303D 0%,#0E1B24 70%);border:2px solid #5CE1C6;box-shadow:0 0 0 6px rgba(92,225,198,.12),0 26px 60px rgba(0,0,0,.55)}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 20px 0}
+.chip{background:#FFFFFF;border-radius:10px;padding:6px 10px;display:inline-block}
+.chip img{height:28px;display:block}
+.x{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.14);color:#FFFFFF;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.mb{padding:10px 30px 24px;text-align:center}
+.h1{font-family:'Bebas Neue',sans-serif;font-size:44px;line-height:1;letter-spacing:1px;color:#FFFFFF;display:block}
+.h1 .big{display:block;font-size:78px;line-height:.95;color:#5CE1C6;letter-spacing:1px}
+.sub{font-size:16px;line-height:1.45;color:#C9D4DB;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.card{position:relative;height:104px;border-radius:14px;background:linear-gradient(145deg,#0E8478,#1268A0);box-shadow:0 10px 20px rgba(0,0,0,.4);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+.card:before,.card:after{content:'';position:absolute;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:#0F2430}
+.card:before{left:-8px}.card:after{right:-8px}
+.card .mol{position:relative;width:34px;height:30px}
+.card .mol i{position:absolute;width:12px;height:12px;border-radius:50%;border:2.5px solid #FFFFFF}
+.card .mol i:nth-child(1){left:0;top:9px}.card .mol i:nth-child(2){left:11px;top:0}.card .mol i:nth-child(3){left:20px;top:15px}
+.card .lot{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;letter-spacing:1.5px;color:#FFFFFF;margin-top:8px;opacity:.9}
+.card.pick{outline:3px solid #5CE1C6;outline-offset:3px;transform:translateY(-4px)}
+.card.flip{background:#FFFFFF;transform:rotate(-6deg) translateY(-4px);outline:3px solid #5CE1C6;outline-offset:3px}
+.card.flip .q{font-family:'Bebas Neue',sans-serif;font-size:50px;line-height:1;color:#0E8478}
+.btn{display:block;margin-top:18px;background:#5CE1C6;color:#0E1B24;font-weight:700;font-size:18px;border-radius:10px;padding:16px 0;text-align:center}
+.fine{font-size:15px;color:#E9ECEF;margin-top:12px}
+.ruo{font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8FA1AD;margin-top:8px;letter-spacing:.3px}
+.sec{padding:34px 34px 0}
+.reveal{display:flex;gap:12px;align-items:flex-end;justify-content:center;margin-top:22px}
+.rc{flex:0 0 132px;height:118px;border-radius:14px;background:#1B2E3A;border:2px solid #2C4250;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.rc .v{font-family:'Bebas Neue',sans-serif;font-size:40px;line-height:1;color:#E9ECEF}
+.rc .t{font-size:15px;font-weight:600;color:#E9ECEF;margin-top:2px}
+.rc.win{flex-basis:170px;height:150px;background:#5CE1C6;border-color:#5CE1C6;box-shadow:0 0 30px rgba(92,225,198,.55)}
+.rc.win .v{font-size:66px;color:#0E1B24}
+.rc.win .t{color:#0E1B24;font-size:15px}
+.rc.win .tag{position:absolute;top:-14px;background:#FFFFFF;color:#0E1B24;font-family:'Inter',sans-serif;font-size:15px;font-weight:700;padding:5px 12px;border-radius:20px;white-space:nowrap}
+.field{margin-top:14px;border:1.5px solid #3A5262;border-radius:10px;padding:14px;font-size:16px;color:#8FA1AD;text-align:left;background:#0B161D}
+.ql{font-size:15px;font-weight:600;color:#FFFFFF;margin-top:14px;text-align:left}
+.chips{display:flex;gap:8px;margin-top:8px}
+.chips span{flex:1;border:1.5px solid #5CE1C6;border-radius:30px;padding:10px 4px;font-size:15px;font-weight:600;color:#5CE1C6;text-align:center}
+.chips span.on{background:#5CE1C6;color:#0E1B24}
+.row{display:flex;gap:14px;padding:34px 34px 0}
 .col{flex:1}
-.sm .mb{padding:52px 20px 22px}
-.sm .h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:23px;line-height:1.12;letter-spacing:-.3px;margin-top:6px}
-.sm .p{font-size:15px;line-height:1.45;color:#33444F;margin-top:10px}
-.field{margin-top:14px;border:1.5px solid #B9C3CA;border-radius:10px;padding:12px 12px;font-size:15px;color:#8FA1AD;text-align:left;background:#FFFFFF}
-.btn{display:block;margin-top:10px;background:#5CE1C6;color:#0E1B24;font-weight:700;font-size:16px;border-radius:10px;padding:14px 0;text-align:center}
-.btn.ink{background:#0E1B24;color:#FFFFFF}
-.skip{display:block;font-size:15px;color:#0E1B24;text-decoration:underline;margin-top:10px}
-.legal{font-size:11px;line-height:1.45;color:#4A5B66;margin-top:10px;text-align:left}
-.dots{display:flex;justify-content:center;gap:6px;margin-bottom:6px}
-.dots i{width:22px;height:5px;border-radius:3px;background:#E9ECEF;display:block}
-.dots i.on{background:#0E8478}
-.done{margin:34px 40px 0}
-.done .mb{padding:30px 40px 26px}
-.check{width:56px;height:56px;border-radius:50%;background:#5CE1C6;margin:0 auto;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;color:#0E1B24}
-.done .h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:36px;letter-spacing:-.5px;margin-top:14px}
-.done .p{font-size:16px;line-height:1.5;color:#33444F;margin-top:8px}
-.code{display:inline-block;margin-top:16px;border:3px dashed #0E8478;border-radius:14px;padding:12px 26px;font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600;color:#4A5B66}
-.code b{display:block;font-size:30px;color:#0E1B24;letter-spacing:2px}
-.done .btn{width:320px;margin:16px auto 0}
-.ruo{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.4px;color:#33444F;margin-top:16px;line-height:1.5}
-.mobile{display:flex;gap:22px;align-items:center;margin:34px 40px 0;background:#FFFFFF;border-radius:22px;padding:24px}
-.phone{flex:0 0 170px;height:300px;border-radius:26px;border:6px solid #0E1B24;background:#E9ECEF;position:relative;overflow:hidden}
-.sheet{position:absolute;left:0;right:0;bottom:0;background:#FFFFFF;border-radius:16px 16px 0 0;padding:14px 12px 12px;text-align:center}
-.sheet .t{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;line-height:1.15}
-.sheet .t b{display:block;font-size:26px;color:#0E8478}
-.sheet .o{border:1.5px solid #0E1B24;border-radius:7px;font-size:9px;font-weight:700;padding:6px 0;margin-top:5px}
-.sheet .o.f{background:#0E1B24;color:#fff}
-.mtxt .h3{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;line-height:1.15}
-.mtxt .p{font-size:15px;line-height:1.5;color:#33444F;margin-top:8px}
-.foot{padding:30px 40px 34px;text-align:center}
-.foot img{height:40px;display:inline-block}
-.foot .s{font-size:12px;color:#4A5B66;margin-top:10px}
+.col .mb{padding:22px 18px 22px}
+.h2{font-family:'Bebas Neue',sans-serif;font-size:36px;line-height:1;letter-spacing:.5px;color:#FFFFFF}
+.p{font-size:15px;line-height:1.45;color:#C9D4DB;margin-top:8px}
+.col .h2{font-size:30px}
+.btn.sm{font-size:16px;padding:14px 0;margin-top:12px}
+.skip{display:block;font-size:15px;color:#FFFFFF;text-decoration:underline;margin-top:10px}
+.legal{font-size:11px;line-height:1.45;color:#8FA1AD;margin-top:10px;text-align:left}
+.mailwrap{position:relative;width:130px;margin:6px auto 4px}
+.mailicon{position:relative;width:120px;height:84px;background:#FFFFFF;border-radius:10px;overflow:hidden;box-shadow:0 12px 24px rgba(0,0,0,.4)}
+.mailicon .flap{position:absolute;left:0;right:0;top:0;height:50px;background:#E9ECEF;clip-path:polygon(0 0,100% 0,50% 100%)}
+.mailicon .seal{position:absolute;left:50%;top:28px;margin-left:-22px;width:44px;height:44px;border-radius:50%;background:#5CE1C6;color:#0E1B24;font-family:'Bebas Neue',sans-serif;font-size:21px;line-height:44px;text-align:center}
+.mailwrap .ping{position:absolute;right:-2px;top:-10px;width:28px;height:28px;border-radius:50%;background:#0E8478;color:#FFFFFF;font-weight:700;font-size:14px;line-height:24px;text-align:center;border:2px solid #0E1B24}
+.small{font-size:15px;line-height:1.4;color:#E9ECEF;margin-top:10px}
+.mobile{display:flex;gap:22px;align-items:center;margin:34px 34px 0;background:#12303D;border-radius:22px;padding:22px}
+.phone{flex:0 0 172px;height:310px;border-radius:26px;border:6px solid #000000;background:#0E1B24;position:relative;overflow:hidden}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(165deg,#12303D,#0E1B24);border-top:2px solid #5CE1C6;border-radius:16px 16px 0 0;padding:12px 10px 12px;text-align:center}
+.sheet .t{font-family:'Bebas Neue',sans-serif;font-size:17px;line-height:1;color:#FFFFFF}
+.sheet .t b{display:block;font-weight:400;font-size:28px;color:#5CE1C6}
+.mg{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:8px}
+.mg i{height:40px;border-radius:6px;background:linear-gradient(145deg,#0E8478,#1268A0);display:block}
+.mg i.p{outline:2px solid #5CE1C6;outline-offset:1px}
+.sheet .b{background:#5CE1C6;color:#0E1B24;font-size:10px;font-weight:700;border-radius:6px;padding:7px 0;margin-top:8px}
+.mtxt .h3{font-family:'Bebas Neue',sans-serif;font-size:32px;line-height:1;color:#FFFFFF}
+.foot{padding:30px 34px 32px;text-align:center}
+.foot .chip img{height:34px}
+.foot .s{font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8FA1AD;margin-top:12px}
 </style>
 
-<!-- STEP 1: teaser + question -->
+<!-- STEP 1: the game -->
 <div class="stage">
-  <div class="label">Step 1 of 4 · Shows after the researcher gate</div>
-  <div class="modal">
-    <a href="https://metamolecule.com/shop/" class="photo">
-      <img src="asset:brand/assets/generated/2026-11-19-mm-vials-overhead-bench.jpg" alt="Research vials on a lab bench">
-      <span class="chip"><img src="asset:brand/assets/library/meta-molecule-primary-logo-gradient-molecule-wordm.png" alt="Meta Molecule"></span>
-      <span class="x">✕</span>
-    </a>
-    <div class="mb">
-      <a href="https://metamolecule.com/shop/" class="h1"><span class="big">10% off</span>your first research order?</a>
-      <div class="q">What do you want to order?</div>
-      <a href="https://metamolecule.com/shop/" class="opt first">Single-compound vials</a>
-      <a href="https://metamolecule.com/shop/" class="opt">Blends &amp; bundles</a>
-      <a href="https://metamolecule.com/shop/" class="opt">Lab or bulk supply</a>
-      <a href="https://metamolecule.com/shop/" class="nothanks">No thanks</a>
+  <div class="bg"></div><div class="shade"></div>
+  <div class="in">
+    <div class="label">Step 1 of 4 · Pick 3 cards</div>
+    <div class="modal">
+      <div class="top">
+        <span class="chip"><img src="asset:brand/assets/library/meta-molecule-primary-logo-gradient-molecule-wordm.png" alt="Meta Molecule"></span>
+        <span class="x">✕</span>
+      </div>
+      <div class="mb">
+        <a href="https://metamolecule.com/shop/" class="h1">Pick 3 cards. Win up to<span class="big">15% off</span></a>
+        <div class="sub">Six sealed lot cards. Flip any 3. Your best card is your offer.</div>
+        <div class="grid">
+          <a href="https://metamolecule.com/shop/" class="card pick"><span class="mol"><i></i><i></i><i></i></span><span class="lot">LOT 01</span></a>
+          <a href="https://metamolecule.com/shop/" class="card"><span class="mol"><i></i><i></i><i></i></span><span class="lot">LOT 02</span></a>
+          <a href="https://metamolecule.com/shop/" class="card flip"><span class="q">?</span></a>
+          <a href="https://metamolecule.com/shop/" class="card"><span class="mol"><i></i><i></i><i></i></span><span class="lot">LOT 04</span></a>
+          <a href="https://metamolecule.com/shop/" class="card pick"><span class="mol"><i></i><i></i><i></i></span><span class="lot">LOT 05</span></a>
+          <a href="https://metamolecule.com/shop/" class="card"><span class="mol"><i></i><i></i><i></i></span><span class="lot">LOT 06</span></a>
+        </div>
+        <a href="https://metamolecule.com/shop/" class="btn">Flip My 3 Cards</a>
+        <div class="fine">One prize per researcher. First order only.</div>
+        <div class="ruo">For laboratory research only, not human or veterinary use.</div>
+      </div>
     </div>
   </div>
 </div>
 
-<!-- STEPS 2 + 3 -->
-<div class="row">
-  <div class="col">
-    <div class="label dark">Step 2 · Email</div>
-    <div class="modal sm">
-      <span class="x ink">✕</span>
-      <div class="mb">
-        <div class="dots"><i class="on"></i><i class="on"></i><i></i></div>
-        <div class="h2">Where should we send it?</div>
-        <div class="p">10% off your first order, plus a heads-up when new lots land and their COAs are published.</div>
-        <div class="field">Email address</div>
-        <a href="https://metamolecule.com/shop/" class="btn ink">Continue</a>
+<!-- STEP 2: reveal + email -->
+<div class="sec">
+  <div class="label">Step 2 of 4 · Your prize + email</div>
+  <div class="modal">
+    <div class="top"><span></span><span class="x">✕</span></div>
+    <div class="mb">
+      <div class="h1">You won <span style="color:#5CE1C6">15% off</span></div>
+      <div class="reveal">
+        <div class="rc"><span class="v">10%</span><span class="t">off</span></div>
+        <div class="rc win"><span class="tag">Your best card</span><span class="v">15%</span><span class="t">off your first order</span></div>
+        <div class="rc"><span class="v">Free</span><span class="t">shipping</span></div>
       </div>
+      <div class="sub" style="margin-top:18px">Where should we send your code?</div>
+      <div class="field">Email address</div>
+      <div class="ql">What do you want to order?</div>
+      <div class="chips"><span class="on">Vials</span><span>Blends &amp; bundles</span><span>Bulk</span></div>
+      <a href="https://metamolecule.com/shop/" class="btn">Send My 15% Code</a>
+      <div class="ruo">For laboratory research only, not human or veterinary use.</div>
     </div>
   </div>
+</div>
+
+<!-- STEPS 3 + 4 -->
+<div class="row">
   <div class="col">
-    <div class="label dark">Step 3 · Text (optional)</div>
-    <div class="modal sm">
-      <span class="x ink">✕</span>
+    <div class="label">Step 3 · Text (optional)</div>
+    <div class="modal">
       <div class="mb">
-        <div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></div>
-        <div class="h2">Want shipping and new-lot alerts by text?</div>
+        <div class="h2">Get a text before same-day shipping closes and when new lots land</div>
         <div class="field">+1 Phone number</div>
-        <a href="https://metamolecule.com/shop/" class="btn">Yes, Text Me</a>
+        <a href="https://metamolecule.com/shop/" class="btn sm">Yes, Text Me</a>
         <a href="https://metamolecule.com/shop/" class="skip">No thanks, email is fine</a>
         <div class="legal">By submitting you agree to receive recurring automated marketing texts. Consent is not a condition of purchase. Msg &amp; data rates may apply. Reply STOP to cancel.</div>
       </div>
     </div>
   </div>
-</div>
-
-<!-- STEP 4 -->
-<div class="done">
-  <div class="label dark">Step 4 · Confirmation</div>
-  <div class="modal">
-    <span class="x ink">✕</span>
-    <div class="mb">
-      <div class="check">✓</div>
-      <div class="h2">You're in.</div>
-      <div class="p">Your 10% code is in your inbox now.</div>
-      <a href="https://metamolecule.com/shop/" class="code">Click to copy<b>WELCOME10</b></a>
-      <a href="https://metamolecule.com/shop/" class="btn ink">Explore Research Catalog</a>
-      <div class="ruo">FOR RESEARCH USE ONLY. NOT FOR HUMAN OR VETERINARY USE OR CONSUMPTION.</div>
+  <div class="col">
+    <div class="label">Step 4 · Check inbox</div>
+    <div class="modal">
+      <div class="mb">
+        <div class="mailwrap"><div class="mailicon"><span class="flap"></span><span class="seal">15%</span></div><span class="ping">1</span></div>
+        <div class="h2" style="margin-top:14px">Check your inbox</div>
+        <div class="p">Your 15% code is on its way to the email you entered.</div>
+        <a href="https://mail.google.com/" class="btn sm">Open My Inbox</a>
+        <div class="small">Not there in a minute? Check spam or promotions.</div>
+      </div>
     </div>
-  </div>
-</div>
-
-<!-- MOBILE -->
-<div class="mobile">
-  <div class="phone">
-    <div class="sheet">
-      <div class="t"><b>10% off</b>your first research order?</div>
-      <div class="o f">Single-compound vials</div>
-      <div class="o">Blends &amp; bundles</div>
-      <div class="o">Lab or bulk supply</div>
-    </div>
-  </div>
-  <div class="mtxt">
-    <div class="h3">On phones, it slides up from the bottom.</div>
-    <div class="p">Same 4 steps, full width, with big tap targets. It never covers the researcher gate.</div>
   </div>
 </div>
 
 <div class="foot">
-  <a href="https://metamolecule.com/"><img src="asset:brand/assets/library/meta-molecule-primary-logo-gradient-molecule-wordm.png" alt="Meta Molecule"></a>
-  <div class="s">Welcome pop-up · WELCOME10 · answers saved to Customer.io</div>
+  <a href="https://metamolecule.com/" class="chip"><img src="asset:brand/assets/library/meta-molecule-primary-logo-gradient-molecule-wordm.png" alt="Meta Molecule"></a>
+  <div class="s">FOR RESEARCH USE ONLY. NOT FOR HUMAN OR VETERINARY USE OR CONSUMPTION.</div>
 </div>
 </div>
