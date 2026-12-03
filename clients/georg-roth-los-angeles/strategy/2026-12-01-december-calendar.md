@@ -1,12 +1,12 @@
-# Georg Roth Los Angeles — December calendar · Dec 2 → Dec 31, 2026
-Status: draft · needs approval
+# Georg Roth Los Angeles — December calendar · Dec 4 → Dec 31, 2026
+Status: draft · needs approval · first send Fri Dec 4, 2026
 
 **The plan in one line:** go back to what earned in October (styling and color, no coupon), point it at holiday gifting, and save offers for the shipping cutoff and the new year.
 
 **How the month is built**
-- 13 emails + 5 SMS
-  - 9 value sends (styling, gifting, story, fit help)
-  - 4 promo or deadline sends
+- 12 emails + 5 SMS
+  - 7 value sends (styling, gifting, story, fit help)
+  - 5 promo or deadline sends
 - Sender: Sophie from Georg Roth (proposed), the Tuesday story note from Georg
 - Offers stay within the 10% cap. The only code is the new-year 10%.
 
@@ -37,20 +37,20 @@ _Sources: Klaviyo audit Nov 28, email report Nov 20–30 (synced Dec 1)._
 
 - **Dressed by Color** (retention) · 3 sends
   - Rebuilds the October sequence: styling first, then the color pick that converted at $1.58
-- **Gifts He'll Actually Wear** (retention + acquisition) · 4 sends
+- **Gifts He'll Actually Wear** (retention + acquisition) · 1 send
   - Written to the woman shopping for him. Cuffs, golf belts and the 3-pack as easy picks.
 - **Get the Size Right** (acquisition) · 2 sends
   - For engaged non-buyers: why a $98 tee, and "we'll check his size for you"
 - **Last Ship Day** (retention, deadline) · 2 sends
   - Exact cutoff, then the e-gift card as the rescue
-- **Fresh Stack for 2027** (retention) · 2 sends
-  - Gift-card redemption, then a 10% new-year close on the 3-packs
+- **Fresh Stack for 2027** (retention) · 4 sends
+  - Gift-card redemption, then a 10% new-year sale (Dec 29–31) on the 3-packs and golf belts, opened by the golfer's email
 
 ---
 
 ## The calendar
 
-**Wed Dec 2 · Email · Your December layer**
+**Fri Dec 4 · Email · Your December layer**
 - Type: value
 - Angle: Dressed by Color
 - Message: The Pima long-sleeve crew is the one piece that works under a jacket, a quarter-zip and on its own, so December takes one shirt, not five
@@ -61,7 +61,7 @@ _Sources: Klaviyo audit Nov 28, email report Nov 20–30 (synced Dec 1)._
 - Goal: Men who already like the tees see three real December looks built on the LS crew ($138) and click into it. Bright, well-lit lifestyle photos of a man wearing it, not cutouts. Free shipping over $150 shown.
 - Why: restarts the October lead-in that built to the $1.58 send. Test: "Sophie from Georg Roth" vs "Georg Roth" as from-name.
 
-**Fri Dec 4 · Email + SMS · What to get him**
+**Sun Dec 6 · Email + SMS · What to get him**
 - Type: value
 - Angle: Gifts He'll Actually Wear
 - Message: He won't shop for himself, so here are four gifts he'll actually wear, by budget
@@ -72,7 +72,7 @@ _Sources: Klaviyo audit Nov 28, email report Nov 20–30 (synced Dec 1)._
 - Goal: The woman buying for him picks in under a minute: belt $110, tee $98, 3-pack $265, car-metal cuff $298+. Size help line ("send us his usual size, we'll check it") and holiday returns until Jan 15. SMS 10 AM–12 PM PT, one line, links to the gift page.
 - Why: women are the account's best RPR ($2.44); gift guides earn without a code.
 
-**Sun Dec 6 · Email · Her December, her way**
+**Tue Dec 8 · Email · Her December, her way**
 - Type: value
 - Angle: Dressed by Color
 - Message: One good top carries her through every holiday dinner and the slow mornings after
@@ -83,7 +83,7 @@ _Sources: Klaviyo audit Nov 28, email report Nov 20–30 (synced Dec 1)._
 - Goal: Women who have browsed or bought women's pieces see two outfits built on one top plus joggers, and shop the women's collection. Same feel as "Her Fall, Her Way".
 - Why: direct rebuild of the account's top-RPR send ($2.44).
 
-**Tue Dec 8 · Email · Why a T-shirt costs $98**
+**Thu Dec 10 · Email · Why a T-shirt costs $98**
 - Type: value
 - Angle: Get the Size Right
 - Message: Georg explains, in his own words, why he chose Pima and a close cut, and why the tee outlasts three cheap ones
@@ -94,7 +94,7 @@ _Sources: Klaviyo audit Nov 28, email report Nov 20–30 (synced Dec 1)._
 - Goal: Engaged non-buyers lose the "$98 for a tee?" doubt and buy their first one. One link to the tees. Needs one real detail from Georg (why Pima, what he hated about stiff menswear).
 - Why: the acquisition slot; price is the doubt non-buyers have on this account.
 
-**Thu Dec 10 · Email · One new color for winter**
+**Sat Dec 12 · Email · One new color for winter**
 - Type: value
 - Angle: Dressed by Color
 - Message: Keep the wardrobe, add one winter color: chocolate, plum, indigo or grey
@@ -104,28 +104,6 @@ _Sources: Klaviyo audit Nov 28, email report Nov 20–30 (synced Dec 1)._
 - Format: Designed
 - Goal: Men who own the neutrals pick one new color in the tee or LS crew. Colors shown on a person, with what each one goes with. A stack of two clears free shipping.
 - Why: the winter version of the account's best send ($5,967, $1.58 RPR), placed after two styling lead-ins like October.
-
-**Sat Dec 12 · Email · The car guy's gift**
-- Type: value
-- Angle: Gifts He'll Actually Wear
-- Message: A cuff handmade in LA from real Ferrari, Maserati and Lamborghini metal is a gift nobody else will give him
-- Offer: none
-- Segment: FC | Engaged L180D
-- Excluding: FC | Placed Order 7d (to build)
-- Format: Designed
-- Goal: Anyone buying for a car guy sees each car's cuff and price ($298–$395) and orders before the cutoff. Ship-by date shown.
-- Why: one product, one story. A gift with no comparison price.
-
-**Mon Dec 14 · Email · The golfer's gift**
-- Type: value
-- Angle: Gifts He'll Actually Wear
-- Message: A stretch belt that moves with his swing and still looks sharp at dinner
-- Offer: none
-- Segment: FC | Engaged L180D
-- Excluding: FC | Placed Order 7d (to build)
-- Format: Designed
-- Goal: Gift buyers for golfers pick a $110 stretch golf belt and order one size above his pant size. Pair with a polo. Ship-by date shown.
-- Why: golf is a core buyer group; the belt is an easy entry gift.
 
 **Wed Dec 16 · Email · Tell us his size, we'll check it**
 - Type: value
@@ -182,22 +160,33 @@ _Sources: Klaviyo audit Nov 28, email report Nov 20–30 (synced Dec 1)._
 - Goal: Gift-card holders and new owners shop the tees and exchange easily. Exchanges and holiday returns until Jan 15. Reply for size help.
 - Why: catches post-Christmas traffic before the new-year offer.
 
-**Wed Dec 30 · Email + SMS · Retire the old tees**
+**Tue Dec 29 · Email · New year sale: the golfer's new belt**
 - Type: promo
 - Angle: Fresh Stack for 2027
-- Message: Start 2027 with a fresh stack: 10% off the Pima 3-packs through New Year's Eve
-- Offer: 10% off 3-packs with NEWSTACK10 (to create), Wed Dec 30 to Thu Dec 31 11:59 PM PT, one per customer, can't combine
+- Message: The new year sale starts today: a stretch belt that moves with his swing and still looks sharp at dinner, plus a fresh 3-pack, 10% off
+- Offer: 10% off the stretch golf belts and the Pima 3-packs with NEWSTACK10 (to create), Tue Dec 29 to Thu Dec 31 11:59 PM PT, one per customer, can't combine
 - Segment: FC | Engaged L180D
 - Excluding: FC | Placed Order 7d (to build)
 - Format: Designed
-- Goal: Tee owners replace stretched-out tees with a 3-pack. Show the maths ($265 → $238.50) and the exact end time. SMS 11 AM PT.
-- Why: one small offer to close the year, after a month of no-code sends.
+- Goal: Golfers (and people who got a gift card) pick a $110 stretch golf belt ($99 with the code) in one size above their pant size, or a 3-pack ($265 → $238.50). Exact end time shown.
+- Why: opens the new-year sale with golf, a core buyer group, while new-year golf plans are on their mind.
+
+**Wed Dec 30 · Email + SMS · Retire the old tees**
+- Type: promo
+- Angle: Fresh Stack for 2027
+- Message: Start 2027 with a fresh stack: 10% off the Pima 3-packs and golf belts through New Year's Eve
+- Offer: 10% off 3-packs and stretch golf belts with NEWSTACK10, ends Thu Dec 31 11:59 PM PT, one per customer, can't combine
+- Segment: FC | Engaged L180D
+- Excluding: FC | Placed Order 7d (to build)
+- Format: Plain text from Georg, sent at 6 PM PT
+- Goal: Tee owners replace stretched-out tees with a 3-pack. One short note in Georg's voice, the maths ($265 → $238.50), the code and the exact end time, one link. SMS 11 AM PT.
+- Why: a personal evening note mid-sale; plain text did best in BF week.
 
 **Thu Dec 31 · Email + SMS · Ends tonight: the new-year stack**
 - Type: promo
 - Angle: Fresh Stack for 2027
 - Message: Last day for 10% off the 3-packs, it ends at midnight
-- Offer: 10% off 3-packs with NEWSTACK10, ends Thu Dec 31 11:59 PM PT
+- Offer: 10% off 3-packs and stretch golf belts with NEWSTACK10, ends Thu Dec 31 11:59 PM PT
 - Segment: FC | Engaged L180D
 - Excluding: FC | Placed Order 7d (to build)
 - Format: Plain text
@@ -209,16 +198,17 @@ _Sources: Klaviyo audit Nov 28, email report Nov 20–30 (synced Dec 1)._
 ## The mix
 
 - **Audience mix:** 10 to engaged, 1 to women, 1 to engaged non-buyers, plus fit help aimed at non-buyers inside the engaged send. Lapsed buyers are left to the live Winback flow on purpose.
-- **Value vs promo:** 9 value / 4 promo emails (about 70/30). A bit over 80/20 on purpose: December's cutoff and gift card sends are deadlines people need.
+- **Value vs promo:** 7 value / 5 promo emails (about 60/40). Heavier on promo on purpose: the shipping cutoff, gift cards and the 3-day new-year sale are deadlines people need.
 - **Tests:**
-  - Dec 2: "Sophie from Georg Roth" vs "Georg Roth" as from-name (judge on revenue per recipient)
-  - Dec 10: subject with a full stop vs a question
-- **SMS:** 5 sends (Dec 4, 17, 22, 30, 31) to the Text Messaging List, business hours PT, each linked to the exact page.
+  - Dec 4: "Sophie from Georg Roth" vs "Georg Roth" as from-name (judge on revenue per recipient)
+  - Dec 12: subject with a full stop vs a question
+- **SMS:** 5 sends (Dec 6, 17, 22, 30, 31) to the Text Messaging List, business hours PT, each linked to the exact page.
+- **Changes Dec 3 (Meelad):** car guy's gift removed; golfer's gift moved to Tue Dec 29 as the new-year sale opener; Dec 30 is now a plain-text email at 6 PM PT; Dec 2–10 sends moved two days later to leave time for client approval.
 
 ## Open questions
 
 - Holiday shipping cutoff date (Dec 17 assumed)
-- OK to create NEWSTACK10 (10% off 3-packs) in Shopify
-- One real detail from Georg for the Dec 8 note
+- OK to create NEWSTACK10 (10% off 3-packs and stretch golf belts, Dec 29–31) in Shopify
+- One real detail from Georg for the Dec 10 note
 - Can email say "we call every customer after an order"?
 - Segments to build in Klaviyo: Placed Order 7d, New Subs (Fluid's Klaviyo access is read-only right now)
