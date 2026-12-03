@@ -63,15 +63,15 @@ a{text-decoration:none;color:inherit}
 .foot .links{margin-top:12px;color:#c9c5dd}
 </style>
 
-<a href="https://www.precisionpeptidecompany.com"><div class="bar"><img src="https://www.precisionpeptidecompany.com/images/logo/logo-full-light.svg" alt="Precision Pep Co"></div></a>
+<a href="https://precisionpep.co"><div class="bar"><img src="https://www.precisionpeptidecompany.com/images/logo/logo-full-light.svg" alt="Precision Pep Co"></div></a>
 
-<a href="{{event.product_url}}"><div class="top">
+<a href="{{ event.product_url | replace: 'www.precisionpeptidecompany.com', 'precisionpep.co' | replace: 'precisionpeptidecompany.com', 'precisionpep.co' }}"><div class="top">
   <h1>Still deciding? <em>Your protocol is one intake away</em></h1>
   <p class="sub">A short private intake. A licensed US clinician reviews it, typically within 24 hours. A licensed US pharmacy ships it.</p>
   <span class="btn">Get Started</span>
 </div></a>
 
-<a href="https://www.precisionpeptidecompany.com/protocols"><div style="margin:10px 30px 0;background:#fff;border-radius:20px;padding:22px 26px 18px;box-shadow:0 14px 30px rgba(26,24,56,.12);text-align:center">
+<a href="https://precisionpep.co/protocols"><div style="margin:10px 30px 0;background:#fff;border-radius:20px;padding:22px 26px 18px;box-shadow:0 14px 30px rgba(26,24,56,.12);text-align:center">
   <div style="font-size:15px;letter-spacing:1.5px;font-weight:700;color:#2A2668;text-transform:uppercase">Where most people start</div>
   <div style="display:flex;justify-content:space-between;margin-top:14px">
     <div style="flex:1"><div style="height:120px;background:url('https://www.precisionpeptidecompany.com/images/products/product-semaglutide.png') center/auto 140% no-repeat"></div><b style="display:block;font-size:16px;color:#1A1838">Semaglutide</b><small style="font-size:15px;color:#4A4760">from $159.67/mo</small></div>
@@ -81,7 +81,7 @@ a{text-decoration:none;color:inherit}
   <span class="btn" style="margin-top:16px">Explore Protocols</span>
 </div></a>
 
-<a href="https://www.precisionpeptidecompany.com"><div class="who">
+<a href="https://precisionpep.co"><div class="who">
   <h2>Before you decide, <em>here's who you'd be buying from</em></h2>
   <div class="facts">
     <div class="f"><div class="n">✓</div><p>A publicly listed company (CSE: BPC | OTCQB: PNGAF)</p></div>
@@ -100,13 +100,13 @@ a{text-decoration:none;color:inherit}
         <li>No mixing. No fridge.</li>
         <li>20 patches, 2 mg each</li>
       </ul>
-      <div class="price"><b style="margin-left:0">$375</b> <span>Free delivery</span></div>
+      <div style="font-size:22px;font-weight:800;color:#E9C3A4;margin-bottom:4px">Save $153</div><div class="price"><s style="font-size:17px;font-weight:700;color:#9F9AC2;margin-right:8px">$528</s><b style="margin-left:0">$375</b> <span>Free delivery</span></div>
       <span class="btn">Shop the Patch</span>
     </div>
   </div>
 </div></a>
 
-<a href="{{event.product_url}}"><div class="close"><div class="card">
+<a href="{{ event.product_url | replace: 'www.precisionpeptidecompany.com', 'precisionpep.co' | replace: 'precisionpeptidecompany.com', 'precisionpep.co' }}"><div class="close"><div class="card">
   <p>Questions before you start? Reply to this email and our team will answer.</p>
   <span class="btn btn--dark">Get Started</span>
 </div></div></a>

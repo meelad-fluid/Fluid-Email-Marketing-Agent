@@ -19,13 +19,9 @@ Status: draft · needs approval · goes live once each flow is built in Customer
 
 ## The offers
 - **WELCOME15**
-  - Where: pop-up + Welcome flow
-  - What: 15% off the first month of any protocol
-  - Rules: one use per customer, ends 14 days after sign-up
-- **PROTOCOL15**
-  - Where: Browse #3 + Abandoned checkout #4
-  - What: 15% off the first month
-  - Rules: ends 72 hours after the email
+  - Where: pop-up, Welcome flow, Site abandonment, Browse abandonment and Abandoned checkout #4
+  - What: 15% off the first month of any protocol, and the Recovery Patch
+  - Rules: one use per customer. One code everywhere; UTMs show which flow drove the sale
 - **COMEBACK15**
   - Where: Winback #2
   - What: 15% off the next month
@@ -83,7 +79,7 @@ All flows: conversion goal = `order_created` within 5 days · SMS only to `sms_c
 - **Email #1, 2 hours later:** still looking? Here's who'd be on the other side of it
 - **Email #2, 1 day later:** the difference you can check, plus the three steps
 - **SMS #1:** right after Email #2
-- **Email #3, 1 day later:** 15% off your first month with PROTOCOL15, 72 hours, and the clinician decides what fits
+- **Email #3, 1 day later:** 15% off your first month with WELCOME15, and the clinician decides what fits
 
 ## 5. Abandoned checkout (4 emails + 2 SMS)
 - **Trigger:** `checkout_started`
@@ -93,7 +89,7 @@ All flows: conversion goal = `order_created` within 5 days · SMS only to `sms_c
 - **Email #2, 1 day later:** what happens after you submit (the next 24 hours as a timeline)
 - **Email #3, 1 day later:** what shows up at your door (plain, discreet, from a 503A pharmacy)
 - **SMS #2:** right after Email #3
-- **Email #4, 1 day later:** 15% off your first month with PROTOCOL15, 72 hours ($199 → $169.15), plus "what stopped you?" choices
+- **Email #4, 1 day later:** 15% off your first month with WELCOME15 ($199 → $169.15), plus "what stopped you?" choices
 
 ## 6. Post-purchase (4 emails + 1 SMS)
 - **Trigger:** first `order_created` · once per person
@@ -130,7 +126,7 @@ _Source: Customer.io audit, Oct 25 to Nov 24, 2026_
 
 ## Build order
 1. Sender domain and authentication (SPF, DKIM, DMARC), one sender
-2. Codes created on the site: WELCOME15, PROTOCOL15, COMEBACK15
+2. Codes created on the site: WELCOME15, COMEBACK15
 3. Pop-up + Welcome
 4. Abandoned checkout, once `checkout_started` exists
 5. Post-purchase

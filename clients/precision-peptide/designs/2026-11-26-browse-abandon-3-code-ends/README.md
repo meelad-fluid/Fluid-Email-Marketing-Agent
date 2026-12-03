@@ -5,6 +5,6 @@ Copy: copy/abandonment-flows.md (Browse abandonment, Email #3) · rewritten 2026
 Subject: Not sure {{event.product_name}} is right for you? · Preview: A licensed clinician answers that within 24 hours
 From: Sarah from The Precision Peptide Company
 
-Layout: midnight clock hero with giant "15% off" + PROTOCOL15 box + button → PROTOCOL15 price list (real logo vials) → Recovery Patch "not into injections?" card (box on indigo arch, ✓ list, $375, Shop the Patch) → tear-off ticket with Talk to Us → footer
+Layout: midnight clock hero with giant "15% off" + WELCOME15 box + button → WELCOME15 price list (real logo vials) → Recovery Patch "not into injections?" card (box on indigo arch, ✓ list, $375, Shop the Patch) → tear-off ticket with Talk to Us → footer
 QC: open (patch cross-sell + Precision Pep Co disclaimer naming, both client rules)
 Style: oversized numeral over a moody midnight still life, ticket-stub close

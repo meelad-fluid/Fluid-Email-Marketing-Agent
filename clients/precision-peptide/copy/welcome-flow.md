@@ -51,7 +51,7 @@ CROSS-SELL: Prefer injections? We also offer prescription protocols like Semaglu
 - Email #1 (all versions): kicker "Welcome · 15% off your first month", 15% badge, coupon under the hero (v2 maths: Semaglutide $159.67 → $135.72; v3: TB-500 $125 → $106.25; v4: NAD+ $179 → $152.15)
 - Email #5 now the 15% reminder: HEADLINE "Your welcome code still takes" · "15%" · "off your first month" · "Enter WELCOME15 at checkout, on any protocol. It ends 14 days after you signed up." (design 2026-11-30: "Use WELCOME15 on any prescription protocol, like Sermorelin, NAD+ or Semaglutide. It ends in 11 days." #5 lands ~day 3, so keep the timing if waits change) · BUTTON "Use My 15%" · first-month prices TB-500 $106.25, BPC-157 $118.15, Semaglutide $135.72, NAD+ $152.15 · banner "Code: WELCOME15 / Start your intake before your 15% ends..."
 - SMS #2: Precision Peptide: your 15% off your first month ends soon. Use WELCOME15 on any protocol, prescription still required: https://www.precisionpeptidecompany.com/protocols
-- Elsewhere: Browse #3 + Checkout #4 use PROTOCOL15 (15% off first month, 72 hours); Winback #2 uses COMEBACK15 (15% off next month, 7 days).
+- Elsewhere: Browse + Checkout #4 also use WELCOME15 (Gloria 2026-12-03: one code, UTMs track the flow; PROTOCOL15 retired); Winback #2 uses COMEBACK15 (15% off next month, 7 days).
 
 **Products (from /protocols, prices verbatim)**
 - Semaglutide · As low as $159.67/month · /protocols/semaglutide
