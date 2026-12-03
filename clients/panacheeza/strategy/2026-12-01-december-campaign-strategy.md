@@ -56,6 +56,7 @@ _Prepared 2026-12-01 · updated 2026-12-03 (New Year sale added, Meelad) · buil
 - Why: 1 lb bag is the #2 first-order product; moved from Dec 1 so it isn't sent the day it's drafted
 
 **Thu Dec 3 · Email · Crispy Parmesan Brussels Sprouts**
+- Approved: Meelad, 2026-12-03
 - Campaign name: FC | 15-Minute Holiday Side
 - Type: value
 - Angle: Quick Holiday Uses
