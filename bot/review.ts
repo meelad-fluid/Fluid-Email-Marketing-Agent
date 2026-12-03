@@ -12,7 +12,7 @@ export const reviewLink = (token: string) => `${publicUrl()}/r/${token}`;
 
 /** "Welcome Email #4 — Where most researchers start" → { flow: "Welcome", n: 4, variant: "" }; "Welcome Email #1 v2 — …" → variant "v2". */
 export const flowOf = (title: string) => {
-  const m = title.match(/^(.+?)\s+(?:email|sms)\s*#\s*(\d+)\s*(v\d+)?/i);
+  const m = title.match(/^(.+?)\s+(?:email|sms|step)\s*#\s*(\d+)\s*(v\d+)?/i); // "Pop-up Step #2 — Collect Email" → flow "Pop-up"
   return m ? { flow: m[1].trim(), n: Number(m[2]), variant: (m[3] ?? "").toLowerCase() } : null;
 };
 

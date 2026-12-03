@@ -56,15 +56,16 @@ export async function approvalMessage(items: Approval[]): Promise<string> {
   for (const [flow, nums] of flows) {
     const inFlow = (all ?? []).filter((d) => flowOf(d.title)?.flow.toLowerCase() === flow.toLowerCase());
     const allApproved = inFlow.length > 1 && inFlow.every((d) => d.status === "approved");
-    const name = flow.toLowerCase().includes("flow") ? flow.toLowerCase() : `${flow.toLowerCase()} flow`;
+    const pop = /^pop-?up$/i.test(flow);
+    const name = pop ? "pop-up" : flow.toLowerCase().includes("flow") ? flow.toLowerCase() : `${flow.toLowerCase()} flow`;
     const sorted = [...nums].sort((a, b) => a - b);
     const range = sorted.length > 2 && sorted[sorted.length - 1] - sorted[0] === sorted.length - 1 ? [`#${sorted[0]}–${sorted[sorted.length - 1]}`] : sorted.map((n) => `#${n}`);
-    parts.push(allApproved ? `the whole ${name}` : `${flow.toLowerCase()} ${nums.size > 1 ? "emails" : "email"} ${andList(range)}`);
+    parts.push(allApproved ? `the whole ${name}` : `${pop ? "pop-up" : flow.toLowerCase()} ${pop ? (nums.size > 1 ? "steps" : "step") : nums.size > 1 ? "emails" : "email"} ${andList(range)}`);
     const left = inFlow.filter((d) => d.status !== "approved").map((d) => d.title.split(/\s+[—–-]\s+/)[0].replace(/\s+email\s+/i, " "));
     if (!allApproved && left.length && left.length <= 2) waiting.push(`${andList(left)} ${left.length > 1 ? "are" : "is"} still waiting`);
   }
   const whole = parts.some((p) => p.startsWith("the whole"));
-  return `${people} approved ${andList([...new Set(parts)])}${whole ? ", so it's ready to build." : "."}${waiting.length ? ` ${waiting.join(". ").replace(/^./, (c) => c.toUpperCase())}.` : ""}`;
+  return `${people} approved ${andList([...new Set(parts)])}${whole ? (parts.some((p) => p === "the whole pop-up") ? ", so it's ready to build in the pop-up tool." : ", so it's ready to build.") : "."}${waiting.length ? ` ${waiting.join(". ").replace(/^./, (c) => c.toUpperCase())}.` : ""}`;
 }
 const limited = (ip: string) => { const now = Date.now(); const h = (hits.get(ip) ?? []).filter((t) => now - t < 600_000); h.push(now); hits.set(ip, h); return h.length > 40; };
 
@@ -387,7 +388,7 @@ export function startWeb(notify: Notify, onFormSubmitted: (r: { clientId: string
             onReviewAction({ kind: "style", reviewId: r.id, clientId, title: r.title, designPath: r.design_path, author, channel: r.slack_channel, thread: r.slack_thread });
             return json(res, 200, { ok: true, style: true });
           }
-          if (!b.build) { if (r.slack_channel) queueApproval(notify, { channel: r.slack_channel, thread: r.slack_thread, clientId, title: r.title, author }); return json(res, 200, { ok: true }); }
+          if (!b.build || /^pop-?up$/i.test(flowOf(r.title)?.flow ?? "")) { if (r.slack_channel) queueApproval(notify, { channel: r.slack_channel, thread: r.slack_thread, clientId, title: r.title, author }); return json(res, 200, { ok: true }); }
           // "Approve & build": a campaign builds now; a flow email builds the whole flow once every email in it is approved.
           const base = { reviewId: r.id, clientId, title: r.title, designPath: r.design_path, author, channel: r.slack_channel, thread: r.slack_thread };
           const f = flowOf(r.title);
@@ -477,7 +478,8 @@ async function load(keep){S=await api("/data");if(!keep||ver===null)ver=S.curren
 const ok=S.status==="approved"&&S.approved_version===S.current,building=ok&&S.build_state==="queued",built=ok&&S.build_state==="built";
 $("status").className="pill "+(S.working?"review":ok?"ok":"review");$("status").textContent=S.working?"Fluid is updating this email…":building?"Approved · building in Klaviyo…":built?"Approved · draft in Klaviyo":ok?"Approved by "+S.approved_by:"Waiting for approval";
 const sty=/^style options\\s+email/i.test(S.title);if(sty)$("status").textContent=S.working?"Fluid is updating this email…":ok?"Chosen by "+S.approved_by:"Style option";
-$("ap").disabled=ok||S.working;$("ap").textContent=sty?(ok?"Chosen":"Choose this style"):ok?"Approved":"Approve & build";
+const pop=/^pop-?up\\s+step/i.test(S.title);if(pop){$("status").textContent=S.working?"Fluid is updating this pop-up step…":ok?"Approved by "+S.approved_by:"Waiting for approval";$("sub").textContent=S.client+" · pop-up review";$("hint").textContent="Click anywhere on the pop-up to leave a comment.";$("f").title="Pop-up step design"}
+$("ap").disabled=ok||S.working;$("ap").textContent=sty?(ok?"Chosen":"Choose this style"):pop?(ok?"Approved":"Approve"):ok?"Approved":"Approve & build";
 const n=newOpen().length;$("sc").disabled=!n||S.working;$("sc").textContent=S.working?"Working on comments…":n?"Submit comments ("+n+")":"Submit comments";
 $("ver").innerHTML=S.versions.map(v=>'<option value="'+v.version+'"'+(v.version===ver?" selected":"")+">Version "+v.version+(v.version===S.current?" (latest)":"")+"</option>").join("");render()}
 let H=0,mobile=false;
@@ -501,6 +503,7 @@ $("cm").onclick=()=>{$("main").classList.toggle("commenting");$("cm").classList.
 $("view").onclick=()=>{mobile=!mobile;$("view").textContent=mobile?"Desktop view":"Mobile view";fit()};
 $("ver").onchange=()=>{ver=Number($("ver").value);sel=null;frame();render()};
 $("ap").onclick=async()=>{const n=who();if(!n)return;if(/^style options\\s+email/i.test(S.title)){const nm=S.title.split(/\\s+[—–-]\\s+/).slice(1).join(" — ")||"this";if(!confirm("Choose the "+nm+" style for all of your emails? (Every email still gets its own design, at this level of graphics.)"))return;try{await api("/approve",{author:n,build:false});alert("Thanks! Fluid will design your emails in the "+nm+" style from now on.")}catch(a){alert(a.message)}await load(true);return}const waiting=newOpen().length;
+if(/^pop-?up\\s+step/i.test(S.title)){if(!confirm((waiting?"You have "+waiting+" comment"+(waiting>1?"s":"")+" you haven't submitted. They won't be made.\\n\\n":"")+"Approve version "+S.current+" of this pop-up step?"))return;try{await api("/approve",{author:n,build:false});alert("Approved. Fluid builds the pop-up in the pop-up tool once every step is approved.")}catch(a){alert(a.message)}await load(true);return}
 if(!confirm((waiting?"You have "+waiting+" comment"+(waiting>1?"s":"")+" you haven't submitted. They won't be made.\\n\\n":"")+"Approve version "+S.current+" and build it in Klaviyo as a draft? (Nothing is sent or scheduled.)"))return;
 try{const r=await api("/approve",{author:n,build:true});alert(r.building==="email"?"Approved. Fluid is building it in Klaviyo as a draft now, and will post in Slack when it's done.":r.building==="flow"?"Approved. Every email in this flow is approved, so Fluid is building the whole flow in Klaviyo as a draft now.":"Approved. The flow builds in Klaviyo once the other "+r.waiting+" email"+(r.waiting>1?"s are":" is")+" approved.")}catch(a){alert(a.message)}await load(true)};
 $("sc").onclick=async()=>{const n=who();if(!n)return;const k=newOpen().length;if(!k)return;if(!confirm("Send "+k+" comment"+(k>1?"s":"")+" to Fluid? It will make the changes and post a new version here."))return;
@@ -598,7 +601,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}</style>
 const token=location.pathname.split("/")[2];let D=null,i=0;const $=(id)=>document.getElementById(id);
 const esc=(s)=>String(s).replace(/[&<>"]/g,(c)=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function pick(){const h=decodeURIComponent(location.hash.slice(1)).replace(/^email-/,"");const k=D.emails.findIndex(e=>e.label.replace(/[# ]/g,"")===h.replace(/[# ]/g,""));return k>=0?k:0}
-function bar(){const n=D.emails.length,sty=/^style options$/i.test(D.flow);$("go").innerHTML='<span>'+(sty?"Style":"Go to email")+'</span><button class="arrow" id="prev" aria-label="Previous email" '+(i===0?"disabled":"")+'>←</button>'+D.emails.map((e,k)=>'<button data-k="'+k+'" class="'+(k===i?"on ":"")+(e.approved?"ok":"")+'" title="'+esc(e.title)+(e.approved?" (approved)":"")+'">'+esc(e.label)+'</button>').join("")+'<button class="arrow" id="next" aria-label="Next email" '+(i===n-1?"disabled":"")+'>→</button>';
+function bar(){const n=D.emails.length,sty=/^style options$/i.test(D.flow),pop=/^pop-?up/i.test(D.flow);$("go").innerHTML='<span>'+(sty?"Style":pop?"Go to step":"Go to email")+'</span><button class="arrow" id="prev" aria-label="Previous email" '+(i===0?"disabled":"")+'>←</button>'+D.emails.map((e,k)=>'<button data-k="'+k+'" class="'+(k===i?"on ":"")+(e.approved?"ok":"")+'" title="'+esc(e.title)+(e.approved?" (approved)":"")+'">'+esc(e.label)+'</button>').join("")+'<button class="arrow" id="next" aria-label="Next email" '+(i===n-1?"disabled":"")+'>→</button>';
 const e=D.emails[i];$("now").innerHTML="<b>"+(sty?"Option ":"Email ")+esc(e.label)+"</b> · "+esc(e.title)+(e.approved?(sty?" · ✓ chosen":" · ✓ approved"):"");
 $("prev").onclick=()=>go(i-1);$("next").onclick=()=>go(i+1);$("go").querySelectorAll("button[data-k]").forEach(b=>b.onclick=()=>go(+b.dataset.k))}
 function go(k){if(k<0||k>=D.emails.length)return;i=k;history.replaceState(null,"","#email-"+D.emails[i].label.replace(/[# ]/g,""));$("f").src="/r/"+D.emails[i].token;bar()}
