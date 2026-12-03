@@ -1,0 +1,127 @@
+<div class="email">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&family=Lato:wght@400;700;900&family=Pinyon+Script&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#2B2420;font-family:Lato,Helvetica,Arial,sans-serif;color:#2B2420}
+a{text-decoration:none;color:inherit}
+.email{width:600px;margin:0 auto;background:#2B2420;overflow:hidden}
+
+/* HERO: full-bleed photo, copy on the dark top, rounded bottom corner */
+.hero{display:block;position:relative;height:810px;border-radius:0 0 44px 44px;overflow:hidden;background:#1a130f url('asset:brand/assets/generated/2026-12-03-2026-12-03-brussels-sprouts-hero.jpg') center bottom/600px auto no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,18,14,.97) 0%,rgba(24,18,14,.9) 38%,rgba(24,18,14,.3) 52%,rgba(24,18,14,0) 62%)}
+.hero .in{position:absolute;left:0;right:0;top:26px;text-align:center;color:#FAF5EA;padding:0 40px}
+.logo{font-family:'Pinyon Script',cursive;font-size:42px;line-height:1.1;color:#FAF5EA}
+.eyebrow{display:inline-block;margin-top:16px;border:1.5px solid #C9A04A;color:#C9A04A;font-weight:900;font-size:15px;letter-spacing:2px;text-transform:uppercase;padding:7px 16px;border-radius:40px}
+.h1{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:46px;line-height:1.02;margin-top:14px}
+.h1 em{font-style:italic;color:#C9A04A;display:block}
+.sub{font-size:18px;line-height:1.45;margin:14px auto 0;font-weight:700;max-width:470px}
+.btn{display:inline-block;background:#C8202E;color:#fff;font-weight:900;font-size:19px;padding:16px 40px;border-radius:6px;margin-top:18px;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+
+/* WHAT YOU NEED: outlined card on espresso */
+.need{display:block;padding:44px 30px 10px}
+.card{position:relative;border:2px solid rgba(250,245,234,.55);border-radius:24px;padding:30px 30px 26px;color:#FAF5EA}
+.card .tag{position:absolute;top:-18px;left:28px;background:#C8202E;color:#fff;font-family:'Playfair Display',serif;font-weight:900;font-size:22px;padding:5px 18px;border-radius:6px;transform:rotate(-3deg)}
+.need ul{list-style:none;margin-top:8px}
+.need li{display:flex;align-items:center;gap:14px;font-size:19px;font-weight:700;padding:11px 0;border-bottom:1px dashed rgba(250,245,234,.3)}
+.need li:last-child{border-bottom:none}
+.need li i{width:24px;height:24px;flex:none;border:2px solid #C9A04A;border-radius:5px}
+.need li.star{color:#FAF5EA}
+.need li.star b{color:#C9A04A}
+
+/* STEPS: cream panel with curved top */
+.steps{display:block;background:#FAF5EA;margin-top:40px;border-radius:60% 60% 0 0/46px 46px 0 0;padding:56px 30px 46px;text-align:center}
+.h2{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:40px;line-height:1.08;color:#2B2420}
+.h2 .s2{font-size:26px;color:#C8202E;display:block;letter-spacing:2px;text-transform:uppercase;margin-bottom:4px}
+.h2{font-size:52px}
+.tnote{display:flex;align-items:center;gap:16px;margin-top:26px;background:#2B2420;border-radius:16px;padding:14px 18px;text-align:left;color:#FAF5EA}
+.tnote img{width:64px;height:78px;flex:none;object-fit:cover;border-radius:34px 34px 8px 8px;border:2px solid #C9A04A}
+.tnote span{font-size:18px;line-height:1.4;font-weight:700}
+.tnote em{font-family:'Playfair Display',serif;font-style:italic;font-weight:800;color:#C9A04A;font-size:20px}
+.pan{display:block;width:100%;border-radius:20px;margin-top:22px;box-shadow:0 12px 28px rgba(43,36,32,.22)}
+.step{display:flex;align-items:flex-start;gap:18px;text-align:left;margin-top:22px}
+.step .n{width:56px;height:56px;flex:none;border-radius:50%;background:#C8202E;color:#fff;font-family:'Playfair Display',serif;font-weight:900;font-size:30px;line-height:56px;text-align:center}
+.step .t{font-size:19px;line-height:1.45;font-weight:700;padding-top:4px}
+.step .t b{display:block;font-family:'Playfair Display',serif;font-weight:900;font-size:22px;color:#C8202E;margin-bottom:2px}
+.step.last .n{background:#C9A04A}
+.btn.full{display:block;text-align:center;margin-top:30px}
+
+/* TRUFFLE SWAP: asymmetric two-column on espresso */
+.swap{display:flex;align-items:center;gap:24px;padding:46px 30px;color:#FAF5EA;background:#2B2420}
+.swap .arch{width:210px;height:270px;flex:none;border-radius:110px 110px 16px 16px;overflow:hidden;border:3px solid #C9A04A}
+.swap .arch img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.swap .h3{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:32px;line-height:1.1}
+.swap .h3 em{color:#C9A04A}
+.swap p{font-size:17px;line-height:1.5;margin-top:12px}
+.swap .btn{font-size:17px;padding:14px 24px;margin-top:18px}
+
+/* PROOF + CLOSE: red block */
+.close{display:block;background:#C8202E;color:#FAF5EA;text-align:center;padding:48px 36px 50px;border-radius:44px 44px 0 0}
+.close .q{background:#FAF5EA;color:#2B2420;border-radius:20px;padding:26px 28px;transform:rotate(-1.5deg);box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.close .st{color:#C9A04A;font-size:24px;letter-spacing:4px}
+.close .qt{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:800;font-size:28px;line-height:1.25;margin-top:8px}
+.close .nm{font-size:15px;font-weight:900;margin-top:10px;color:#5a4d44;letter-spacing:1px;text-transform:uppercase}
+.close .line{font-size:16px;line-height:1.55;margin-top:26px;font-weight:700}
+.close .btn2{display:inline-block;background:#FAF5EA;color:#C8202E;font-weight:900;font-size:19px;padding:17px 40px;border-radius:6px;margin-top:20px}
+
+/* FOOTER */
+.foot{display:block;background:#2B2420;color:#FAF5EA;text-align:center;padding:30px 30px 34px}
+.foot .logo{font-size:38px}
+.foot p{font-size:12px;line-height:1.6;opacity:.85;margin-top:8px}
+</style>
+
+  <!-- HERO -->
+  <a class="hero" href="https://www.panacheeza.com/products/panacheeza-original">
+    <div class="in">
+      <div class="logo">Panacheeza</div>
+      <div class="eyebrow">Holiday Side Recipe</div>
+      <div class="h1">Crispy Parmesan Brussels Sprouts <em>in 15 Minutes</em></div>
+      <div class="sub">Crispy Brussels sprouts with Panacheeza, our dairy-free parmesan. 4 easy steps, 15 minutes in the oven.</div>
+      <span class="btn">Get the Original</span>
+    </div>
+  </a>
+
+  <!-- WHAT YOU NEED -->
+  <a class="need" href="https://www.panacheeza.com/products/panacheeza-original">
+    <div class="card">
+      <div class="tag">What You Need</div>
+      <ul>
+        <li><i></i>1 lb Brussels sprouts</li>
+        <li><i></i>2 tbsp olive oil</li>
+        <li><i></i>A pinch of salt</li>
+        <li class="star"><i></i><span><b>3 tbsp Panacheeza Original</b> (or more)</span></li>
+        <li><i></i>1 lemon</li>
+      </ul>
+    </div>
+  </a>
+
+  <!-- STEPS -->
+  <a class="steps" href="https://www.panacheeza.com/products/panacheeza-original">
+    <div class="h2"><span class="s2">Make It in</span>4 Steps</div>
+    <img class="pan" src="asset:brand/assets/generated/2026-12-03-2026-12-03-brussels-sprouts-sheet-pan.jpg" alt="Halved Brussels sprouts on a sheet pan">
+    <div class="step"><div class="n">1</div><div class="t">Heat the oven to 450°F. Cut the sprouts in half.</div></div>
+    <div class="step"><div class="n">2</div><div class="t">Toss them with the olive oil and salt. Spread them on a sheet pan.</div></div>
+    <div class="step"><div class="n">3</div><div class="t">Roast for 15 minutes, until the edges are brown and crispy.</div></div>
+    <div class="step last"><div class="n">4</div><div class="t">Shake on the Panacheeza while they're hot. Squeeze on some lemon and serve.</div></div>
+    <div class="tnote"><img src="asset:brand/assets/products/panacheeza-original/1.jpg" alt="Panacheeza Original shaker"><span><em>Tip:</em><br>Shake on extra Panacheeza for a cheesier top.</span></div>
+    <span class="btn full">Shop the Original · $13.99</span>
+  </a>
+
+  <!-- PROOF + CLOSE -->
+  <a class="close" href="https://www.panacheeza.com/products/panacheeza-original">
+    <div class="q">
+      <div class="st">★★★★★</div>
+      <div class="qt">"A non-dairy cheese that really tastes like parmesan!"</div>
+      <div class="nm">Verified buyer</div>
+    </div>
+    <div class="line">4.9 stars from 500+ reviews.<br>Dairy-free, soy-free and gluten-free. Contains cashews.</div>
+    <span class="btn2">Get the Original · $13.99</span>
+  </a>
+
+  <!-- FOOTER -->
+  <a class="foot" href="https://www.panacheeza.com">
+    <div class="logo">Panacheeza</div>
+    <p>Dairy-free parmesan-style. 5 ingredients. Contains cashews.</p>
+    <p>Manage preferences | Unsubscribe</p>
+    <p>© 2026 Panacheeza · Rochester, NY</p>
+  </a>
+</div>

@@ -57,6 +57,7 @@ _Prepared 2026-12-01 · updated 2026-12-03 (New Year sale added, Meelad) · buil
 
 **Thu Dec 3 · Email · Crispy Parmesan Brussels Sprouts**
 - Approved: Meelad, 2026-12-03
+- Design: https://fluid-email-marketing-agent-production.up.railway.app/r/elS_50hmRbOByHYo1A-7zsZt
 - Campaign name: FC | 15-Minute Holiday Side
 - Type: value
 - Angle: Quick Holiday Uses
