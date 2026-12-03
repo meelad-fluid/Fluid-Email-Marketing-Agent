@@ -1,6 +1,6 @@
 # Browse Abandonment Email #1 — Take another look (2 hours after the product view)
 Review link: fluid-email-marketing-agent-production.up.railway.app/r/QmH3vHs0CMxdG-UiVAyk_lVW
-Status: draft · needs approval · goes live when the Browse Abandonment flow is built in Customer.io
+Status: not used · Gloria kept the 2026-11-26 Browse #1 instead (2026-12-03) · do not build
 Subject: Take another look · Preview: The one you were viewing is still here, with its price
 From: Precision Pep Co
 Strategy: Gloria's browse abandonment brief (Slack, 2026-12-01). Item name, published price and CTA at the top; one clinician line for protocols; listing + credibility only in the icon bar/footer.

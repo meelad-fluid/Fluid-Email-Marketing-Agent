@@ -91,8 +91,8 @@ Every automation: conversion goal = `order_created` within 5 days. Smart sending
 - No branching or codes needed (2026-11-26: the site sells prescription protocols only). Buttons go to {{event.product_url}}#intake
 - Designs (2026-11-26, in review; whole flow: https://fluid-email-marketing-agent-production.up.railway.app/f/JzhuQKqe1MTJffak3zO7VlpO)
   - Email 1 (still looking): https://fluid-email-marketing-agent-production.up.railway.app/r/JitnAjGTYb8qZP_Lke3ogiJQ
-  - Email 2 (why people switch, BROWSE10): https://fluid-email-marketing-agent-production.up.railway.app/r/ufznx3TQPdlnYHSKup65nxCz
-  - Email 3 (code ends tonight): https://fluid-email-marketing-agent-production.up.railway.app/r/D9XT-w-ZSS_2Z9YWh6BsLIZP
+  - Email 2 (what happens when you start): https://fluid-email-marketing-agent-production.up.railway.app/r/zKrlx5fDZAqpeZSHV7BAZGwv
+  - Email 3 (is it right for you, with Recovery Patch section; final three confirmed by Gloria 2026-12-03): https://fluid-email-marketing-agent-production.up.railway.app/r/D9XT-w-ZSS_2Z9YWh6BsLIZP
   - SMS 1 text: copy/abandonment-flows.md
 
 **Abandoned checkout (4 emails + 2 SMS)** · no discount (protocols only) · flow review page: https://fluid-email-marketing-agent-production.up.railway.app/f/bTjoPX7G-Cz72ztDQ4AW0ylP

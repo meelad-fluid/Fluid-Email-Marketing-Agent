@@ -1,6 +1,6 @@
 # Browse Abandonment Email #3 — Ready when you are (48 hours after the product view)
 Review link: fluid-email-marketing-agent-production.up.railway.app/r/rfci4yTPUzJIOdcm25_V7hO_
-Status: draft · needs approval · goes live when the Browse Abandonment flow is built in Customer.io
+Status: not used · Gloria kept the 2026-11-26 Browse #3 instead (2026-12-03) · do not build
 Subject: Still on your list? · Preview: It's ready when you are
 From: Precision Pep Co
 Strategy: item + price + clear next step (View Protocol → same product page). WELCOME15 band shows ONLY when the recipient and item qualify (new customer, code unused): builder wraps that band in a condition; full value in the same sentence ("Use WELCOME15 for 15% off your first month"). Patch version: band reads "15% off your first order" and CTA "View Patch". Email only.
