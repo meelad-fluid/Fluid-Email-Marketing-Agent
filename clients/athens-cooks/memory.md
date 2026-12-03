@@ -21,6 +21,8 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-11-26 · Onboarding done: brand book v1 (draft, colours/fonts are placeholders), onboarding doc, month-1 plan (Nov 27–Dec 26), flow plan (Fix welcome/browse/cart/winback, Build site abandonment, Keep post-purchase)
 - 2026-12-01 · December calendar drafted (Dec 2–31, 14 emails + 4 SMS, needs approval), strategy/2026-12-01-december-calendar.md. Angles: One Maker One Price, Gifts That Land, Athens Cooks in Person, Thank the Regulars. Asked by Meelad
 - 2026-12-01 · verified: full-list sends (15.5k–20.9k) earned $0.01–0.08 RPR vs $0.15–0.41 engaged; Staub $170 off to 15,492 on Nov 30 = 14% open, $115. Only FC | Engaged 180D and VIP 2025 exist in Klaviyo; Engaged 120 / Non-Buyers / Placed Order 7d / Lapsed / VIP $358+ still to build
+- 2026-12-03 · verified Dec 2025 Klaviyo: email $49,034 / 338 orders (campaigns $33,965, 9 sends; flows $15,069). Top: Stocking Stuffers back in stock Dec 18 ($10,698, 78 orders), Christmas Gifting Sale 10% sitewide Dec 10 ($7,530, 55) + teaser Dec 9 ($1,667), Georgia holiday shipping Dec 19 to 1,893 ($7,034, $3.72 RPR), Customer Top Picks Dec 22 ($2,603). Christmas Day full-list note $342. BF 2025 was 20% off + VIP early access
+- 2026-12-03 · December calendar shifted +2 days (first send Fri Dec 4, last Fri Jan 1) and rebuilt around 2025's winners on the same dates; 17 emails + 5 SMS, needs approval. Asked by Meelad
 
 ## Open questions
 - Brand assets Google Drive folder is private: need access for fonts, hex colours, logos, photos
