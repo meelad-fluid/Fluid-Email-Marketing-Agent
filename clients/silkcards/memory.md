@@ -15,6 +15,8 @@ Read before any work for this client. Append (dated) after every change. Rules h
 
 - 2026-12-01 · December calendar drafted (strategy/2026-12-01-december-calendar.md, 14 emails + 3 SMS, Dec 2–31): angles Print Before the Holidays, Finish School, First Card Done Right (non-buyers), Back Before January (lapsed), New Year New Card 15% Dec 28–31. Evidence: value/deadline sends to ~23k engaged earn 0.8–1.2 orders/1k vs BF 15% arc 0.35–0.55/1k; ~44k-list sends 0.09–0.45/1k. Dec 7 "Your Next Great First Impression" already scheduled. Asked by Meelad, status draft.
 
+- 2026-12-03 · December calendar rebuilt on real revenue (asked by Meelad): Dec 4–31, 13 emails + 3 SMS. Angles: We'll Build It (design help, Big Idea Nov 6 $9,808 at $1.26/recipient, top cluster), Finish School (Die-Cutting Dec 14 2025 $13,399 = last Dec's best), Print Before the Holidays, New Year New Card 15% Dec 28–31. Lapsed campaign cut: Winback flow is top flow ($38k/90d). Last Dec email $67,331 = benchmark. Status draft.
+
 ## Open questions
 - 2026-12-01 · December: holiday delivery order cut-off date? 15% New Year code? SMS campaign audience? Lapsed + Placed Order 7 Days segments still to build.
 <!-- - … -->

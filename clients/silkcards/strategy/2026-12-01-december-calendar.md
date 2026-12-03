@@ -1,74 +1,66 @@
-# SilkCards December Calendar · Dec 2 → Dec 31, 2026
+# SilkCards December Calendar · Dec 4 → Dec 31, 2026
 
-Status: draft · needs approval · first send Wed Dec 2, 2026
+Status: draft · needs approval · first send Fri Dec 4, 2026
 
-14 emails + 3 SMS. Built around the holiday print deadline in the first half and a New Year 15% sale to close the year.
+13 emails + 3 SMS. Rebuilt on real revenue: last December (Dec 1–31, 2025) and the last 90 days (Sep 4 – Dec 2, 2026). Design help and finish education lead. The holiday deadline runs in the first half, and the month closes with a New Year 15% sale.
 
-## The evidence (Sep 1 – Nov 30, 2026)
+## The evidence
 
-**Revenue isn't syncing yet**
-- Every campaign shows $0, store total included. Orders are coming through, so the ranking below uses orders per 1,000 recipients.
-- Needs fixing before we can rank by revenue per recipient.
+**Design help is the account's best message**
+- Big Idea. Need Help With the Design? (Nov 6): $9,808 from 38 orders. That's $1.26 per recipient, about 5x anything else this quarter.
+- No Finished Design? We Can Help (Oct 26): $6,827 from 50 orders, $0.22 per recipient.
+- Get Your Design Ready (Nov 18): $4,725 from 19 orders, $0.20 per recipient.
+- 3 sends and $21,360 between them. This is a pattern, not a one-off. The plan we drafted earlier had no slot for it.
 
-**Value sends beat the Black Friday sale**
-- Holiday Mail Starts Printing Now: 29 orders, 1.23 per 1k
-- Give Your Card Somewhere to Go: 26 orders, 1.10 per 1k
-- Silk, suede, foil, or Spot UV?: 24 orders, 1.04 per 1k
-- Black Friday 15% arc (Nov 27–29): 0.35 → 0.41 → 0.55 per 1k
-- The close beat the launch, as usual. But even the close earned about half of what a good finish or deadline email earned.
+**Finish education is the steady earner**
+- Small Details. Lasting Impressions. (Nov 11): $7,507, $0.32 per recipient.
+- Same Logo. A Different Impression. (Oct 18): $6,696, $0.28 per recipient.
+- Give Your Card Somewhere to Go (Oct 28): $6,177, $0.26 per recipient.
+- A Card They Have to Pick Up Twice (Oct 7): $5,526, $0.24 per recipient.
 
-**The wider list doesn't pay**
-- Sends to the ~44k list earned 0.09–0.45 per 1k (gift-card and "craft" emails).
-- Sends to the ~23k engaged list earned 0.8–1.2 per 1k. December stays on engaged.
+**Last December's winner was a finish email too**
+- How to Use Die-Cutting to Create a "WOW" Moment (Dec 14, 2025): $13,399 from 60 orders, $0.32 per recipient. It was the best non-sale send of the month by more than 2x.
+- Generic year-end sends earned far less: Trends to Watch $0.12, Psychology of a First Impression $0.12, Ask Us Anything $0.05, Thank You $0.05, Double-Layered Cards $0.07.
+- New Year 15% (launched Dec 23): $5,399 from 15 orders, $0.11 per recipient on 47k.
+- The total: email drove $67,331 last December (39% of the store's $171,260). That's the number to beat.
 
-**Last December**
-- New Year 15% ran Dec 23–28, and Ask Us Anything got 16 orders.
-- The win-back got 16 orders from 21.6k (0.74 per 1k), and the year-end thank you got 21 orders.
-- No live win-back flow shows up in the top flows, so lapsed buyers get a campaign slot.
+**Smaller list, better money**
+- Last December went to ~42k per send. This quarter's ~23k engaged sends earn roughly 2x per recipient, so December stays on engaged.
+- The Black Friday 15% arc peaked on day 3, Make Your Upgrade Count: $7,058, $0.24 per recipient. Telling people what to spend the discount on beat announcing it.
 
-**Pattern to rebuild**
-- A deadline email with a real date (holiday printing) plus a finish-education email is the account's best pair. December opens with both.
+**Flows already cover lapsed buyers**
+- The Winback flow is the account's top flow: $38,212 in 90 days. Abandoned Checkout ($27,363) and Abandoned Cart ($22,030) come next.
+- Flows earn 45% of email revenue. The earlier draft's lapsed campaign is cut so it doesn't double up on the Winback flow.
+
+**The rhythm to rebuild**
+- The best stretch of the quarter ran Oct 26 → Nov 11: design help, then finish education, then the holiday deadline, then design help, then finish education, every 2–5 days. December follows the same rhythm.
 
 ## The angles
 
-**Print Before the Holidays** · retention · 3 slots + 1 SMS
-- Rebuilds the best send of the quarter (holiday print deadline, 1.23 per 1k).
+**We'll Build It** · acquisition + retention · 3 slots
+- Rebuilds the top-earning cluster: design help ($1.26 per recipient at best, $21k across 3 sends). One slot is for non-buyers, which is a bet.
 
-**Finish School** · retention · 4 slots
-- One finish or feature per email, rebuilding Signature Finish (1.04 per 1k) and Somewhere to Go (1.10 per 1k).
+**Finish School** · retention · 4 slots (1 already scheduled)
+- Rebuilds Die-Cutting (last December's best), Same Logo and Small Details. Each email covers one finish or one side-by-side comparison.
 
-**First Card, Done Right** · acquisition · 2 slots
-- Engaged non-buyers: sample kit, design help, real reviews. This one's a bet, and it's the first non-buyer track on the account.
+**Print Before the Holidays** · retention · 2 slots + 1 SMS
+- Rebuilds Holiday Mail Starts Printing Now ($5,647, $0.24 per recipient). A real date is the trigger.
 
-**Back Before January** · retention, lapsed · 2 slots
-- Past buyers get a reorder reason and a year-end thank you (last year: 0.74 per 1k and 21 orders).
-
-**New Year, New Card** · promo · 4 slots + 2 SMS
-- 15% sitewide, Mon Dec 28 → Thu Dec 31. One email every day, and the close gets an SMS.
+**New Year, New Card** · promo · 1 value lead-in + 4 sale days + 2 SMS
+- 15% sitewide, Mon Dec 28 → Thu Dec 31. Day 2 copies the Make Your Upgrade Count approach, and day 3 combines the sale with design help.
 
 ## The calendar
 
-**Wed Dec 2 · Email · Holiday print, there's still time**
-- Type: value
+**Fri Dec 4 · Email · Order this week for holiday delivery**
+- Type: promo
 - Angle: Print Before the Holidays
-- Message: Holiday cards, hang tags and gift packaging can still arrive before the holidays if the order goes in this week, so here's exactly what to order and by when
+- Message: Holiday cards, hang tags and gift packaging still arrive before the holidays if the order goes in by the cut-off, so here's what to order and the date to beat
 - Offer: none
 - Segment: FC | Engaged 90 days
 - Excluding: none
 - Format: Designed
-- Goal: Business owners getting ready for holiday clients should feel the clock without panic and start their holiday order today. Lead with the order-by date. Show holiday cards, hang tags and packaging, with one CTA to start the order
-- Why: rebuilds Holiday Mail Starts Printing Now, the top send of the quarter
-
-**Fri Dec 4 · Email · 38 ways to say foil**
-- Type: value
-- Angle: Finish School
-- Message: Foil is the one finish people notice from across the table, and there are 38 colors plus raised foil to make it yours
-- Offer: none
-- Segment: FC | Engaged 90 days
-- Excluding: none
-- Format: Designed
-- Goal: Card buyers who've only ever ordered silk should see foil on a real card and picture it on theirs, then click to build a foil card. Make it one finish and one email. Close-up macro shots of foil catching the light
-- Why: single-benefit follow-up to Silk, suede, foil, or Spot UV? (1.04 per 1k)
+- Goal: Business owners getting ready for holiday clients should feel the clock without panic and start their holiday order today. Put the order-by date in the headline. Show holiday cards, tags and packaging, with one CTA to start an order
+- Why: rebuilds Holiday Mail Starts Printing Now ($0.24 per recipient). Deadline, no discount
 
 **Mon Dec 7 · Email · Your next great first impression**
 - Type: value
@@ -78,85 +70,85 @@ Status: draft · needs approval · first send Wed Dec 2, 2026
 - Segment: FC | Engaged 90 days
 - Excluding: none
 - Format: Designed
-- Goal: Already built and scheduled in Klaviyo. No change, it holds the slot
-- Why: already scheduled ("Does your card still match your business?")
+- Goal: Already built and scheduled in Klaviyo ("Does your card still match your business?"). No change, it holds the slot
+- Why: already scheduled. It also sets up Wednesday's design-help send, the way Confidence Check did in September
 
-**Wed Dec 9 · Email · Feel it before you print**
+**Wed Dec 9 · Email · We'll build it for you**
 - Type: value
-- Angle: First Card, Done Right
-- Message: You can hold silk, suede, foil and Spot UV in your hand before spending anything, because the free sample kit takes the guessing out of a first order
-- Offer: Free sample kit
-- Segment: FC | Engaged Non-Buyers
+- Angle: We'll Build It
+- Message: You know what you want your card to feel like but don't have the design, so send us the idea (a logo, a sketch, a card you love) and our team builds it with you
+- Offer: none
+- Segment: FC | Engaged 90 days
 - Excluding: none
 - Format: Designed
-- Goal: People on the list who've never ordered and are unsure what "silk" or "suede" feels like should feel safe asking for the kit today. Answer the "will it look as good in person?" doubt. One CTA to request the kit
-- Why: first send written for non-buyers; the sample kit is the lowest-risk first step
+- Goal: Owners who've put off a new card because they "don't have a design" should see that it's no longer a blocker and send in their idea today. Walk through the 3 steps (send idea → we design → you approve the proof), add one real before/after, and give one CTA to start with design help
+- Why: rebuilds Big Idea. Need Help With the Design? ($9,808, $1.26 per recipient, the best send of the quarter)
 
 **Fri Dec 11 · Email + SMS · Last day for holiday delivery**
-- Type: value
+- Type: promo
 - Angle: Print Before the Holidays
 - Message: Today is the last day to order and still have it delivered before Christmas (date to confirm with production)
 - Offer: none
 - Segment: FC | Engaged 90 days · SMS subscribers
 - Excluding: none
-- Format: Designed (email) · SMS sent 11am–1pm PT, one line on the deadline linking to holiday products
-- Goal: Anyone who meant to order holiday print should know today is the cut-off and order now. Put the date in the headline and keep it short. The SMS is the shortest true version of the deadline
-- Why: a real deadline is the account's strongest trigger, and SMS is built for it
+- Format: Designed (email, 9am PT) · SMS 11am–1pm PT, one line on the deadline linking to holiday products
+- Goal: Anyone who meant to order holiday print should know today is the cut-off and order now. Put the date in the headline and keep the email short. The SMS is the shortest true version of the deadline
+- Why: a real date is the strongest trigger on the account, and SMS is built for it
 
-**Mon Dec 14 · Email · Thick enough to notice**
+**Mon Dec 14 · Email · The die-cut wow moment**
 - Type: value
 - Angle: Finish School
-- Message: 16pt, 32pt and 48pt cards feel completely different in someone's hand, and the thick one is what people remember
+- Message: A custom shape is the one detail that makes someone stop and look twice, and it takes less than people think to get one
 - Offer: none
 - Segment: FC | Engaged 90 days
 - Excluding: none
 - Format: Designed
-- Goal: Repeat buyers on a standard stock should see the three thicknesses side by side and try the heavier one next time. Show edge-on photography so the thickness reads in a second. CTA to compare stocks
-- Why: weekly single-benefit slot. Thickness is the easiest upgrade to show
+- Goal: Card buyers who've only ordered rectangles should see 3–4 real die-cut shapes and picture their logo cut out, then click to build a die-cut card. Use macro shots of the edges, cover what's possible and how to start, and give one CTA
+- Why: same date and topic as last year's best non-sale send (Die-Cutting, $13,399, $0.32 per recipient), with new photos and words
 
-**Wed Dec 16 · Email · What happens when you hand it over**
+**Wed Dec 16 · Email · Your first card, designed with you**
 - Type: value
-- Angle: First Card, Done Right
-- Message: Real customers talk about the moment someone touched their card and asked where it came from
-- Offer: none
-- Segment: FC | Engaged 120 Days
+- Angle: We'll Build It
+- Message: Ordering a first premium card feels like a big step, so start with a free sample kit to feel the stocks and let our team design it with you
+- Offer: Free sample kit
+- Segment: FC | Engaged Non-Buyers
 - Excluding: none
 - Format: Designed
-- Goal: Readers who haven't ordered or haven't upgraded should see proof from people like them and click to build a card. Pick specific, surprising Trustpilot reviews (4.5 rating), not generic five-stars
-- Why: no review send in the last 90 days. It answers the non-buyer's doubt and warms the list before the sale
+- Goal: People on the list who've never ordered and aren't sure what "silk" or "suede" feels like, or don't have a design, should see both doubts answered and take the first step. Show the sample kit and the design-help steps, use one specific Trustpilot review, and give one CTA
+- Why: the first send written for non-buyers, pairing the best-earning message with the lowest-risk first step. It's a bet
 
-**Fri Dec 18 · Email · Ask us anything**
+**Fri Dec 18 · Email · Same logo, four finishes**
 - Type: value
-- Angle: First Card, Done Right
-- Message: The five questions we get most (turnaround, file setup, which finish, minimums, samples), answered plainly
+- Angle: Finish School
+- Message: Put one logo on silk, suede, foil and Spot UV side by side and the difference is obvious, so here's how to choose before you order
+- Offer: none
+- Segment: FC | Engaged 90 days
+- Excluding: none
+- Format: Designed
+- Goal: Repeat buyers planning next year's reorder should see the finishes side by side, know which fits their business, and click to build. Use a grid of the same card in four finishes, one line on who each finish suits, and one CTA
+- Why: rebuilds Same Logo. A Different Impression. ($0.28) and Small Details. Lasting Impressions. ($0.32 per recipient)
+
+**Mon Dec 21 · Email · Start January with your design ready**
+- Type: value
+- Angle: We'll Build It
+- Message: January is when the new cards go out, and the businesses that send their design (or just their idea) before the holidays get proofs back first
 - Offer: none
 - Segment: FC | Engaged 90 days
 - Excluding: none
 - Format: Plain text
-- Goal: Anyone stuck on a question that's stopped them ordering should get the answer and a direct reply-to so they can ask more. Write it from a real person on the team, with one link to start an order
-- Why: last year's Ask Us Anything got 16 orders, and the plain-text format lands in the primary tab
-
-**Tue Dec 22 · Email · Reorder before January**
-- Type: value
-- Angle: Back Before January
-- Message: Most businesses run low on cards in January, when the networking calendar fills up, so reorder now and start the year stocked
-- Offer: none
-- Segment: FC | Lapsed Customers (master-sheet segment, to build)
-- Excluding: FC | Engaged 90 days
-- Format: Designed
-- Goal: Past buyers who haven't ordered in 6+ months should see a reason to reorder now, not a "we miss you." One-click path to reorder or rebuild their last card
-- Why: no win-back flow is earning, and last year's win-back got 16 orders
+- Goal: Owners planning a new card for the new year should send their file or their idea now so it's ready in January. Write it from one person on the design team, ask them to reply with their logo, and include one link to start with design help
+- Why: rebuilds Get Your Design Ready ($4,725) and No Finished Design ($6,827, 50 orders). Plain text keeps the format varied
 
 **Wed Dec 23 · Email · Thank you for a great year**
 - Type: value
-- Angle: Back Before January
-- Message: A short year-in-review from the team: what we printed, what changed in the shop, and a thank-you to the people who handed out our cards
+- Angle: New Year, New Card
+- Message: A short note from the team: what we printed this year, and a thank-you to the people who handed out our cards
 - Offer: none
 - Segment: FC | Engaged 120 Days
 - Excluding: none
 - Format: Plain text
-- Goal: Customers and readers should feel thanked by real people and remember SilkCards going into the new year. No hard sell. A single soft link to the shop. Holiday-hours note at the bottom
-- Why: last year's thank-you got 21 orders. It also tees up the New Year sale
+- Goal: Customers and readers should feel thanked by real people and remember SilkCards going into the new year. No hard sell, one soft link to the shop, and a holiday-hours note with a "something's coming Monday" line at the bottom
+- Why: last year's thank-you got 21 orders. Here it's the lead-in to the sale, and it goes to engaged readers, not the full 68k
 
 **Mon Dec 28 · Email + SMS · New Year, new card**
 - Type: promo
@@ -166,30 +158,30 @@ Status: draft · needs approval · first send Wed Dec 2, 2026
 - Segment: FC | Engaged 90 days · SMS subscribers
 - Excluding: none
 - Format: Designed · SMS 10am–12pm PT, offer plus end date
-- Goal: Engaged readers planning next year should see the offer in one second and start an order. Lead with the reason (new year, new card), then the 15% and end date. One CTA
-- Why: day 1 of 4 in the sale arc. Last year's New Year 15% got 15 orders on day 1
+- Goal: Engaged readers planning next year should see the offer in one second and start an order. Lead with the reason (new year, new card), then the 15% and the end date, with one CTA
+- Why: day 1 of 4. Last year's New Year 15% did $5,399 on day 1, sent to a list twice this size
 
-**Tue Dec 29 · Email · Which upgrade is worth it**
+**Tue Dec 29 · Email · Three ways to use your 15%**
 - Type: promo
 - Angle: New Year, New Card
-- Message: If you only change one thing about your card this year, here's the upgrade that makes the biggest difference for the 15%
+- Message: If you only change one thing about your card this year, here are the three upgrades that make the biggest difference, and the 15% covers them all
 - Offer: 15% off sitewide, ends Thu Dec 31, 11:59pm PT
 - Segment: FC | Engaged 90 days
-- Excluding: FC | Placed Order 7 Days (to build)
-- Format: Plain text
-- Goal: Readers still deciding should get a personal recommendation (foil, thicker stock or Spot UV) and use the 15% on it. Write it from one person, with the offer in the P.S.
-- Why: plain-text day 2. Make Your Upgrade Count was the best day of the Black Friday arc
-
-**Wed Dec 30 · Email · Your card, all in the details**
-- Type: promo
-- Angle: New Year, New Card
-- Message: Edges, foil, texture, thickness: the 15% covers every detail, and there's one day left
-- Offer: 15% off sitewide, ends Thu Dec 31, 11:59pm PT
-- Segment: FC | Engaged 90 days
-- Excluding: FC | Placed Order 7 Days (to build)
+- Excluding: FC | Placed Order 7 Days (to build on Ordered Product)
 - Format: Designed
-- Goal: Readers who browsed but haven't ordered should see the finishes they can add and order before tomorrow night. Use different products from day 1, with the end date stated clearly
-- Why: day 3 reminder with a new reason, not a resend
+- Goal: Readers still deciding should get a clear recommendation (die-cut, foil or thicker stock) and use the 15% on it. Show three upgrades, each with a photo, one line and its own link
+- Why: rebuilds Make Your Upgrade Count ($7,058, $0.24 per recipient), the best day of the Black Friday arc
+
+**Wed Dec 30 · Email · No design? The 15% still counts**
+- Type: promo
+- Angle: New Year, New Card
+- Message: Not having a finished design isn't a reason to miss the sale, because our team builds it with you and the 15% still applies
+- Offer: 15% off sitewide, ends Thu Dec 31, 11:59pm PT
+- Segment: FC | Engaged 90 days
+- Excluding: FC | Placed Order 7 Days (to build on Ordered Product)
+- Format: Designed
+- Goal: Readers who want a new card but are stuck on the design should start with design help before the sale ends. Lead with "no design needed," show the 3 steps, state the 15% and the end date clearly, and give one CTA
+- Why: puts the account's best message (design help) inside the sale, so day 3 has a new reason and isn't a resend
 
 **Thu Dec 31 · Email + SMS · 15% ends tonight**
 - Type: promo
@@ -197,21 +189,22 @@ Status: draft · needs approval · first send Wed Dec 2, 2026
 - Message: The 15% ends at midnight, so this is the last chance to start next year with a better card for less
 - Offer: 15% off sitewide, ends tonight 11:59pm PT
 - Segment: FC | Engaged 90 days · SMS subscribers
-- Excluding: FC | Placed Order 7 Days (to build)
+- Excluding: FC | Placed Order 7 Days (to build on Ordered Product)
 - Format: Designed (email, 9am PT) · SMS 3–5pm PT, last call
 - Goal: Anyone who meant to order should do it today. Put "ends tonight" in the headline and give one CTA. The SMS is the last call
-- Why: the close is consistently the arc's best day (Black Friday close beat its launch 1.6x)
+- Why: the close is always one of the arc's strongest days. The Black Friday close beat its launch
 
 ## The mix
 
-- **Audiences:** 11 engaged · 2 non-buyer · 1 lapsed. That's about 79/21, on target.
-- **Value vs promo:** 10 value · 4 promo. That's 71/29, deliberately over 20% because a 4-day sale needs a send every day. The rest of the month is all value.
-- **SMS:** 3, all at deadline or launch moments.
-- **Tests:** test the sender persona against the plain brand name on Dec 4. On Dec 30, test social proof against no social proof.
+- **Audiences:** 11 engaged 90 · 1 engaged 120 · 1 non-buyer. Lapsed buyers are left to the Winback flow ($38k in 90 days), so the month runs heavier on engaged than the usual 80/20. That's deliberate.
+- **Value vs promo:** 7 value · 6 promo. Only the 4 sale days carry a discount (31%). The two holiday deadline sends have no offer.
+- **Cadence:** about 3 a week. The sale runs every day.
+- **SMS:** 3, all on deadline or sale days.
+- **Tests:** Dec 9, test the design-help send with and without a before/after. Dec 29, test the sender persona against the plain brand name.
 
 ## Open questions
 
-- **Holiday cut-off:** what's the last order date for delivery before Christmas? (Dec 2 and Dec 11 depend on it)
+- **Holiday cut-off:** what's the last order date for delivery before Christmas? (Dec 4 and Dec 11 depend on it)
 - **Sale:** is 15% sitewide OK for Dec 28–31, and what's the code?
+- **Big Idea audience:** it went to 7,777 people. Which segment was that? If it was a smaller hot segment, Dec 9 should go there too.
 - **SMS list:** which list or segment do SMS campaigns go to?
-- **Revenue sync:** order value isn't reaching reporting, so every send shows $0
