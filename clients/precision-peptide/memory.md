@@ -135,6 +135,7 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-12-03 · Gloria comments on Post-Purchase #3 (did it arrive): hero copy centered; removed the "Hi there" note + team sign-off. QC also: checkboxes → numbered circles under "Hit reply and tell us:" (16px label), notepad rule lines removed. Republished + resolved. QC open only on Precision Pep Co disclaimer naming (client rule).
 - 2026-12-03 · Gloria asked for per-email links for every flow → listed each email's review link by flow (current browse 12-01 versions; old 11-26 browse #1/#3 noted as replaced).
 - 2026-12-03 · Gloria comments on Winback #2 (three steps): offer is now 20% off with code COMEBACK20 (was 15%/COMEBACK15). Changed the hero, code box, step 1, price strip ($125 → from $100/month) and both buttons. Republished + resolved. QC still flags only the Precision Pep Co naming (client rule). copy/post-purchase-winback-flows.md and strategy/flow-plan.md still say COMEBACK15. The client's devs need to create COMEBACK20.
+- 2026-12-03 · Gloria comments on Winback #1 (still public): removed hero kicker "Your protocol is still here"; headline split → "Ready to start again?" / "We're right where you left us." (own line, 36px nowrap). QC also raised card text, prices, grid links and section labels to 15px. QC open: Precision Pep Co disclaimer naming (client rule). Kept the Recovery Patch block (client cross-sell rule). Republished + resolved.
 
 ## Open questions
 - Which products are "portal-only"? (client: keep them out of emails)
