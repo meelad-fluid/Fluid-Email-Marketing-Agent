@@ -164,7 +164,8 @@ export function startWeb(notify: Notify, onFormSubmitted: (r: { clientId: string
         const base = join(CLIENTS_DIR, c.folder), file = resolve(base, d.path);
         if (!file.startsWith(base + sep) || !existsSync(file)) return json(res, 404, { error: "This calendar isn't available." });
         const cal = parseCalendarMarkdown(readFileSync(file, "utf8"));
-        return json(res, 200, { client: c.name, title: cal.title, status: cal.status ?? null, sends: cal.sends, sections: cal.sections.map((x) => ({ heading: x.heading, html: marked.parse(x.markdown) as string })) });
+        const clientName = c.name === c.name.toLowerCase() ? c.name.replace(/\b[a-z]/g, (ch: string) => ch.toUpperCase()) : c.name; // "silkcards" → "Silkcards"; "SilkCards" stays
+        return json(res, 200, { client: clientName, title: cal.title, status: cal.status ?? null, sends: cal.sends, sections: cal.sections.map((x) => ({ heading: x.heading, html: marked.parse(x.markdown) as string })) });
       }
 
       // ── Choose your pop-up style (onboarding): examples only, nothing here talks to the pop-up platform ──
@@ -590,30 +591,30 @@ export function calendarPage() {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Campaign calendar</title>
 <style>
 :root{--bg:#f5f3ef;--panel:#fff;--ink:#1c1b19;--muted:#6d6a62;--line:#e5e1d8;--today:#1c1b19;--value:#1f8a70;--value-bg:#e3f3ee;--promo:#d9472b;--promo-bg:#fde9e4;--sms:#6b4fd0;--sms-bg:#ece7fb}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
-.wrap{max-width:1240px;margin:0 auto;padding:24px 16px 60px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.wrap{max-width:1680px;margin:0 auto;padding:32px 24px 70px}
 header{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 20px;margin-bottom:16px}
-header h1{font-size:24px;line-height:1.2;margin:0;flex:1 1 360px;text-wrap:balance}header h1 small{display:block;font-size:14px;color:var(--muted);font-weight:400;margin-top:4px}
-.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13px;color:var(--muted)}.legend span{display:inline-flex;align-items:center;gap:6px}.dot{width:10px;height:10px;border-radius:3px;display:inline-block}
-.nav{display:flex;align-items:center;gap:8px;margin:6px 0 12px}.nav h2{font-size:18px;margin:0 8px 0 0;min-width:150px}
-button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;cursor:pointer;color:inherit}button:focus-visible,.chip:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+header h1{font-size:34px;line-height:1.2;margin:0;flex:1 1 360px;text-wrap:balance}header h1 small{display:block;font-size:17px;color:var(--muted);font-weight:400;margin-top:4px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:16px;color:var(--muted)}.legend span{display:inline-flex;align-items:center;gap:6px}.dot{width:13px;height:13px;border-radius:3px;display:inline-block}
+.nav{display:flex;align-items:center;gap:8px;margin:6px 0 12px}.nav h2{font-size:24px;margin:0 10px 0 0;min-width:200px}
+button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 16px;font-size:16px;cursor:pointer;color:inherit}button:focus-visible,.chip:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));background:var(--line);gap:1px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.dow{background:#faf8f4;padding:8px 10px;font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
-.day{background:var(--panel);min-height:118px;padding:6px 6px 8px;display:flex;flex-direction:column;gap:4px;min-width:0}.day.out{background:#fbfaf7}.day.out .n{color:#bbb5a8}
-.n{font-size:12px;font-weight:600;color:var(--muted);padding:2px 4px;align-self:flex-start;border-radius:999px}.day.today .n{background:var(--today);color:#fff;padding:2px 8px}
-.chip{display:block;width:100%;text-align:left;border:0;border-left:3px solid;border-radius:6px;padding:5px 7px;font-size:12px;line-height:1.3;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dow{background:#faf8f4;padding:10px 12px;font-size:14px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.day{background:var(--panel);min-height:170px;padding:8px 8px 10px;display:flex;flex-direction:column;gap:6px;min-width:0}.day.out{background:#fbfaf7}.day.out .n{color:#bbb5a8}
+.n{font-size:15px;font-weight:600;color:var(--muted);padding:2px 4px;align-self:flex-start;border-radius:999px}.day.today .n{background:var(--today);color:#fff;padding:2px 8px}
+.chip{display:block;width:100%;text-align:left;border:0;border-left:3px solid;border-radius:6px;padding:7px 9px;font-size:15px;line-height:1.3;cursor:pointer;white-space:normal;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
 .chip.value{background:var(--value-bg);border-color:var(--value);color:#0f4f40}.chip.promo{background:var(--promo-bg);border-color:var(--promo);color:#8a2512}.chip.sms{background:var(--sms-bg);border-color:var(--sms);color:#3d2a8a}
-.chip b{font-weight:650;margin-right:4px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;opacity:.75}
-.extra{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:20px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}.card h3{margin:0 0 6px;font-size:15px}.card ul{padding-left:18px;margin:6px 0}.card p{margin:6px 0}
+.chip b{font-weight:650;margin-right:5px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75}
+.extra{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:16px;margin-top:28px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 24px;font-size:17px;line-height:1.55}.card h3{margin:0 0 8px;font-size:21px}.card ul{padding-left:18px;margin:6px 0}.card p{margin:6px 0}
 .agenda{display:none}
 #scrim{position:fixed;inset:0;background:rgba(20,18,15,.35);opacity:0;pointer-events:none;transition:opacity .15s}#scrim.on{opacity:1;pointer-events:auto}
-#drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--panel);transform:translateX(100%);visibility:hidden;transition:transform .2s ease,visibility 0s .2s;overflow-y:auto;padding:22px 22px 40px;z-index:5}#drawer.on{transform:none;visibility:visible;box-shadow:-10px 0 40px rgba(0,0,0,.15);transition:transform .2s ease}
-#drawer .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}#drawer h3{font-size:20px;line-height:1.25;margin:6px 0 4px}.when{color:var(--muted);font-size:13px}
-.badges{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}.badge{font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px}.badge.value{background:var(--value-bg);color:#0f4f40}.badge.promo{background:var(--promo-bg);color:#8a2512}.badge.sms{background:var(--sms-bg);color:#3d2a8a}.badge.email{background:#efece5;color:#4b483f}
-dl{margin:0;display:grid;gap:12px}dd.unset{color:#b3ad9f;font-style:italic}dt{font-size:12px;font-weight:650;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}dd{margin:2px 0 0}
-a.open{display:inline-block;margin-top:16px;background:var(--ink);color:#fff;text-decoration:none;border-radius:8px;padding:9px 14px;font-weight:600}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(600px,100%);background:var(--panel);transform:translateX(100%);visibility:hidden;transition:transform .2s ease,visibility 0s .2s;overflow-y:auto;padding:28px 30px 48px;z-index:5}#drawer.on{transform:none;visibility:visible;box-shadow:-10px 0 40px rgba(0,0,0,.15);transition:transform .2s ease}
+#drawer .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}#drawer h3{font-size:27px;line-height:1.25;margin:8px 0 6px}.when{color:var(--muted);font-size:16px}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}.badge{font-size:14px;font-weight:600;border-radius:999px;padding:4px 12px}.badge.value{background:var(--value-bg);color:#0f4f40}.badge.promo{background:var(--promo-bg);color:#8a2512}.badge.sms{background:var(--sms-bg);color:#3d2a8a}.badge.email{background:#efece5;color:#4b483f}
+dl{margin:0;display:grid;gap:18px}dd.unset{color:#b3ad9f;font-style:italic}dt{font-size:14px;font-weight:650;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}dd{margin:4px 0 0;font-size:19px;line-height:1.45}
+a.open{display:inline-block;margin-top:16px;background:var(--ink);color:#fff;text-decoration:none;border-radius:8px;padding:12px 18px;font-size:16px;font-weight:600}
 @media (prefers-reduced-motion:reduce){#drawer,#scrim{transition:none}}
-@media (max-width:760px){.grid,.nav .mview{display:none}.agenda{display:block}.agenda .wk{margin:14px 0 6px;font-size:12px;font-weight:650;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.agenda .row{display:flex;gap:10px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:6px}.agenda .d{min-width:52px;font-weight:650;font-size:13px}.agenda .d small{display:block;color:var(--muted);font-weight:400}.agenda .row.today{border-color:var(--ink)}.agenda .chips{flex:1;display:flex;flex-direction:column;gap:4px;min-width:0}.chip{white-space:normal}}
+@media (max-width:760px){.grid,.nav .mview{display:none}.agenda{display:block}.agenda .wk{margin:14px 0 6px;font-size:14px;font-weight:650;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.agenda .row{display:flex;gap:10px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:6px}.agenda .d{min-width:60px;font-weight:650;font-size:16px}.agenda .d small{display:block;color:var(--muted);font-weight:400}.agenda .row.today{border-color:var(--ink)}.agenda .chips{flex:1;display:flex;flex-direction:column;gap:4px;min-width:0}.chip{white-space:normal}}
 </style></head><body><div class="wrap">
 <header><h1 id="t">Loading…<small id="sub"></small></h1><div class="legend"><span><i class="dot" style="background:var(--value)"></i>Value / education / social proof</span><span><i class="dot" style="background:var(--promo)"></i>Sales / promo</span><span><i class="dot" style="background:var(--sms)"></i>SMS</span></div></header>
 <div class="nav"><h2 id="m"></h2><button id="prev" aria-label="Previous month">←</button><button id="today">Today</button><button id="next" aria-label="Next month">→</button></div>
