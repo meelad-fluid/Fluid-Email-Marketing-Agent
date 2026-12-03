@@ -1,11 +1,11 @@
 # Panacheeza — December Campaign Strategy · Dec 2 → Dec 31, 2026
-_Prepared 2026-12-01 · builds on the month 1 plan · Status: draft, needs client approval_
+_Prepared 2026-12-01 · updated 2026-12-03 (New Year sale added, Meelad) · builds on the month 1 plan · Status: draft, needs client approval_
 
-**The plan in one line:** sell the gift and the refill in December, using what earned most this fall: free-bag style offers, quick recipes and plain deadlines.
+**The plan in one line:** sell the gift and the refill in December, then close the year with a 15% sitewide New Year sale (Dec 29 – Jan 2).
 
 **Ground rules**
-- 13 emails + 5 SMS · Dec 2–31
-- 7 value sends · 6 offer sends (80/20 relaxed for gifting season, on purpose)
+- 12 emails + 6 SMS · Dec 2–31
+- 4 value sends · 8 offer sends (promo-heavy on purpose: gifting deadlines, then the New Year sale)
 - Max discount 15% · lead with Original, Truffle and Hot & Spicy as the upsell
 - Default audience FC | Engaged 90 · full list only for the gift offer launch
 - From: Sofia from Panacheeza (proposed) · founder notes from Janessa
@@ -30,12 +30,14 @@ _Prepared 2026-12-01 · builds on the month 1 plan · Status: draft, needs clien
 - **The Dairy-Free Gift** (acquisition) · 6 sends
   - Gift guide → free shaker launch → last call → ship-by → gift card
   - Rebuilds the November free-bag launch + last-call sequence
-- **Refill the Shaker** (retention) · 3 sends
+- **Refill the Shaker** (retention) · 2 sends
   - 64% of reorders are the same product; median second order lands at 106 days
 - **Quick Holiday Uses** (acquisition) · 2 sends
   - Quick recipes earned more than any other value topic
-- **Proof and Story** (acquisition, non-buyers) · 3 sends
-  - Founder story, reviews, the 5 ingredients; answers "is it worth the price"
+- **New Year Sale** (acquisition + retention) · 3 emails + 1 SMS
+  - 15% off sitewide, Tue Dec 29 → Sat Jan 2, 11:59 PM ET
+  - Launch → reminder → best-seller reminder
+  - Replaces Janessa's Spoonful, the reviews email and 5 Ingredients (Meelad, Dec 3)
 
 ---
 
@@ -64,18 +66,6 @@ _Prepared 2026-12-01 · builds on the month 1 plan · Status: draft, needs clien
 - Format: Designed short recipe, product on the plate, button to the Original shaker (not the blog)
 - Goal: home cooks can make it from the email and buy the Original
 - Why: Thanksgiving sides did $706 with no discount; test From "Sofia from Panacheeza" vs "Panacheeza"
-
-**Sat Dec 5 · Email · Janessa's Spoonful**
-- Campaign name: FC | A Spoonful of Parmesan
-- Type: value
-- Angle: Proof and Story
-- Message: Janessa sneaking spoonfuls of parmesan in her Italian family's kitchen, and why she kept it to 5 ingredients
-- Offer: none
-- Segment: FC | Engaged 90
-- Excluding: none
-- Format: Plain text from Janessa, 150–300 words, P.S. link to the Original shaker
-- Goal: build trust before the gift offer
-- Why: story sends held the highest open rates this fall
 
 **Tue Dec 8 · Email · The Dairy-Free Gift Guide**
 - Campaign name: FC | Gifts for the Dairy-Free One
@@ -124,18 +114,6 @@ _Prepared 2026-12-01 · builds on the month 1 plan · Status: draft, needs clien
 - Goal: final bundle orders
 - Why: SMS earned $0.51 per recipient on the last free-bag offer
 
-**Tue Dec 15 · Email · Reviews From People Who Gave Up Dairy**
-- Campaign name: FC | "Best Dairy Free Cheese Ever"
-- Type: value
-- Angle: Proof and Story
-- Message: "Gave Up Dairy? Don't Give Up the Parmesan." Real reviews told as situation → doubt → first taste; the 5 ingredients answer the price
-- Offer: none
-- Segment: FC | Engaged 90
-- Excluding: FC | Placed Order 14d
-- Format: Designed (approved, in Klaviyo as a draft)
-- Goal: fence-sitters buy the Original on proof, no discount
-- Why: right after the offer ends, proof keeps sales going without training people to wait for deals
-
 **Thu Dec 17 · Email + SMS · Last Ship-By Date**
 - Campaign name: FC | Order by [ship-by date] for Christmas
 - Type: promo
@@ -177,42 +155,58 @@ _Prepared 2026-12-01 · builds on the month 1 plan · Status: draft, needs clien
 - Type: promo
 - Angle: Refill the Shaker
 - Message: You hosted, you shook, it's empty; reorder block (shaker, 1 lb bag, 3 lb bundle); code, end time and the maths
-- Offer: 10% off bulk bags and bundles with RESTOCK10, ends Wed Dec 30, 11:59 PM ET (proposal)
+- Offer: 10% off bulk bags and bundles with RESTOCK10, ends Mon Dec 28, 11:59 PM ET (proposal; ends before the New Year sale starts)
 - Segment: FC | Lapsed Customers (Winback) + FC | Placed Order 60–180 days · SMS: SMS Subscribers who have ordered
 - Excluding: FC | Placed Order 30d
-- Format: Designed reorder email + SMS "Holidays emptied the shaker? 10% off bulk bags with RESTOCK10 through Wed."
+- Format: Designed reorder email + SMS "Holidays emptied the shaker? 10% off bulk bags with RESTOCK10 through Mon."
 - Goal: second orders from one-time buyers
 - Why: median second order is 106 days and Post Purchase barely earns, so campaigns carry reorders
 
-**Tue Dec 29 · Email · 5 Ingredients for the New Year**
-- Campaign name: FC | 5 Ingredients. That's It.
-- Type: value
-- Angle: Proof and Story
-- Message: For New Year label-readers: the jar you don't have to flip over; one line on why each ingredient is there
-- Offer: none
+**Tue Dec 29 · Email + SMS · New Year Sale Launch**
+- Campaign name: FC | 15% Off Everything for the New Year
+- Type: promo
+- Angle: New Year Sale
+- Message: Start the year stocked: 15% off sitewide, every flavor and size; the maths on the 1 lb bag and 3 lb bundle; ends Sat Jan 2, 11:59 PM ET
+- Offer: 15% off sitewide with NEWYEAR15 (code to create in Shopify), Tue Dec 29 – Sat Jan 2, 11:59 PM ET
+- Segment: Newsletter (full list) · SMS: SMS Subscribers
+- Excluding: FC | Placed Order 7d · B2B Contacts · FS Outreach
+- Format: Designed sale email, big 15% + code above the fold, one button (Shop the Sale) + SMS "15% off everything for the New Year with NEWYEAR15. Ends Sat."
+- Goal: sitewide orders on day one of the sale
+- Why: replaces 5 Ingredients for the New Year; full list on the launch, like the gift offer
+
+**Wed Dec 30 · Email · New Year Sale Reminder**
+- Campaign name: FC | Your 15% Off Is Still On
+- Type: promo
+- Angle: New Year Sale
+- Message: Quick reminder for anyone who missed the launch: 15% off everything, code and end date stated twice, 3 simple steps
+- Offer: 15% off sitewide with NEWYEAR15, ends Sat Jan 2, 11:59 PM ET
 - Segment: FC | Engaged 90
 - Excluding: FC | Placed Order 7d
-- Format: Designed ingredient email, button Shop Original
-- Goal: January demand from people starting a cleaner year
-- Why: primes Veganuary and the Dec 31 subscribe & save send
+- Format: Designed short reminder, one button (Shop the Sale)
+- Goal: orders from engaged people who opened but didn't buy
+- Why: replaces the reviews email; reminders earned 66% of the launch from half the audience this fall
 
-**Thu Dec 31 · Email · Never Run Out in 2027**
-- Campaign name: FC | More Flavor, Less Per Bag
+**Thu Dec 31 · Email · Best Sellers Reminder**
+- Campaign name: FC | Our Best Sellers, 15% Off
 - Type: promo
-- Angle: Refill the Shaker
-- Message: Subscribe once and it just shows up; the saving per bag spelled out; skip or cancel any time
-- Offer: subscribe & save at the store's current rate (confirm %)
+- Angle: New Year Sale
+- Message: Not sure what to get? The three most-ordered picks, 15% off: Original shaker, 1 lb bag, Tasting Trio; sale ends Sat Jan 2, 11:59 PM ET
+- Offer: 15% off sitewide with NEWYEAR15
 - Segment: FC | Engaged 90
-- Excluding: FC | Placed Order 14d
-- Format: Designed, one button (Subscribe & Save)
-- Goal: subscriptions on the 1 lb bag and Original
-- Why: the "More Flavor, 20% Less" resend did $503 vs $26; the client wants to grow subscribe & save
+- Excluding: FC | Placed Order 7d
+- Format: Designed, 3 product blocks (image + name + button)
+- Goal: easy first orders from people who haven't picked yet
+- Why: replaces Janessa's Spoonful; these three are the top first orders
 
 ---
 
-**Audience mix:** about 75% engaged, 15% full list (gift launch), 10% lapsed and due-to-reorder; slightly under 80/20 on purpose for the gift launch.
+**Moved out of December:** Never Run Out in 2027 (subscribe & save, was Dec 31) moves to the January plan so it doesn't clash with the sale.
 
-**Value vs promo:** 7 value, 6 promo emails; heavier on promo than 80/20 because December is gifting and deadlines.
+**Removed (Meelad, Dec 3):** Janessa's Spoonful (Dec 5), Reviews From People Who Gave Up Dairy (Dec 15, its Klaviyo draft should not be scheduled), 5 Ingredients for the New Year (Dec 29).
+
+**Audience mix:** about 70% engaged, 20% full list (gift launch + sale launch), 10% lapsed and due-to-reorder.
+
+**Value vs promo:** 4 value, 8 promo emails; promo-heavy on purpose because December is gifting deadlines and the New Year sale.
 
 **SMS rules:** offers and deadlines only · max 2 a week · unsubscribes ran 1.2–1.9% per send, so watch them.
 
@@ -220,5 +214,5 @@ _Prepared 2026-12-01 · builds on the month 1 plan · Status: draft, needs clien
 1. Christmas ship-by date (Dec 12 and Dec 17)
 2. Free shaker set up in Shopify as auto-applied, one per order (Dec 10)
 3. RESTOCK10 at 10% (Dec 26)
-4. Subscribe & save % (Dec 31)
+4. NEWYEAR15 created in Shopify, 15% sitewide, Dec 29 – Jan 2 (Dec 29)
 5. Sofia as the sender persona
