@@ -42,6 +42,24 @@ a{text-decoration:none;color:inherit}
 .ticket:before,.ticket:after{content:"";position:absolute;left:345px;width:26px;height:26px;border-radius:50%;background:#F7F3EE}
 .ticket:before{top:-13px}.ticket:after{bottom:-13px}
 
+.np{margin:40px 30px 0;background:#EFE6DC;border-radius:28px;padding:34px 30px 30px;position:relative;overflow:hidden}
+.np-head{text-align:left}
+.np-eyebrow{font-size:15px;letter-spacing:2px;font-weight:700;color:#A8774F;text-transform:uppercase}
+.np h2{margin-top:8px;font-family:'Playfair Display',serif;font-weight:700;font-size:36px;line-height:1.1;color:#1A1838}
+.np h2 em{color:#2A2668}
+.np-sub{margin-top:10px;font-size:16px;line-height:1.5;color:#4A4760}
+.np-row{display:flex;align-items:center;gap:18px;margin-top:22px}
+.np-img{position:relative;flex:0 0 230px;height:250px}
+.np-arch{position:absolute;left:15px;right:15px;top:0;bottom:0;background:#2A2668;border-radius:110px 110px 18px 18px}
+.np-img img{position:absolute;left:50%;top:50%;width:240px;transform:translate(-50%,-48%) rotate(-6deg);filter:drop-shadow(0 16px 20px rgba(0,0,0,.35))}
+.np-list{flex:1}
+.np-i{display:flex;align-items:flex-start;gap:10px;font-size:16px;font-weight:600;color:#1A1838;padding:7px 0;border-bottom:1.5px dashed #D9CCBD;line-height:1.35}
+.np-i span{flex:0 0 24px;height:24px;border-radius:50%;background:#D4A27F;color:#1A1838;font-size:13px;display:flex;align-items:center;justify-content:center}
+.np-box{margin-top:12px;font-size:15px;line-height:1.45;color:#4A4760}
+.np-box b{color:#1A1838}
+.np-foot{display:flex;align-items:center;justify-content:space-between;margin-top:24px;padding-top:20px;border-top:2px solid #D9CCBD}
+.np-price b{font-family:'Playfair Display',serif;font-size:40px;color:#1A1838;line-height:1}
+.np-price span{display:block;margin-top:4px;font-size:15px;color:#4A4760}
 .foot{position:relative;background:#0b0a16;color:#8d89a6;text-align:center;padding:56px 44px 34px;font-size:11.5px;line-height:1.6}
 .foot:before{content:"";position:absolute;left:0;right:0;top:-1px;height:30px;background:#F7F3EE;border-radius:0 0 50% 50%/0 0 100% 100%}
 .foot .logo{height:38px}
@@ -61,11 +79,33 @@ a{text-decoration:none;color:inherit}
 
 <a href="https://www.precisionpeptidecompany.com/protocols"><div style="margin:10px 30px 0;background:#fff;border-radius:20px;padding:22px 26px 10px;box-shadow:0 14px 30px rgba(26,24,56,.12)">
   <div style="font-size:15px;letter-spacing:1.5px;font-weight:700;color:#2A2668;text-transform:uppercase;padding-bottom:6px">Your first month with PROTOCOL15</div>
-  <div style="display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1.5px dashed #E3DDD4"><div style="width:46px;height:62px;background:url('https://www.precisionpeptidecompany.com/images/products/product-semaglutide.png') center/auto 150% no-repeat"></div><b style="flex:1;font-size:17px;color:#1A1838">Semaglutide</b><s style="font-size:15px;color:#8a8599;margin-right:10px">$159.67</s><span style="font-size:19px;color:#A8774F;font-weight:800">$135.72</span></div>
-  <div style="display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1.5px dashed #E3DDD4"><div style="width:46px;height:62px;background:url('https://www.precisionpeptidecompany.com/images/products/product-tirzepatide.png') center/auto 150% no-repeat"></div><b style="flex:1;font-size:17px;color:#1A1838">Tirzepatide</b><s style="font-size:15px;color:#8a8599;margin-right:10px">$233</s><span style="font-size:19px;color:#A8774F;font-weight:800">$198.05</span></div>
-  <div style="display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1.5px dashed #E3DDD4"><div style="width:46px;height:62px;background:url('https://www.precisionpeptidecompany.com/images/products/product-new-sermorelin.png') center/auto 150% no-repeat"></div><b style="flex:1;font-size:17px;color:#1A1838">Sermorelin</b><s style="font-size:15px;color:#8a8599;margin-right:10px">$199</s><span style="font-size:19px;color:#A8774F;font-weight:800">$169.15</span></div>
-  <div style="display:flex;align-items:center;gap:14px;padding:10px 0"><div style="width:46px;height:62px;background:url('https://www.precisionpeptidecompany.com/images/products/product-new-nad-plus.png') center/auto 150% no-repeat"></div><b style="flex:1;font-size:17px;color:#1A1838">NAD+</b><s style="font-size:15px;color:#8a8599;margin-right:10px">$179</s><span style="font-size:19px;color:#A8774F;font-weight:800">$152.15</span></div>
+  <div style="display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1.5px dashed #E3DDD4"><div style="width:46px;height:62px;background:url('https://lh3.googleusercontent.com/d/1OVNaUQ0vpTBempdMgZ6dX_tCGeX8x8gd=w1000') center/auto 140% no-repeat"></div><b style="flex:1;font-size:17px;color:#1A1838">Semaglutide</b><s style="font-size:15px;color:#8a8599;margin-right:10px">$159.67</s><span style="font-size:19px;color:#A8774F;font-weight:800">$135.72</span></div>
+  <div style="display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1.5px dashed #E3DDD4"><div style="width:46px;height:62px;background:url('https://lh3.googleusercontent.com/d/1PTDAQNR8MWDpeu6zWLyN9FVy-l0cYgTp=w1000') center/auto 140% no-repeat"></div><b style="flex:1;font-size:17px;color:#1A1838">Tirzepatide</b><s style="font-size:15px;color:#8a8599;margin-right:10px">$233</s><span style="font-size:19px;color:#A8774F;font-weight:800">$198.05</span></div>
+  <div style="display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1.5px dashed #E3DDD4"><div style="width:46px;height:62px;background:url('https://lh3.googleusercontent.com/d/11kgyQpHEuvSVUvVi4urioYCxqNInCqQE=w1000') center/auto 140% no-repeat"></div><b style="flex:1;font-size:17px;color:#1A1838">Sermorelin</b><s style="font-size:15px;color:#8a8599;margin-right:10px">$199</s><span style="font-size:19px;color:#A8774F;font-weight:800">$169.15</span></div>
+  <div style="display:flex;align-items:center;gap:14px;padding:10px 0"><div style="width:46px;height:62px;background:url('https://lh3.googleusercontent.com/d/1xgjV6lUuqU4F4duqI1pNsN_cbZKZgfYN=w1000') center/auto 140% no-repeat"></div><b style="flex:1;font-size:17px;color:#1A1838">NAD+</b><s style="font-size:15px;color:#8a8599;margin-right:10px">$179</s><span style="font-size:19px;color:#A8774F;font-weight:800">$152.15</span></div>
   <div style="font-size:15px;line-height:1.5;color:#4A4760;padding:8px 0 12px">Works on every protocol we offer, not just these four. One use per customer, first month only.</div>
+</div></a>
+
+<a href="https://store.precisionpep.co/supplements/recovery-patch"><div class="np">
+  <div class="np-head">
+    <div class="np-eyebrow">Not into injections?</div>
+    <h2>Try the <em>Recovery Patch</em> instead.</h2>
+    <p class="np-sub">BPC in a patch you press on your skin. No needles at all.</p>
+  </div>
+  <div class="np-row">
+    <div class="np-img"><div class="np-arch"></div><img src="https://lh3.googleusercontent.com/d/1gQpcKx3Ni3SeEbUcBflUsw7eEsHQr1i5=w1000" alt="The Recovery Patch box"></div>
+    <div class="np-list">
+      <div class="np-i"><span>✓</span>No syringes</div>
+      <div class="np-i"><span>✓</span>No mixing</div>
+      <div class="np-i"><span>✓</span>No fridge</div>
+      <div class="np-i"><span>✓</span>Melts into your skin in 20 minutes</div>
+      <div class="np-box">2 boxes of 10 patches<br><b>20 patches, a month's supply</b></div>
+    </div>
+  </div>
+  <div class="np-foot">
+    <div class="np-price"><b>$375</b><span>Free delivery</span></div>
+    <span class="btn btn--dark">Shop the Patch</span>
+  </div>
 </div></a>
 
 <a href="https://www.precisionpeptidecompany.com/contact"><div class="ticket">
@@ -79,6 +119,7 @@ a{text-decoration:none;color:inherit}
   <div class="tag">Licensed clinicians. A licensed US pharmacy. Done properly.</div>
   <div>Precision Pep Co · A publicly listed company ·2219 Main St, Suite 399, Santa Monica, CA 90405</div>
   <div style="margin-top:8px">Content on this site is for informational purposes only and does not constitute medical advice, diagnosis, or treatment. Individual results may vary. Prescription products may not be appropriate for all individuals. The products and services offered by Precision Pep Co require a prescription issued by a licensed US clinician following a clinical review. Compounded medications are not FDA-approved and have not been evaluated by the FDA for safety, effectiveness or quality. A prescription is required and all treatment is subject to clinician review.</div>
+  <div style="margin-top:8px">Recovery Patch: these statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</div>
   <div class="links">Manage preferences | Unsubscribe</div>
 </div>
 </div>
