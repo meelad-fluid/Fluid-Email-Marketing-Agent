@@ -32,7 +32,7 @@ Shown after the researcher verification gate (21+, researcher type, terms).
 
 ### Step #1: Teaser + Collect Zero Party Data
 **Headline:** Want 10% off your first research order?
-**Question:** What are you ordering for?
+**Question:** What do you want to order?
 - **Option #1:** Single-compound vials
 - **Option #2:** Blends & bundles
 - **Option #3:** Lab or bulk supply

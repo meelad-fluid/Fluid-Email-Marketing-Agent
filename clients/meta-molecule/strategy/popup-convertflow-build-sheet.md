@@ -29,7 +29,7 @@ Fluid can't log into ConvertFlow, so this is the exact setup to click in. Copy i
 ## Step 1: Teaser + question
 
 - **Headline:** Want 10% off your first research order?
-- **Question:** What are you ordering for?
+- **Question:** What do you want to order?
 - **Buttons (each one moves to step 2):**
   1. Single-compound vials
   2. Blends & bundles

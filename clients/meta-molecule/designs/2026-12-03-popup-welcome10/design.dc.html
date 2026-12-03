@@ -1,0 +1,149 @@
+<div class="email">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#E9ECEF;font-family:'Inter',Arial,sans-serif;color:#0E1B24}
+a{text-decoration:none;color:inherit}
+.email{width:600px;margin:0 auto;background:#E9ECEF;overflow:hidden}
+.stage{background:linear-gradient(160deg,#0E8478 0%,#1268A0 100%);padding:26px 40px 40px;position:relative}
+.label{font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;letter-spacing:1.5px;color:#FFFFFF;text-transform:uppercase;margin-bottom:12px;opacity:.9}
+.label.dark{color:#0E1B24;opacity:.7}
+.modal{background:#FFFFFF;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(14,27,36,.35);position:relative}
+.photo{display:block;height:176px;position:relative;overflow:hidden}
+.h1{display:block}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.chip{position:absolute;left:18px;top:16px;background:#FFFFFF;border-radius:12px;padding:8px 12px;box-shadow:0 6px 16px rgba(14,27,36,.2)}
+.chip img{height:30px;display:block}
+.x{position:absolute;right:14px;top:14px;width:32px;height:32px;border-radius:50%;background:#FFFFFF;color:#0E1B24;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(14,27,36,.2)}
+.x.ink{background:#E9ECEF;box-shadow:none}
+.mb{padding:24px 30px 22px;text-align:center}
+.h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:30px;line-height:1.08;letter-spacing:-.5px}
+.h1 .big{display:block;font-size:64px;line-height:1.1;letter-spacing:-2px;color:#0E8478;margin-bottom:2px}
+.q{font-size:17px;font-weight:600;margin-top:16px;color:#0E1B24}
+.opt{display:block;margin-top:10px;border:2px solid #0E1B24;border-radius:12px;padding:13px 0;font-weight:700;font-size:17px;background:#FFFFFF;text-align:center}
+.opt.first{background:#0E1B24;color:#FFFFFF}
+.nothanks{display:block;font-size:15px;color:#0E1B24;text-decoration:underline;margin-top:12px}
+.row{display:flex;gap:16px;padding:34px 40px 0}
+.col{flex:1}
+.sm .mb{padding:52px 20px 22px}
+.sm .h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:23px;line-height:1.12;letter-spacing:-.3px;margin-top:6px}
+.sm .p{font-size:15px;line-height:1.45;color:#33444F;margin-top:10px}
+.field{margin-top:14px;border:1.5px solid #B9C3CA;border-radius:10px;padding:12px 12px;font-size:15px;color:#8FA1AD;text-align:left;background:#FFFFFF}
+.btn{display:block;margin-top:10px;background:#5CE1C6;color:#0E1B24;font-weight:700;font-size:16px;border-radius:10px;padding:14px 0;text-align:center}
+.btn.ink{background:#0E1B24;color:#FFFFFF}
+.skip{display:block;font-size:15px;color:#0E1B24;text-decoration:underline;margin-top:10px}
+.legal{font-size:11px;line-height:1.45;color:#4A5B66;margin-top:10px;text-align:left}
+.dots{display:flex;justify-content:center;gap:6px;margin-bottom:6px}
+.dots i{width:22px;height:5px;border-radius:3px;background:#E9ECEF;display:block}
+.dots i.on{background:#0E8478}
+.done{margin:34px 40px 0}
+.done .mb{padding:30px 40px 26px}
+.check{width:56px;height:56px;border-radius:50%;background:#5CE1C6;margin:0 auto;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;color:#0E1B24}
+.done .h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:36px;letter-spacing:-.5px;margin-top:14px}
+.done .p{font-size:16px;line-height:1.5;color:#33444F;margin-top:8px}
+.code{display:inline-block;margin-top:16px;border:3px dashed #0E8478;border-radius:14px;padding:12px 26px;font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600;color:#4A5B66}
+.code b{display:block;font-size:30px;color:#0E1B24;letter-spacing:2px}
+.done .btn{width:320px;margin:16px auto 0}
+.ruo{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.4px;color:#33444F;margin-top:16px;line-height:1.5}
+.mobile{display:flex;gap:22px;align-items:center;margin:34px 40px 0;background:#FFFFFF;border-radius:22px;padding:24px}
+.phone{flex:0 0 170px;height:300px;border-radius:26px;border:6px solid #0E1B24;background:#E9ECEF;position:relative;overflow:hidden}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:#FFFFFF;border-radius:16px 16px 0 0;padding:14px 12px 12px;text-align:center}
+.sheet .t{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;line-height:1.15}
+.sheet .t b{display:block;font-size:26px;color:#0E8478}
+.sheet .o{border:1.5px solid #0E1B24;border-radius:7px;font-size:9px;font-weight:700;padding:6px 0;margin-top:5px}
+.sheet .o.f{background:#0E1B24;color:#fff}
+.mtxt .h3{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;line-height:1.15}
+.mtxt .p{font-size:15px;line-height:1.5;color:#33444F;margin-top:8px}
+.foot{padding:30px 40px 34px;text-align:center}
+.foot img{height:40px;display:inline-block}
+.foot .s{font-size:12px;color:#4A5B66;margin-top:10px}
+</style>
+
+<!-- STEP 1: teaser + question -->
+<div class="stage">
+  <div class="label">Step 1 of 4 · Shows after the researcher gate</div>
+  <div class="modal">
+    <a href="https://metamolecule.com/shop/" class="photo">
+      <img src="asset:brand/assets/generated/2026-11-19-mm-vials-overhead-bench.jpg" alt="Research vials on a lab bench">
+      <span class="chip"><img src="asset:brand/assets/library/meta-molecule-primary-logo-gradient-molecule-wordm.png" alt="Meta Molecule"></span>
+      <span class="x">✕</span>
+    </a>
+    <div class="mb">
+      <a href="https://metamolecule.com/shop/" class="h1"><span class="big">10% off</span>your first research order?</a>
+      <div class="q">What do you want to order?</div>
+      <a href="https://metamolecule.com/shop/" class="opt first">Single-compound vials</a>
+      <a href="https://metamolecule.com/shop/" class="opt">Blends &amp; bundles</a>
+      <a href="https://metamolecule.com/shop/" class="opt">Lab or bulk supply</a>
+      <a href="https://metamolecule.com/shop/" class="nothanks">No thanks</a>
+    </div>
+  </div>
+</div>
+
+<!-- STEPS 2 + 3 -->
+<div class="row">
+  <div class="col">
+    <div class="label dark">Step 2 · Email</div>
+    <div class="modal sm">
+      <span class="x ink">✕</span>
+      <div class="mb">
+        <div class="dots"><i class="on"></i><i class="on"></i><i></i></div>
+        <div class="h2">Where should we send it?</div>
+        <div class="p">10% off your first order, plus a heads-up when new lots land and their COAs are published.</div>
+        <div class="field">Email address</div>
+        <a href="https://metamolecule.com/shop/" class="btn ink">Continue</a>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="label dark">Step 3 · Text (optional)</div>
+    <div class="modal sm">
+      <span class="x ink">✕</span>
+      <div class="mb">
+        <div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        <div class="h2">Want shipping and new-lot alerts by text?</div>
+        <div class="field">+1 Phone number</div>
+        <a href="https://metamolecule.com/shop/" class="btn">Yes, Text Me</a>
+        <a href="https://metamolecule.com/shop/" class="skip">No thanks, email is fine</a>
+        <div class="legal">By submitting you agree to receive recurring automated marketing texts. Consent is not a condition of purchase. Msg &amp; data rates may apply. Reply STOP to cancel.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STEP 4 -->
+<div class="done">
+  <div class="label dark">Step 4 · Confirmation</div>
+  <div class="modal">
+    <span class="x ink">✕</span>
+    <div class="mb">
+      <div class="check">✓</div>
+      <div class="h2">You're in.</div>
+      <div class="p">Your 10% code is in your inbox now.</div>
+      <a href="https://metamolecule.com/shop/" class="code">Click to copy<b>WELCOME10</b></a>
+      <a href="https://metamolecule.com/shop/" class="btn ink">Explore Research Catalog</a>
+      <div class="ruo">FOR RESEARCH USE ONLY. NOT FOR HUMAN OR VETERINARY USE OR CONSUMPTION.</div>
+    </div>
+  </div>
+</div>
+
+<!-- MOBILE -->
+<div class="mobile">
+  <div class="phone">
+    <div class="sheet">
+      <div class="t"><b>10% off</b>your first research order?</div>
+      <div class="o f">Single-compound vials</div>
+      <div class="o">Blends &amp; bundles</div>
+      <div class="o">Lab or bulk supply</div>
+    </div>
+  </div>
+  <div class="mtxt">
+    <div class="h3">On phones, it slides up from the bottom.</div>
+    <div class="p">Same 4 steps, full width, with big tap targets. It never covers the researcher gate.</div>
+  </div>
+</div>
+
+<div class="foot">
+  <a href="https://metamolecule.com/"><img src="asset:brand/assets/library/meta-molecule-primary-logo-gradient-molecule-wordm.png" alt="Meta Molecule"></a>
+  <div class="s">Welcome pop-up · WELCOME10 · answers saved to Customer.io</div>
+</div>
+</div>

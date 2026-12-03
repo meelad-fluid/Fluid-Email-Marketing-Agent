@@ -67,6 +67,7 @@ Email platform: Customer.io (brand-new account, no key connected yet; nothing to
 - 2026-11-20 · note: the write hook blocks a CSS class named after the dotfile for secrets (dot + "env"): name classes differently.
 
 - 2026-12-03 · Pop-up · Gloria (Slack): "Build the popup in convertflow" → Fluid has no ConvertFlow access/tool, so wrote strategy/popup-convertflow-build-sheet.md (4 steps from flow-strategy opt-in, targeting, design, Customer.io mapping: newsletter_signup event + popup_interest exact values) and published it as a doc. Someone with ConvertFlow login builds it. Note: Fluid's default pop-up tool is Alia; client uses ConvertFlow.
+- 2026-12-03 · Pop-up design v1 · Gloria (Slack): "design the popup form" → designs/2026-12-03-popup-welcome10 (Classic 4-step: gradient stage + white modal with bench photo, big "10% off", 3 answer buttons; steps 2+3 side by side; WELCOME10 confirmation; mobile bottom-sheet preview). Published …/r/61eNDPqjJs5rxeT3bFTluVib, QC passed. QC changed the step-1 question to "What do you want to order?" (synced in flow strategy + build sheet). Reused the existing bench photo (no new imagery).
 
 ## Facts & decisions
 - 2026-11-19 · product photo URLs (site /shop): Tesamorelin …/2026/01/tesamorelin-1024x1024.jpeg · MOTS-C …/2026/04/Frame-52-1024x1024.webp · GHK-Cu …/Frame-34-1024x1024.webp · BPC/TB blend …/Frame-36-1024x1024.webp · R3 …/Frame-47 · T2 …/Frame-45 · GLOW …/glow-1024x1024.jpeg · logo …/2026/03/Logo.png. No photos for CJC/IPA blend or any bundle. The product_images tool can't see the site (researcher gate).
