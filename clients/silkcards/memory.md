@@ -17,6 +17,8 @@ Read before any work for this client. Append (dated) after every change. Rules h
 
 - 2026-12-03 · December calendar rebuilt on real revenue (asked by Meelad): Dec 4–31, 13 emails + 3 SMS. Angles: We'll Build It (design help, Big Idea Nov 6 $9,808 at $1.26/recipient, top cluster), Finish School (Die-Cutting Dec 14 2025 $13,399 = last Dec's best), Print Before the Holidays, New Year New Card 15% Dec 28–31. Lapsed campaign cut: Winback flow is top flow ($38k/90d). Last Dec email $67,331 = benchmark. Status draft.
 
+- 2026-12-03 · win shared: "Make Your Upgrade Count" (Nov 29, "Three ways to use your 15%") $7,058 / 28 orders, about 2x the 14-day campaign average ($3,515) and 2.5x "Black Friday Is Here" ($2,863). Next: use the "ways to use it" framing for the New Year 15% sends Dec 28–31.
+
 ## Open questions
 - 2026-12-01 · December: holiday delivery order cut-off date? 15% New Year code? SMS campaign audience? Lapsed + Placed Order 7 Days segments still to build.
 <!-- - … -->
