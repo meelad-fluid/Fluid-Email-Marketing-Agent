@@ -1,7 +1,7 @@
 # FC | 15-Minute Holiday Side
 Review link: fluid-email-marketing-agent-production.up.railway.app/r/elS_50hmRbOByHYo1A-7zsZt
 
-Status: draft, needs approval · goes live Thu Dec 3, 2026
+Status: approved by Meelad on 2026-12-04 (v3) · goes live Thu Dec 3, 2026
 QC: passed
 Copy: ../../copy/2026-12-03-crispy-parmesan-brussels-sprouts.md
 Subject: The side everyone asks about
