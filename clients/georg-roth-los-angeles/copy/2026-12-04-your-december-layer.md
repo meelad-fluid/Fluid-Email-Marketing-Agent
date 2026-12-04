@@ -18,9 +18,9 @@ PREVIEW (pick): Under a jacket, under a quarter-zip, or on its own.
 
 ## Hero (photo: man in the cream crew, leather jacket over his shoulder, sunny LA street)
 Headline: One shirt for all of December.
-Subline: Our Pima Long-Sleeve Crew goes under a jacket, under a quarter-zip, or on its own.
+Subline: The Pima Long-Sleeve Crew, $138. Wear it with anything.
+Deal line (bold): Get two and shipping is free.
 Button: Shop the Long-Sleeve Crew
-Small line: $138 · Free U.S. shipping over $150
 
 ## Bridge
 December brings dinners, cold mornings and slow Sundays. You don't need five shirts for that. You need one that's soft, made of 100% Pima cotton and cut close to the body.
