@@ -1,0 +1,25 @@
+{
+  "template_id": "RY2z3W",
+  "template_name": "FC | FC | 15-Minute Holiday Side (sliced)",
+  "images": [
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/bc1ee9e9-1e47-475f-9492-960543f37bba.jpeg",
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/bf9f06ae-d45e-40c9-ad2d-72c391740b8b.jpeg",
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/9534b1de-e480-4a50-8a0a-c1fffa8cd9e0.jpeg",
+    "https://cdn.klaviyomail.com/company/R2VyLi/images/9f5ad0fd-5381-4bb3-8e08-1bbfd49eb996.jpeg"
+  ],
+  "audiences": {
+    "included": [
+      "FC | Engaged 90"
+    ],
+    "excluded": []
+  },
+  "missing_audiences": [],
+  "suggestions": {},
+  "campaign": {
+    "id": "01M91ER3JMFTB1RAEC1HKBM1CA",
+    "name": "DRAFT · FC | 15-Minute Holiday Side",
+    "message_id": "01M91ER3K5QQ3SQJZNBCGRNT30",
+    "status": "Draft",
+    "url": "https://www.klaviyo.com/campaign/01M91ER3JMFTB1RAEC1HKBM1CA/wizard"
+  }
+}
