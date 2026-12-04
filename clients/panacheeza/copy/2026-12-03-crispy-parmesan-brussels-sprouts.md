@@ -4,7 +4,7 @@ Idea: One side, start to finish, in the email. A recipe card they can cook from 
 Status: draft, needs approval · goes live Thu Dec 3, 2026
 Campaign name: FC | 15-Minute Holiday Side
 SUBJECT (pick): The side everyone asks about
-PREVIEW (pick): Crispy parmesan Brussels sprouts. 4 steps, 15 minutes in the oven.
+PREVIEW (pick): Crispy parmesan Brussel sprouts. 4 easy steps, 5 minutes of prep.
 From: Panacheeza <hello@panacheeza.com> (A/B test vs "Sofia from Panacheeza" once Sofia is approved)
 Send: Thu Dec 3, 2026
 Audience: FC | Engaged 90
@@ -24,27 +24,26 @@ Offer: none
 
 ## HERO
 EYEBROW: Holiday Side Recipe
-HEADLINE: Crispy Parmesan Brussels Sprouts in 15 Minutes
-SUBHEADLINE: Crispy Brussels sprouts with Panacheeza, our dairy-free parmesan. 4 easy steps, 15 minutes in the oven.
-BUTTON: Get the Original
+HEADLINE: Crispy Parmesan Brussel Sprouts in 4 Easy Steps
+SUBHEADLINE: Crispy Brussel sprouts with Panacheeza, our dairy-free parmesan. 5 minutes of prep, then the oven does the rest.
+BUTTON: Get Panacheeza Original · $13.99
 IMAGE: cast-iron skillet of crispy roasted Brussels sprouts with a snowy shake of parm, the Original shaker beside it, candles, dark holiday table
 
 ## WHAT YOU NEED
 TITLE: What You Need
 LIST:
-- 1 lb Brussels sprouts
+- 1 lb Brussel sprouts
 - 2 tbsp olive oil
-- A pinch of salt
+- A pinch of salt and pepper
 - 3 tbsp Panacheeza Original (or more)
-- 1 lemon
 
 ## 4 STEPS
 TITLE: Make It in 4 Steps
 IMAGE: halved sprouts on a sheet pan with olive oil and salt
-1. Heat the oven to 450°F. Cut the sprouts in half.
-2. Toss them with the olive oil and salt. Spread them on a sheet pan.
-3. Roast for 15 minutes, until the edges are brown and crispy.
-4. Shake on the Panacheeza while they're hot. Squeeze on some lemon and serve.
+1. Heat the oven to 400°F. Cut the sprouts in half.
+2. In a bowl, combine the olive oil, salt and pepper with the Brussel sprouts.
+3. Once blended, add Panacheeza.
+4. Spread on a sheet pan. Bake in the center of the oven for 25 to 30 minutes, until golden and crisp.
 TIP: Shake on extra Panacheeza for a cheesier top.
 BUTTON: Shop the Original · $13.99
 
