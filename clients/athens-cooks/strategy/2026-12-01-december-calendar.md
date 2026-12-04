@@ -60,6 +60,7 @@ _Two weeks of 2026 campaigns._
 ## The calendar
 
 **Fri Dec 4 · Email · Gifts for the cook who has everything**
+- Approved: Meelad, 2026-12-04
 - Type: value
 - Angle: Gifts That Land
 - Message: Serious cooks use six things every day that they never buy for themselves, at three price points
