@@ -1,0 +1,66 @@
+# Solvea: brand book (v1, draft, updated 2026-12-04)
+
+> Generated from the brand book in Fluid's backend. Change it with save_brand_book, never by editing this file.
+
+- **Colors:**
+  - Solvéa Wine #5E1A2C: Primary brand color: Glow Strips box, info panels, buttons, dark color blocks
+  - Serum Red #8B1A1F: NAD+ serum bottle red; accents, hero color fields behind the hero product
+  - Gold #C9A24A: Foil accents from the packaging: thin rules, small labels, numbers. Never body text on white
+  - Ivory #F6EFE6: Warm light background for sections and cards
+  - White #FFFFFF: Main background, text on wine/red
+  - Ink #1E1A1B: Headlines and body text on light backgrounds
+- **Fonts:**
+  - headings: Montserrat (Google Font), fallback Arial, sans-serif. Closest match to the wide-tracked geometric SOLVÉA wordmark; use uppercase with letter-spacing for short labels, Title Case for headlines. To confirm with the client.
+  - body: Inter (Google Font), fallback Helvetica, Arial, sans-serif. Clean sans like the bottle label copy. 15px+ in email. To confirm with the client.
+  - accent: Cormorant Garamond (Google Font), fallback Georgia, serif. Optional italic accent for one word in a headline (premium, not clinical). Use sparingly.
+- **Buttons:** rounded, 6px radius, fill #5E1A2C, text #FFFFFF. **CTA casing: Title Case**. Site buttons read 'Shop Now', 'Shop All', 'Shop Bundle and Save', 'Add to cart'. Use Title Case: Shop Now, Get Yours, Claim My Free Bottle.
+- **Logos:**
+  - SOLVÉA wordmark: Site logo: https://trysolvea.com/cdn/shop/files/Solvea_9_150x.png. White version on wine/red; wine or ink version on light backgrounds.
+- **Imagery:**
+  - Studio product shots on pure white: the deep-red NAD+ serum bottle with white dropper
+  - Warm, sunlit marble-counter scenes with citrus, milk thistle and greenery (Glow Strips)
+  - Wine-colored info tiles with thin white line icons and short benefit labels
+  - Real women 30–60 with natural, rested skin; face and neck, never overdone
+  - Avoid: clinical lab imagery, needles, before/after claims we can't back up
+- **Voice:**
+  - Confident, science-backed, empowering: premium without being cold
+  - A knowledgeable friend who's done the research for you
+  - Lead with the ingredient, then translate it into how skin looks and feels
+  - Short, punchy headlines, often in threes: 'Powerful science. Proven results. Pure innovation.'
+  - Honest and transparent: name the actives, real customers, no gimmicks
+  - Never loud, salesy or overly medical
+- **Do:**
+  - Name the actives (NAD+, EGF peptide, collagen, 8 peptides)
+  - Say 'face and neck' for the NAD+ serum
+  - Lead with the 90-day money-back guarantee, even if the bottle comes back empty
+  - Set realistic timelines: first few uses, week 2, weeks 4–8
+  - Only promote, in this order: NAD+ EGF Firming Serum, Glow Strips, Deoxyribose Scalp Serum, Copper Peptide Serum
+  - Main offer is Buy 1 Get 1 Free; free worldwide shipping
+  - Support contact: hello@trysolvea.com
+- **Don't:**
+  - No drug claims: DNA repair, collagen stimulation, hair regrowth, follicle reactivation
+  - No unverified stats, percentages or review counts
+  - No extra discounts or codes without client approval; never above 20%
+  - No 'Botox in a bottle' or needle comparisons that promise medical results
+  - Don't promote any product outside the four approved
+  - No loud, hype-y or pushy sales language
+- **Claims we can use:**
+  - visibly firmer-looking skin
+  - the look of fine lines and wrinkles
+  - plumper-looking, more radiant-looking skin
+  - fragrance-free, retinol-free, non-comedogenic, suitable for sensitive skin
+  - 90-day money-back guarantee, even if the bottle comes back empty
+  - Glow Strips: antioxidant support for radiant-looking skin† with the FDA disclaimer: 'These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.'
+- **Never say:**
+  - DNA repair
+  - stimulates collagen
+  - hair regrowth / reactivates follicles
+  - clinically proven (unless the client supplies the study)
+  - line-reduction percentages from the product page until substantiated
+  - pharmaceutical-grade
+  - treats eczema, rosacea or psoriasis
+  - filler-like results (until the client confirms substantiation)
+- **Notes:**
+  - Brand name written Solvéa (with accent) in copy; SOLVÉA in the wordmark
+  - Draft built from the website, packaging photos and the onboarding answers; the uploaded guidelines doc is the onboarding Q&A with no visual rules, so fonts are proposed matches
+- **Sources:** onboarding answers (Solvea - Brand Guidelines doc) · trysolvea.com home, NAD+ Serum and Glow Strips pages · product packaging photos
