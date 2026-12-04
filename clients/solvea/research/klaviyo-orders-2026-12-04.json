@@ -1,0 +1,261 @@
+{
+ "pulled_at": "2026-12-04T02:00:38.520Z",
+ "source": "Klaviyo Shopify Placed Order events",
+ "window_days": 365,
+ "orders": 44877,
+ "customers": 25116,
+ "last_90d": {
+  "orders": 36853,
+  "revenue": 1562590,
+  "aov": 42.4,
+  "order_value_p25_p50_p75_p90": [
+   27.94,
+   37.94,
+   47.94,
+   67.94
+  ],
+  "share_orders_over_160": 0,
+  "b2b_sized_orders_1000_plus": 0,
+  "best_sellers": [
+   {
+    "name": "NAD+ Serum",
+    "units": 82360,
+    "revenue": 1698753,
+    "orders": 43424,
+    "firstOrders": 19927
+   },
+   {
+    "name": "Copper Peptide Serum",
+    "units": 120,
+    "revenue": 3162,
+    "orders": 49,
+    "firstOrders": 38
+   },
+   {
+    "name": "Solvéa NAD+ EGF Serum",
+    "units": 129,
+    "revenue": 2414,
+    "orders": 62,
+    "firstOrders": 59
+   },
+   {
+    "name": "NAD+ EGF Firming Multi Balm",
+    "units": 71,
+    "revenue": 1609,
+    "orders": 40,
+    "firstOrders": 32
+   },
+   {
+    "name": "PDRN Collagen Gua Sha Neck Wrinkle Cream",
+    "units": 76,
+    "revenue": 1587,
+    "orders": 41,
+    "firstOrders": 7
+   },
+   {
+    "name": "Time Reverse Cream",
+    "units": 64,
+    "revenue": 1452,
+    "orders": 32,
+    "firstOrders": 13
+   },
+   {
+    "name": "Deoxyribose Scalp Serum",
+    "units": 60,
+    "revenue": 1339,
+    "orders": 21,
+    "firstOrders": 12
+   },
+   {
+    "name": "CC Color-Correcting Tinted Serum",
+    "units": 52,
+    "revenue": 792,
+    "orders": 38,
+    "firstOrders": 0
+   },
+   {
+    "name": "PDRN Pink Collagen Multi Balm",
+    "units": 12,
+    "revenue": 361,
+    "orders": 6,
+    "firstOrders": 5
+   },
+   {
+    "name": "Glow Body Oil",
+    "units": 12,
+    "revenue": 275,
+    "orders": 7,
+    "firstOrders": 4
+   },
+   {
+    "name": "NAD+ EGF Firming Serum Mask (Box of 10)",
+    "units": 10,
+    "revenue": 250,
+    "orders": 10,
+    "firstOrders": 10
+   },
+   {
+    "name": "Shipping Protection",
+    "units": 21,
+    "revenue": 104,
+    "orders": 21,
+    "firstOrders": 20
+   },
+   {
+    "name": "PDRN Hydrating UV Serum",
+    "units": 1,
+    "revenue": 23,
+    "orders": 1,
+    "firstOrders": 0
+   },
+   {
+    "name": "Nattokinase Complex with CoQ10 & Turmeric",
+    "units": 1,
+    "revenue": 20,
+    "orders": 1,
+    "firstOrders": 1
+   },
+   {
+    "name": "Firming Multi Balm",
+    "units": 1,
+    "revenue": 0,
+    "orders": 1,
+    "firstOrders": 1
+   }
+  ],
+  "best_first_order_products": [
+   {
+    "name": "NAD+ Serum",
+    "firstOrders": 19927
+   },
+   {
+    "name": "Solvéa NAD+ EGF Serum",
+    "firstOrders": 59
+   },
+   {
+    "name": "Copper Peptide Serum",
+    "firstOrders": 38
+   },
+   {
+    "name": "NAD+ EGF Firming Multi Balm",
+    "firstOrders": 32
+   },
+   {
+    "name": "Shipping Protection",
+    "firstOrders": 20
+   },
+   {
+    "name": "Time Reverse Cream",
+    "firstOrders": 13
+   },
+   {
+    "name": "Deoxyribose Scalp Serum",
+    "firstOrders": 12
+   },
+   {
+    "name": "NAD+ EGF Firming Serum Mask (Box of 10)",
+    "firstOrders": 10
+   },
+   {
+    "name": "PDRN Collagen Gua Sha Neck Wrinkle Cream",
+    "firstOrders": 7
+   },
+   {
+    "name": "PDRN Pink Collagen Multi Balm",
+    "firstOrders": 5
+   }
+  ],
+  "discount_codes": [
+   {
+    "code": "RECOVER10",
+    "orders": 355,
+    "revenue": 18460
+   },
+   {
+    "code": "RECOVER20",
+    "orders": 237,
+    "revenue": 9062
+   },
+   {
+    "code": "RECOVER40",
+    "orders": 185,
+    "revenue": 4104
+   },
+   {
+    "code": "RECOVER60",
+    "orders": 139,
+    "revenue": 1850
+   },
+   {
+    "code": "Discounted Rate",
+    "orders": 120,
+    "revenue": 4391
+   }
+  ]
+ },
+ "repeat": {
+  "first_time_buyers_60d_plus_ago": 11488,
+  "came_back": 7483,
+  "repeat_rate": 0.651,
+  "reordered_same_product": 0.998,
+  "days_to_2nd_order_p25_p50_p75": [
+   26,
+   26,
+   26
+  ],
+  "top_paths": [
+   [
+    "NAD+ Serum → NAD+ Serum (same)",
+    12163
+   ],
+   [
+    "CC Color-Correcting Tinted Serum → CC Color-Correcting Tinted Serum (same)",
+    9
+   ],
+   [
+    "Copper Peptide Serum → Copper Peptide Serum (same)",
+    7
+   ],
+   [
+    "NAD+ Serum → Time Reverse Cream",
+    6
+   ],
+   [
+    "NAD+ Serum → PDRN Collagen Gua Sha Neck Wrinkle Cream",
+    5
+   ],
+   [
+    "Deoxyribose Scalp Serum → Deoxyribose Scalp Serum (same)",
+    4
+   ],
+   [
+    "NAD+ Serum → Copper Peptide Serum",
+    4
+   ],
+   [
+    "PDRN Collagen Gua Sha Neck Wrinkle Cream → PDRN Collagen Gua Sha Neck Wrinkle Cream (same)",
+    3
+   ],
+   [
+    "Time Reverse Cream → Time Reverse Cream (same)",
+    3
+   ],
+   [
+    "Copper Peptide Serum → NAD+ Serum (same)",
+    3
+   ]
+  ]
+ },
+ "cohorts": {
+  "one_time_30_60d": 2448,
+  "one_time_60_120d": 3505,
+  "due_to_reorder": 2843,
+  "lapsed_repeat_buyers": 2993,
+  "vip_top10pct": {
+   "customers": 2561,
+   "min_spend": 148
+  },
+  "b2b_sized_buyers": 0,
+  "cross_sell": {}
+ }
+}

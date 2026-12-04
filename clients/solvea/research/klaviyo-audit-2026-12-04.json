@@ -1,0 +1,218 @@
+{
+ "pulled_at": "2026-12-04T01:52:39.410Z",
+ "window_days": 60,
+ "account": {
+  "name": "Solvéa",
+  "sender": "hello@trysolvea.com",
+  "timezone": "America/New_York",
+  "currency": "USD"
+ },
+ "lists": [
+  {
+   "id": "TxbUFB",
+   "name": "Preview List",
+   "created": "2026-10-21"
+  },
+  {
+   "id": "X83FGz",
+   "name": "Text Messaging List",
+   "created": "2026-10-21"
+  },
+  {
+   "id": "Yn5LVP",
+   "name": "Email List",
+   "created": "2026-10-21"
+  }
+ ],
+ "forms": [
+  {
+   "name": "FC | Pop-UP Form Mobile",
+   "status": "live"
+  },
+  {
+   "name": "FC | Pop-UP Form Desktop",
+   "status": "live"
+  }
+ ],
+ "flows": {
+  "live_count": 6,
+  "live": [
+   "FC | Welcome",
+   "FC | Winback",
+   "FC | Browse Abandonment",
+   "FC | Post Purchase",
+   "FC | Abandoned Checkout",
+   "FC | Abandoned Cart"
+  ],
+  "top10_60d": [
+   {
+    "name": "FC | Welcome",
+    "status": "live",
+    "trigger": "Added to List",
+    "channels": "email",
+    "recipients": 44348,
+    "revenue": 5193,
+    "rpr": 0.12,
+    "conversions": 152
+   },
+   {
+    "name": "FC | Abandoned Checkout",
+    "status": "live",
+    "trigger": "Metric",
+    "channels": "email",
+    "recipients": 13534,
+    "revenue": 3246,
+    "rpr": 0.24,
+    "conversions": 97
+   },
+   {
+    "name": "FC | Post Purchase",
+    "status": "live",
+    "trigger": "Metric",
+    "channels": "email",
+    "recipients": 33772,
+    "revenue": 2504,
+    "rpr": 0.07,
+    "conversions": 51
+   },
+   {
+    "name": "FC | Abandoned Cart",
+    "status": "live",
+    "trigger": "Metric",
+    "channels": "email",
+    "recipients": 7878,
+    "revenue": 925,
+    "rpr": 0.12,
+    "conversions": 26
+   },
+   {
+    "name": "FC | Browse Abandonment",
+    "status": "live",
+    "trigger": "Metric",
+    "channels": "email",
+    "recipients": 15644,
+    "revenue": 650,
+    "rpr": 0.04,
+    "conversions": 19
+   }
+  ]
+ },
+ "campaigns_60d": {
+  "email_sends": 2,
+  "sms_sends": 0,
+  "per_week": 0.2,
+  "avg_open_rate": 0.1998,
+  "avg_click_rate": 0.0039,
+  "best": [
+   {
+    "name": "FC | Black Friday starts here",
+    "channel": "email",
+    "sent": "2026-11-28T15:00:00+00:00",
+    "status": "Sent",
+    "subject": "Better Skin. Bigger Savings.",
+    "preview": "Enjoy up to 70% off your skincare routine this Black Friday.",
+    "audiences": {
+     "included": [
+      "T8ZnAW"
+     ],
+     "excluded": []
+    },
+    "recipients": 33511,
+    "open_rate": 0.1729,
+    "click_rate": 0.00311,
+    "conversions": 169,
+    "revenue": 9096,
+    "rpr": 0.27713,
+    "unsub_rate": 0.00893
+   },
+   {
+    "name": "FC | Your Black Friday skincare shortlist",
+    "channel": "email",
+    "sent": "2026-11-27T15:24:33.464637+00:00",
+    "status": "Sent",
+    "subject": "Black Friday is Here",
+    "preview": "Save up to 70% ",
+    "audiences": {
+     "included": [
+      "RE8LPJ"
+     ],
+     "excluded": []
+    },
+    "recipients": 11152,
+    "open_rate": 0.22671,
+    "click_rate": 0.00471,
+    "conversions": 14,
+    "revenue": 719,
+    "rpr": 0.06513,
+    "unsub_rate": 0.00371
+   }
+  ],
+  "worst": [
+   {
+    "name": "FC | Your Black Friday skincare shortlist",
+    "channel": "email",
+    "sent": "2026-11-27T15:24:33.464637+00:00",
+    "status": "Sent",
+    "subject": "Black Friday is Here",
+    "preview": "Save up to 70% ",
+    "audiences": {
+     "included": [
+      "RE8LPJ"
+     ],
+     "excluded": []
+    },
+    "recipients": 11152,
+    "open_rate": 0.22671,
+    "click_rate": 0.00471,
+    "conversions": 14,
+    "revenue": 719,
+    "rpr": 0.06513,
+    "unsub_rate": 0.00371
+   },
+   {
+    "name": "FC | Black Friday starts here",
+    "channel": "email",
+    "sent": "2026-11-28T15:00:00+00:00",
+    "status": "Sent",
+    "subject": "Better Skin. Bigger Savings.",
+    "preview": "Enjoy up to 70% off your skincare routine this Black Friday.",
+    "audiences": {
+     "included": [
+      "T8ZnAW"
+     ],
+     "excluded": []
+    },
+    "recipients": 33511,
+    "open_rate": 0.1729,
+    "click_rate": 0.00311,
+    "conversions": 169,
+    "revenue": 9096,
+    "rpr": 0.27713,
+    "unsub_rate": 0.00893
+   }
+  ],
+  "all": [
+   {
+    "name": "FC | Black Friday starts here",
+    "sent": "2026-11-28T15:00:00+00:00",
+    "subject": "Better Skin. Bigger Savings.",
+    "open_rate": 0.1729,
+    "click_rate": 0.00311,
+    "revenue": 9096,
+    "rpr": 0.27713,
+    "recipients": 33511
+   },
+   {
+    "name": "FC | Your Black Friday skincare shortlist",
+    "sent": "2026-11-27T15:24:33.464637+00:00",
+    "subject": "Black Friday is Here",
+    "open_rate": 0.22671,
+    "click_rate": 0.00471,
+    "revenue": 719,
+    "rpr": 0.06513,
+    "recipients": 11152
+   }
+  ],
+  "sms": []
+ }
+}
