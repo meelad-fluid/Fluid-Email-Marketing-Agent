@@ -1,0 +1,211 @@
+<div class="email">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600;1,700&display=swap');
+.email *{box-sizing:border-box;margin:0;padding:0}
+.email{width:600px;margin:0 auto;background:#FFFFFF;overflow:hidden;position:relative;font-family:Inter,Helvetica,Arial,sans-serif;color:#1E1A1B}
+a{text-decoration:none;color:inherit}
+.mont{font-family:Montserrat,Arial,sans-serif}
+.serif{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic}
+
+/* header */
+.header{background:#5E1A2C;height:64px;display:flex;align-items:center;justify-content:center}
+.logo{font-family:Montserrat,Arial,sans-serif;font-weight:600;font-size:24px;letter-spacing:9px;color:#fff;padding-left:9px}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(circle at 78% 70%,#a3262c 0%,#8B1A1F 32%,#5E1A2C 78%);color:#fff;padding:26px 36px 64px;overflow:hidden}
+.hero .hello{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:54px;line-height:1;color:#C9A24A;transform:rotate(-4deg);display:inline-block;margin-left:-2px}
+.hero h1{font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:37px;line-height:1.1;margin-top:6px;letter-spacing:-.5px}
+.hero .sub{font-size:16px;line-height:1.5;margin-top:12px;color:#f6e9e3;max-width:520px}
+.hero .row{display:flex;margin-top:14px;position:relative}
+.offer{width:300px;position:relative;z-index:3}
+.stack{font-family:Montserrat,Arial,sans-serif;font-weight:900;line-height:.92;letter-spacing:-1px}
+.stack .l1{font-size:46px;color:#fff}
+.stack .l2{font-size:46px;color:#fff}
+.stack .free{display:inline-block;font-size:62px;background:#C9A24A;color:#5E1A2C;padding:4px 14px 2px;margin-top:6px;transform:rotate(-3deg);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.chip{display:inline-block;margin-top:16px;border:2px dashed rgba(255,255,255,.75);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:600;color:#fff}
+.btn{display:inline-block;background:#FFFFFF;color:#5E1A2C;font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:17px;border-radius:6px;padding:17px 26px;margin-top:14px;box-shadow:0 8px 20px rgba(0,0,0,.28)}
+.bottles{position:absolute;right:-6px;top:-6px;width:270px;height:300px}
+.bigtype{position:absolute;right:20px;top:-40px;font-family:Montserrat,Arial,sans-serif;font-weight:900;font-size:190px;color:rgba(255,255,255,.07);letter-spacing:-8px;line-height:1}
+.b1{position:absolute;left:40px;top:10px;width:118px;transform:rotate(-12deg);filter:drop-shadow(0 18px 22px rgba(0,0,0,.4))}
+.b2{position:absolute;left:130px;top:40px;width:118px;transform:rotate(9deg);filter:drop-shadow(0 18px 22px rgba(0,0,0,.4))}
+.sticker{position:absolute;left:24px;top:205px;width:104px;height:104px;border-radius:50%;background:#F6EFE6;color:#5E1A2C;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-14deg);box-shadow:0 10px 20px rgba(0,0,0,.3);border:3px solid #C9A24A;z-index:4}
+.sticker .s1{font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:15px;line-height:1.1}
+.sticker .s2{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:700;font-size:30px;line-height:1}
+.wave{display:block;width:600px;height:46px}
+
+/* why */
+.why{background:#F6EFE6;padding:28px 30px 44px;position:relative}
+.kicker{font-family:Montserrat,Arial,sans-serif;font-weight:700;font-size:13px;letter-spacing:3px;color:#8B1A1F;text-transform:uppercase;text-align:center}
+.h2{font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:34px;line-height:1.1;text-align:center;color:#1E1A1B}
+.h2 .serif{font-weight:600;font-size:44px;color:#8B1A1F}
+.cards{display:flex;gap:12px;margin-top:30px}
+.card{flex:1;background:#fff;border-radius:16px;padding:52px 16px 22px;position:relative;box-shadow:0 12px 26px rgba(94,26,44,.13)}
+.card:nth-child(1){transform:rotate(-2.5deg)}
+.card:nth-child(2){transform:translateY(16px)}
+.card:nth-child(3){transform:rotate(2.5deg)}
+.num{position:absolute;top:-30px;left:14px;font-family:Montserrat,Arial,sans-serif;font-weight:900;font-size:62px;color:#C9A24A;line-height:1;text-shadow:3px 3px 0 #5E1A2C}
+.icon{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:#5E1A2C;display:flex;align-items:center;justify-content:center}
+.card .t{font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:17px;line-height:1.2;color:#5E1A2C}
+.card .d{font-size:15px;line-height:1.45;margin-top:8px;color:#1E1A1B}
+
+/* products */
+.prods{background:#fff;padding:40px 30px 40px;position:relative}
+.feat{margin-top:70px;background:linear-gradient(135deg,#5E1A2C,#8B1A1F);border-radius:20px;display:flex;position:relative;height:250px;color:#fff}
+.feat .img{width:230px;position:relative}
+.feat .img img{position:absolute;left:46px;top:-74px;width:132px;transform:rotate(-6deg);filter:drop-shadow(0 16px 20px rgba(0,0,0,.35))}
+.feat .txt{flex:1;padding:26px 24px 22px 0}
+.pname{font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:21px;line-height:1.15}
+.pline{font-size:15px;line-height:1.45;margin-top:8px}
+.price{font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:17px;margin-top:10px}
+.price .gold{color:#C9A24A}
+.sbtn{display:inline-block;margin-top:12px;background:#fff;color:#5E1A2C;font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:15px;border-radius:6px;padding:13px 20px}
+.tag{position:absolute;top:-18px;right:20px;background:#C9A24A;color:#5E1A2C;font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:14px;padding:8px 14px;border-radius:6px;transform:rotate(4deg);box-shadow:0 6px 14px rgba(0,0,0,.2)}
+.two{display:flex;gap:16px;margin-top:22px}
+.mini{flex:1;background:#F6EFE6;border-radius:18px;padding:0 18px 22px;text-align:center;position:relative}
+.mini .arch{width:190px;height:200px;margin:18px auto 0;border-radius:95px 95px 14px 14px;overflow:hidden;background:#fff;border:3px solid #fff;box-shadow:0 10px 20px rgba(94,26,44,.12)}
+.mini .arch img{width:100%;height:100%;object-fit:contain;padding:10px 0 4px}
+.mini .pname{font-size:18px;color:#1E1A1B;margin-top:14px}
+.mini .pline{color:#1E1A1B}
+.mini .price{color:#5E1A2C}
+.mini .sbtn{background:#5E1A2C;color:#fff}
+.cta2{text-align:center;margin-top:30px}
+.btnw{display:inline-block;background:#5E1A2C;color:#fff;font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:17px;border-radius:6px;padding:18px 40px;box-shadow:0 8px 18px rgba(94,26,44,.25)}
+
+/* review */
+.review{position:relative;height:680px;background:#2a1418}
+.review .photo{position:absolute;inset:0;width:600px;height:680px;object-fit:cover;object-position:50% 25%}
+.review .fade{position:absolute;left:0;right:0;top:0;height:120px;background:linear-gradient(#fff,rgba(255,255,255,0))}
+.qcard{position:absolute;left:34px;top:60px;width:330px;background:#fff;border-radius:18px;padding:40px 26px 24px;box-shadow:0 18px 36px rgba(0,0,0,.28);transform:rotate(-2deg)}
+.qmark{position:absolute;top:-38px;left:18px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:120px;line-height:1;color:#8B1A1F}
+.stars{color:#C9A24A;font-size:20px;letter-spacing:3px}
+.qtext{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:25px;line-height:1.25;margin-top:8px;color:#1E1A1B}
+.qname{font-family:Montserrat,Arial,sans-serif;font-weight:700;font-size:15px;letter-spacing:2px;margin-top:14px;color:#5E1A2C}
+.rtitle{position:absolute;left:0;right:0;top:26px;font-size:32px}
+.review .qcard{top:96px}
+.more{background:#F6EFE6;padding:30px 30px 40px}
+.more .two{margin-top:0}
+.more .mini{background:#fff}
+.qlabel{position:absolute;right:28px;top:96px;background:#5E1A2C;color:#fff;font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:14px;letter-spacing:2px;padding:10px 14px;border-radius:6px;transform:rotate(6deg);box-shadow:0 8px 16px rgba(0,0,0,.25);text-align:center;line-height:1.3}
+
+/* close */
+.close{background:#5E1A2C;color:#fff;text-align:center;padding:10px 40px 50px;position:relative}
+.close .big{font-family:Montserrat,Arial,sans-serif;font-weight:900;font-size:46px;line-height:1.05;letter-spacing:-1px}
+.close .big .serif{font-weight:600;font-size:58px;color:#C9A24A;letter-spacing:0}
+.close .btn{margin-top:24px;font-size:18px;padding:18px 40px}
+/* footer */
+.footer{background:#1E1A1B;color:#d9cfc9;text-align:center;padding:34px 30px 36px}
+.footer .logo{font-size:20px;letter-spacing:8px}
+.footer p{font-size:13px;line-height:1.6;margin-top:12px}
+.footer .u{text-decoration:underline}
+</style>
+
+  <a href="https://trysolvea.com" class="header"><span class="logo">SOLVÉA</span></a>
+
+  <!-- HERO -->
+  <div class="hero">
+    <span class="hello">Welcome!</span>
+    <h1>Your free bottle is waiting.</h1>
+    <p class="sub">Solvéa makes serums with the actives named right on the label. Buy 1 NAD+ serum for your face and neck, and get a second bottle free.</p>
+    <div class="row">
+      <div class="offer">
+        <div class="stack"><div class="l1">BUY 1</div><div class="l2">GET 1</div><div class="free">FREE</div></div>
+        <div class="chip">No code needed · Free shipping</div><br>
+        <a class="btn" href="https://trysolvea.com/products/nad-serum">Claim My Free Bottle</a>
+      </div>
+      <a href="https://trysolvea.com/products/nad-serum" class="bottles">
+        <div class="bigtype">1+1</div>
+        <img class="b1" src="asset:brand/assets/products/nad-serum-black-friday/1-cutout.png" alt="NAD+ EGF Firming Serum">
+        <img class="b2" src="asset:brand/assets/products/nad-serum-black-friday/1-cutout.png" alt="NAD+ EGF Firming Serum">
+      </a>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 600 46" preserveAspectRatio="none" style="background:#F6EFE6"><path d="M0 0 H600 V18 C500 46 420 46 300 26 C180 6 100 6 0 30 Z" fill="#5E1A2C"/></svg>
+
+  <!-- WHY -->
+  <a href="https://trysolvea.com/products/nad-serum" class="why" style="display:block">
+    <div class="h2">Why <span class="serif">Solvéa</span></div>
+    <div class="cards">
+      <div class="card">
+        <div class="num">01</div>
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></div>
+        <div class="t">Nothing hidden</div>
+        <div class="d">NAD+, EGF peptide, collagen and 8 peptides, all named on the label.</div>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/></svg></div>
+        <div class="t">Gentle on skin</div>
+        <div class="d">Fragrance-free, retinol-free and made for sensitive skin.</div>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg></div>
+        <div class="t">90 days to decide</div>
+        <div class="d">Not happy? Get your money back, even if the bottle comes back empty.</div>
+      </div>
+    </div>
+  </a>
+  <svg class="wave" viewBox="0 0 600 46" preserveAspectRatio="none" style="background:#fff"><path d="M0 0 H600 V24 C470 4 380 44 260 34 C150 24 80 6 0 22 Z" fill="#F6EFE6"/></svg>
+
+  <!-- PRODUCTS -->
+  <div class="prods">
+    <div class="h2" style="font-size:32px">Start with our <span class="serif">best sellers</span></div>
+    <a href="https://trysolvea.com/products/nad-serum" class="feat" style="display:flex">
+      <div class="img"><img src="asset:brand/assets/products/nad-serum-black-friday/1-cutout.png" alt="NAD+ EGF Firming Serum"></div>
+      <div class="txt">
+        <div class="pname">NAD+ EGF Firming Serum</div>
+        <div class="pline">3–4 drops on your face and neck, morning and night, for firmer-looking skin</div>
+        <div class="price">$19.99 · <span class="gold">Buy 1 Get 1 Free</span></div>
+        <span class="sbtn">Claim My Free Bottle</span>
+      </div>
+    </a>
+  </div>
+
+  <!-- REVIEW -->
+  <a href="https://trysolvea.com/products/nad-serum" class="review" style="display:block">
+    <img class="photo" src="asset:brand/assets/generated/2026-12-04-nad-two-bottles-vanity-night.jpg" alt="Two bottles of NAD+ serum on a bathroom counter">
+    <div class="fade"></div>
+    <div class="h2 rtitle">What customers say</div>
+    <div class="qcard">
+      <div class="qmark">“</div>
+      <div class="stars">★★★★★</div>
+      <div class="qtext">"Seeing small but steady change - cheeks are plumper and forehead lines are softer."</div>
+      <div class="qname">— RILEY W.</div>
+    </div>
+  </a>
+
+  <!-- CLOSE -->
+  <svg class="wave" viewBox="0 0 600 46" preserveAspectRatio="none" style="margin-top:-46px;position:relative;z-index:2"><path d="M0 30 C150 0 300 46 450 20 C520 8 570 14 600 22 V46 H0 Z" fill="#5E1A2C"/></svg>
+  <div class="close">
+    <div class="big"><span class="serif">Your free bottle</span><br>is waiting.</div>
+    <a class="btn" href="https://trysolvea.com/products/nad-serum">Claim My Free Bottle</a>
+  </div>
+  <svg class="wave" viewBox="0 0 600 46" preserveAspectRatio="none" style="background:#F6EFE6"><path d="M0 0 H600 V20 C480 44 360 6 250 22 C140 38 70 30 0 14 Z" fill="#5E1A2C"/></svg>
+
+  <!-- MORE BEST SELLERS (after the main CTA) -->
+  <div class="prods more">
+    <div class="two">
+      <a href="https://trysolvea.com/products/copper-peptide-serum-copy" class="mini">
+        <div class="arch"><img src="asset:brand/assets/products/copper-peptide-serum-copy/1.jpg" alt="Copper Peptide Serum"></div>
+        <div class="pname">Copper Peptide Serum</div>
+        <div class="pline">A few drops after you wash your face for smoother-looking skin with a glassy glow</div>
+        <div class="price">$27.99</div>
+        <span class="sbtn">Shop Now</span>
+      </a>
+      <a href="https://trysolvea.com/products/deoxyribose-scalp-serum-copy" class="mini">
+        <div class="arch"><img src="asset:brand/assets/products/deoxyribose-scalp-serum-copy/1.jpg" alt="Deoxyribose Scalp Serum"></div>
+        <div class="pname">Deoxyribose Scalp Serum</div>
+        <div class="pline">Roll it along your part each day for a healthier-looking scalp</div>
+        <div class="price">$27.99</div>
+        <span class="sbtn">Shop Now</span>
+      </a>
+    </div>
+    <div class="cta2"><a class="btnw" href="https://trysolvea.com/collections/all">Shop Best Sellers</a></div>
+  </div>
+
+  <div class="footer">
+    <div class="logo">SOLVÉA</div>
+    <p>Solvéa · [mailing address to confirm]<br>Questions? <a href="mailto:hello@trysolvea.com" class="u">hello@trysolvea.com</a> · <a href="#" class="u">Unsubscribe</a></p>
+  </div>
+
+</div>

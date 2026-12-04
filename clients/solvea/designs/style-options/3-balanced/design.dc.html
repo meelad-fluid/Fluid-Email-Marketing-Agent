@@ -1,0 +1,127 @@
+<div class="email">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#EDE6DC;font-family:'Inter',Helvetica,Arial,sans-serif;color:#1E1A1B}
+a{text-decoration:none;color:inherit}
+.email{width:600px;margin:0 auto;background:#F6EFE6;overflow:hidden}
+
+/* HERO */
+.logo{display:block;text-align:center;padding:26px 0 18px;font-family:'Montserrat',Arial,sans-serif;font-weight:500;font-size:26px;letter-spacing:9px;color:#5E1A2C;padding-left:9px}
+.bar{display:block;background:#5E1A2C;color:#fff;text-align:center;font-family:'Montserrat',Arial,sans-serif;font-weight:600;font-size:15px;letter-spacing:.3px;padding:13px 20px}
+.bar b{color:#E9CF8E;font-weight:700}
+.hero{position:relative;text-align:center;padding:38px 44px 0}
+.hero h1{font-family:'Montserrat',Arial,sans-serif;font-weight:800;font-size:46px;line-height:1.08;letter-spacing:-.8px;color:#1E1A1B}
+.hero h1 .acc{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:66px;line-height:1.02;letter-spacing:-.5px;color:#8B1A1F;margin-top:4px}
+.hero p{font-size:17px;line-height:1.5;color:#3a3234;margin:18px auto 0;max-width:470px}
+.btn{display:inline-block;background:#5E1A2C;color:#fff;font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:17px;letter-spacing:.3px;padding:18px 40px;border-radius:6px}
+.hero .btn{margin-top:24px}
+.hero-photo{display:block;position:relative;margin-top:-6px;height:400px;overflow:hidden}
+.hero-photo{background:url('asset:brand/assets/generated/2026-12-04-solvea-welcome-balanced-hero-two-bottles.jpg') -240px -100px/900px auto no-repeat #F6EFE6}
+.hero-photo:before{content:"";position:absolute;left:0;right:0;top:0;height:90px;background:linear-gradient(#F6EFE6,rgba(246,239,230,0));z-index:1}
+
+/* WHY */
+.why{background:#fff;padding:56px 40px 56px;display:flex;gap:30px;align-items:center;border-radius:28px 28px 0 0;margin-top:-28px;position:relative;z-index:2}
+.why .arch{flex:0 0 220px;height:300px;border-radius:110px 110px 10px 10px;overflow:hidden;display:block;box-shadow:0 14px 30px rgba(94,26,44,.16)}
+.why .arch img{width:100%;height:100%;object-fit:cover;object-position:40% 22%}
+.why h2{font-family:'Montserrat',Arial,sans-serif;font-weight:800;font-size:26px;line-height:1.15;color:#1E1A1B;margin-bottom:20px}
+.pt{display:flex;gap:12px;margin-bottom:18px}
+.pt:last-child{margin-bottom:0}
+.pt .n{flex:0 0 30px;height:30px;border-radius:50%;background:#5E1A2C;color:#fff;font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.pt p{font-size:15px;line-height:1.45;color:#3a3234}
+.pt p b{color:#1E1A1B;font-weight:700}
+
+/* PRODUCTS */
+.prods{background:#F6EFE6;padding:54px 36px 50px;text-align:center}
+.eyebrow{font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:13px;letter-spacing:3px;color:#8B1A1F;text-transform:uppercase}
+.prods h2{font-family:'Montserrat',Arial,sans-serif;font-weight:800;font-size:30px;line-height:1.15;margin:10px 0 28px}
+.prow{display:flex;gap:20px;align-items:center;background:#fff;border-radius:14px;padding:14px 20px 14px 14px;margin-bottom:14px;text-align:left}
+.prow .img{flex:0 0 130px;height:130px;border-radius:10px;overflow:hidden;background:#fff;display:block}
+.prow .img img{width:100%;height:100%;object-fit:contain}
+.prow h3{font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:18px;line-height:1.2;color:#1E1A1B}
+.prow p{font-size:15px;line-height:1.45;color:#3a3234;margin-top:6px}
+.prow .price{font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:15px;color:#8B1A1F;margin-top:8px}
+.prods .btn{margin-top:18px}
+
+/* REVIEW (the mid moment) */
+.revwrap{background:#F6EFE6;padding:30px 36px 64px}
+.rev{position:relative;background:#5E1A2C;border-radius:18px;padding:44px 190px 44px 40px;color:#fff;min-height:250px}
+.rev .stars{color:#E9CF8E;font-size:22px;letter-spacing:4px}
+.rev h2{font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#E9CF8E;margin-bottom:12px}
+.rev q{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:27px;line-height:1.25;margin-top:14px;quotes:none}
+.rev .who{font-family:'Montserrat',Arial,sans-serif;font-weight:600;font-size:15px;margin-top:16px;color:#F6EFE6}
+.rev .bottle{position:absolute;right:22px;top:-46px;width:150px;transform:rotate(8deg);filter:drop-shadow(0 18px 22px rgba(0,0,0,.35))}
+
+/* CLOSE */
+.close{background:#fff;text-align:center;padding:58px 40px 58px;border-radius:28px 28px 0 0}
+.close h2{font-family:'Montserrat',Arial,sans-serif;font-weight:800;font-size:34px;line-height:1.12;color:#1E1A1B}
+.close h2 em{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;color:#8B1A1F;font-size:42px}
+.close .btn{margin-top:26px}
+.rule{width:60px;height:2px;background:#C9A24A;margin:0 auto 22px}
+
+/* FOOTER */
+.foot{background:#5E1A2C;color:#F6EFE6;text-align:center;padding:34px 40px 36px}
+.foot .fl{font-family:'Montserrat',Arial,sans-serif;font-weight:500;font-size:22px;letter-spacing:8px;color:#fff;padding-left:8px}
+.foot p{font-size:13px;line-height:1.6;margin-top:12px;color:#EADCD0}
+.foot p a{text-decoration:underline}
+</style>
+
+  <a class="logo" href="https://trysolvea.com">SOLVÉA</a>
+  <a class="bar" href="https://trysolvea.com/products/nad-serum"><b>Buy 1 Get 1 Free</b> · no code needed · free shipping</a>
+
+  <div class="hero">
+    <h1>Welcome! Your <span class="acc">free bottle</span> is waiting.</h1>
+    <p>Solvéa makes serums with the actives named right on the label. Buy 1 NAD+ serum for your face and neck, and get a second bottle free.</p>
+    <a class="btn" href="https://trysolvea.com/products/nad-serum">Claim My Free Bottle</a>
+  </div>
+  <a class="hero-photo" href="https://trysolvea.com/products/nad-serum" aria-label="Two bottles of Solvéa NAD+ EGF Firming Serum"></a>
+
+  <div class="why">
+    <a class="arch" href="https://trysolvea.com/products/nad-serum"><img src="asset:brand/assets/generated/2026-12-04-solvea-welcome-balanced-mirror-ritual.jpg" alt="Applying serum to the neck at the mirror"></a>
+    <div>
+      <h2>Why Solvéa</h2>
+      <a class="pt" href="https://trysolvea.com/products/nad-serum"><span class="n">1</span><p><b>Nothing hidden:</b> NAD+, EGF peptide, collagen and 8 peptides, all named on the label.</p></a>
+      <a class="pt" href="https://trysolvea.com/products/nad-serum"><span class="n">2</span><p><b>Gentle on skin:</b> fragrance-free, retinol-free and made for sensitive skin.</p></a>
+      <a class="pt" href="https://trysolvea.com/products/nad-serum"><span class="n">3</span><p><b>90 days to decide:</b> not happy? Get your money back, even if the bottle comes back empty.</p></a>
+    </div>
+  </div>
+
+  <div class="prods">
+    <h2>Start with our best sellers</h2>
+    <a class="prow" href="https://trysolvea.com/products/nad-serum" style="border:2px solid #5E1A2C">
+      <span class="img"><img src="asset:brand/assets/products/nad-serum-black-friday/1.jpg" alt="NAD+ EGF Firming Serum"></span>
+      <span><h3>NAD+ EGF Firming Serum</h3><p>3–4 drops on your face and neck, morning and night, for firmer-looking skin</p><div class="price">$19.99, Buy 1 Get 1 Free</div></span>
+    </a>
+    <a class="prow" href="https://trysolvea.com/products/copper-peptide-serum-copy">
+      <span class="img"><img src="asset:brand/assets/products/copper-peptide-serum-copy/1.jpg" alt="Copper Peptide Serum"></span>
+      <span><h3>Copper Peptide Serum</h3><p>A few drops after you wash your face for smoother-looking skin with a glassy glow</p><div class="price">$27.99</div></span>
+    </a>
+    <a class="prow" href="https://trysolvea.com/products/deoxyribose-scalp-serum-copy">
+      <span class="img"><img src="asset:brand/assets/products/deoxyribose-scalp-serum-copy/1.jpg" alt="Deoxyribose Scalp Serum"></span>
+      <span><h3>Deoxyribose Scalp Serum</h3><p>Roll it along your part each day for a healthier-looking scalp</p><div class="price">$27.99</div></span>
+    </a>
+    <a class="btn" href="https://trysolvea.com/collections/all">Shop Best Sellers</a>
+  </div>
+
+  <div class="revwrap">
+    <a class="rev" href="https://trysolvea.com/products/nad-serum" style="display:block">
+      <h2>What customers say</h2>
+      <div class="stars">★★★★★</div>
+      <q>"Seeing small but steady change - cheeks are plumper and forehead lines are softer."</q>
+      <div class="who">Riley W.</div>
+      <img class="bottle" src="asset:brand/assets/products/nad-serum-black-friday/1-cutout.png" alt="NAD+ EGF Firming Serum">
+    </a>
+  </div>
+
+  <div class="close">
+    <div class="rule"></div>
+    <h2>Your <em>free bottle</em> is waiting.</h2>
+    <a class="btn" href="https://trysolvea.com/products/nad-serum">Claim My Free Bottle</a>
+  </div>
+
+  <div class="foot">
+    <a class="fl" href="https://trysolvea.com">SOLVÉA</a>
+    <p>Solvéa · Questions? <a href="mailto:hello@trysolvea.com">hello@trysolvea.com</a> · <a href="{% unsubscribe_url %}">Unsubscribe</a></p>
+  </div>
+
+</div>

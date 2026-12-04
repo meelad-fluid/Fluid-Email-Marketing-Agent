@@ -1,0 +1,9 @@
+{
+  "assets": [
+    {"id": "hero-nad-vanity-tall", "path": "brand/assets/generated/2026-12-04-minimal-hero-nad-vanity-tall.jpg", "kind": "generated", "use": "hero background, copy on the wall"},
+    {"id": "two-bottles-linen", "path": "brand/assets/generated/2026-12-04-minimal-two-bottles-linen.jpg", "kind": "generated", "use": "Why Solvéa full-width photo (buy 1 get 1)"},
+    {"id": "nad-serum-1", "path": "brand/assets/products/nad-serum-black-friday/1.jpg", "kind": "product", "source_url": "https://cdn.shopify.com/s/files/1/0697/4950/6115/files/nad-serum-live-01_eb0c7a8e-cab5-4366-996e-1c20043315d0.jpg?v=1788655324"},
+    {"id": "copper-peptide-1", "path": "brand/assets/products/copper-peptide-serum-copy/1.jpg", "kind": "product", "source_url": "https://cdn.shopify.com/s/files/1/0697/4950/6115/files/hf_20260630_215213_76b366d2-8f07-4e85-8cb2-b00cd19624cd.png?v=1782858532"},
+    {"id": "scalp-serum-1", "path": "brand/assets/products/deoxyribose-scalp-serum-copy/1.jpg", "kind": "product", "source_url": "https://cdn.shopify.com/s/files/1/0697/4950/6115/files/hf_20260630_220353_8b73f91d-1858-46c7-ad5b-fdae0dadb1f2.png?v=1782860089"}
+  ]
+}

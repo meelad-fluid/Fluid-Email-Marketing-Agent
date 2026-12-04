@@ -1,0 +1,8 @@
+{
+  "assets": [
+    {"id": "nad-serum-cutout", "path": "brand/assets/products/nad-serum-black-friday/1-cutout.png", "source_url": "https://cdn.shopify.com/s/files/1/0697/4950/6115/files/nad-serum-live-01_eb0c7a8e-cab5-4366-996e-1c20043315d0.jpg?v=1788655324", "use": "hero bottles, featured product"},
+    {"id": "copper-peptide-serum", "path": "brand/assets/products/copper-peptide-serum-copy/1.jpg", "use": "product card"},
+    {"id": "deoxyribose-scalp-serum", "path": "brand/assets/products/deoxyribose-scalp-serum-copy/1.jpg", "use": "product card"},
+    {"id": "nad-two-bottles-vanity-night", "path": "brand/assets/generated/2026-12-04-nad-two-bottles-vanity-night.jpg", "use": "review section background (generated)"}
+  ]
+}

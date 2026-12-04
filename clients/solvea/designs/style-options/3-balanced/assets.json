@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {"id": "hero-two-bottles", "path": "brand/assets/generated/2026-12-04-solvea-welcome-balanced-hero-two-bottles.jpg", "use": "hero still life (BOGO: two NAD+ bottles)", "source": "generated, real bottle as reference"},
+    {"id": "mirror-ritual", "path": "brand/assets/generated/2026-12-04-solvea-welcome-balanced-mirror-ritual.jpg", "use": "Why Solvéa arch photo", "source": "generated, real bottle as reference"},
+    {"id": "nad-serum", "path": "brand/assets/products/nad-serum-black-friday/1.jpg", "use": "best sellers row", "source": "trysolvea.com"},
+    {"id": "nad-serum-cutout", "path": "brand/assets/products/nad-serum-black-friday/1-cutout.png", "use": "floating bottle on review card", "source": "trysolvea.com"},
+    {"id": "copper-peptide", "path": "brand/assets/products/copper-peptide-serum-copy/1.jpg", "use": "best sellers row", "source": "trysolvea.com"},
+    {"id": "scalp-serum", "path": "brand/assets/products/deoxyribose-scalp-serum-copy/1.jpg", "use": "best sellers row", "source": "trysolvea.com"}
+  ]
+}
