@@ -1,0 +1,190 @@
+<div class="email">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  .email { width: 600px; margin: 0 auto; background: #FFFFFF; font-family: Helvetica, Arial, sans-serif; color: #1F1F1F; overflow: hidden; }
+  a { color: inherit; text-decoration: none; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; }
+  .header { background: #1F1F1F; padding: 22px 0 20px; text-align: center; }
+  .header img { width: 210px; display: inline-block; }
+  .bar { background: #F4F0EA; text-align: center; font-size: 15px; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; padding: 10px 0; }
+  .hero { position: relative; height: 700px; background: url('asset:brand/assets/generated/2026-12-04-staub-wrapped-gift-marble-counter.jpg') center top / 600px auto no-repeat #EFE6D8; }
+  .hero .deal { display: inline-block; margin-top: 12px; font-size: 20px; font-weight: 800; color: #1F1F1F; }
+  .hero-copy { position: absolute; top: 24px; left: 0; right: 0; text-align: center; padding: 0 36px; }
+  .hero h1 { font-family: Georgia, serif; font-weight: 700; font-size: 41px; line-height: 1.06; color: #1F1F1F; }
+  .hero h1 em { font-style: italic; font-weight: 400; }
+  .hero p { font-size: 17px; line-height: 1.4; margin: 10px auto 16px; max-width: 520px; color: #1F1F1F; }
+  .btn { display: inline-block; background: #1F1F1F; color: #FFFFFF; font-weight: 700; font-size: 17px; padding: 16px 38px; border-radius: 4px; }
+  .btn.light { background: #FFFFFF; color: #1F1F1F; }
+  .btn.small { font-size: 15px; padding: 12px 18px; width: 100%; text-align: center; }
+
+  .tier { position: relative; padding: 46px 32px 50px; }
+  .tier-head { display: flex; align-items: center; gap: 18px; margin-bottom: 26px; }
+  .tier-num { font-family: Georgia, serif; font-style: italic; font-size: 92px; line-height: .85; letter-spacing: -2px; }
+  .tier-label { font-size: 13px; letter-spacing: 2.5px; text-transform: uppercase; font-weight: 700; margin-bottom: 6px; }
+  .tier-title { font-family: Georgia, serif; font-size: 25px; line-height: 1.2; font-weight: 700; }
+  .cards { display: flex; gap: 16px; }
+  .card { flex: 1; background: #FFFFFF; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+  .card .img { height: 220px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; }
+  .card .img img { max-width: 92%; max-height: 210px; object-fit: contain; }
+  .card .img.cover img { width: 100%; height: 220px; max-width: none; max-height: none; object-fit: cover; }
+  .card .body { padding: 16px 16px 18px; display: flex; flex-direction: column; flex: 1; }
+  .card .name { font-family: Georgia, serif; font-weight: 700; font-size: 19px; line-height: 1.2; }
+  .card .price { font-size: 17px; font-weight: 700; margin: 6px 0 8px; }
+  .card .price s { font-weight: 400; color: #6b6b6b; font-size: 15px; margin-left: 4px; }
+  .card .line { font-size: 15px; line-height: 1.45; flex: 1; margin-bottom: 14px; }
+
+  .t1 { background: #F4F0EA; }
+  .t1 .card { border: 1px solid #E6DED2; }
+  .t2 { background: #1F1F1F; color: #FFFFFF; }
+  .t2 .card { color: #1F1F1F; }
+  .t3 { background: #FFFFFF; }
+  .t3 .card { background: #F4F0EA; }
+  .t3 .card .img { background: #FFFFFF; }
+
+  .float-pen { position: absolute; right: -6px; top: -64px; width: 150px; transform: rotate(18deg); filter: drop-shadow(0 10px 14px rgba(0,0,0,.35)); z-index: 3; }
+
+  .wrap { background: #F4F0EA; padding: 0 0 46px; }
+  .wrap-photo { height: 300px; background: url('asset:brand/assets/generated/2026-12-04-gift-wrap-counter-kraft.jpg') center / cover no-repeat; }
+  .wrap-card { position: relative; margin: -70px 40px 0; background: #FFFFFF; border-radius: 12px; padding: 30px 32px 32px; text-align: center; box-shadow: 0 10px 28px rgba(31,31,31,.14); }
+  .wrap-card h2 { font-family: Georgia, serif; font-size: 30px; line-height: 1.15; }
+  .wrap-card h2 em { font-weight: 400; }
+  .wrap-card p { font-size: 17px; line-height: 1.5; margin: 12px 0 22px; }
+
+  .signoff { background: #F4F0EA; text-align: center; padding: 0 60px 44px; font-size: 17px; line-height: 1.5; }
+  .signoff .sig { font-family: Georgia, serif; font-style: italic; font-size: 20px; margin-top: 10px; }
+
+  .footer { background: #1F1F1F; color: #FFFFFF; text-align: center; padding: 30px 30px 34px; font-size: 12px; line-height: 1.6; }
+  .footer img { width: 170px; margin-bottom: 12px; }
+</style>
+
+  <a href="https://athenscooks.com" class="header" style="display:block">
+    <img src="https://athenscooks.com/cdn/shop/files/notifications_logo_notifications_tier_achieved_joy_Athens_Cooks_Word_Logo_White_letters_900x240.png?v=1729041926" alt="Athens Cooks">
+  </a>
+  <a href="https://athenscooks.com/collections/wow-worthy-gifts" class="bar" style="display:block">Free shipping on orders $199+ &nbsp;·&nbsp; Gift wrap from $3</a>
+
+  <a href="https://athenscooks.com/collections/wow-worthy-gifts" style="display:block">
+  <div class="hero">
+    <div class="hero-copy">
+      <h1>Gifts for the cook<br><em>who has everything</em></h1>
+      <p>These are the tools good cooks use every day but never buy for themselves. Pick a price and find their gift.</p>
+      <span class="btn">Shop the Gift Guide →</span><br>
+      <span class="deal">Up to $170 off Shun &amp; Staub</span>
+    </div>
+  </div>
+  </a>
+
+  <!-- Tier 1 -->
+  <div class="tier t1">
+    <div class="tier-head">
+      <div class="tier-num serif">$75</div>
+      <div>
+        <div class="tier-label">Under</div>
+        <div class="tier-title">For the host, the sweet tooth, the "don't get me anything" cook</div>
+      </div>
+    </div>
+    <div class="cards">
+      <a class="card" href="https://athenscooks.com/products/le-bon-garcon-classic-sea-salt-caramels-6-oz-gift-box">
+        <div class="img cover"><img src="https://cdn.shopify.com/s/files/1/0557/9001/0391/files/0537_LeBonGarcon_Boxes_WhiteDragon_Closed_ClassicSeaSalt_240629.jpg?v=1770821909" alt="Le Bon Garçon caramels"></div>
+        <div class="body">
+          <div class="name">Le Bon Garçon Sea Salt Caramels</div>
+          <div class="price">$29</div>
+          <div class="line">The box they open "just to try one" and finish by New Year's.</div>
+          <span class="btn small">Add the Caramels</span>
+        </div>
+      </a>
+      <a class="card" href="https://athenscooks.com/products/oliviers-co">
+        <div class="img"><img src="https://cdn.shopify.com/s/files/1/0557/9001/0391/files/image_fiche_produit_70.jpg?v=1762370086" alt="Oliviers & Co Christmas Olive Oil"></div>
+        <div class="body">
+          <div class="name">Oliviers &amp; Co Christmas Olive Oil</div>
+          <div class="price">$70</div>
+          <div class="line">A rare oil from Puglia, Italy, for the drizzle over the holiday roast.</div>
+          <span class="btn small">Gift the Oil</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- Tier 2 -->
+  <div class="tier t2">
+    <div class="tier-head">
+      <div class="tier-num serif">$150</div>
+      <div>
+        <div class="tier-label">Under</div>
+        <div class="tier-title">For the cook who cooks every night</div>
+      </div>
+    </div>
+    <div class="cards">
+      <a class="card" href="https://athenscooks.com/products/thermoworks-thermapen-nano-yellow">
+        <div class="img"><img src="asset:brand/assets/products/thermoworks-thermapen-nano-yellow/1.jpg" alt="Thermapen NANO"></div>
+        <div class="body">
+          <div class="name">Thermapen NANO</div>
+          <div class="price">$135</div>
+          <div class="line">No more cutting into the roast to check. They'll know it's done in seconds.</div>
+          <span class="btn small">Get the Thermapen</span>
+        </div>
+      </a>
+      <a class="card" href="https://athenscooks.com/products/smithey-cast-iron-skillets">
+        <div class="img"><img src="https://cdn.shopify.com/s/files/1/0557/9001/0391/files/hero-1_9.png?v=1790794427" alt="Smithey cast iron skillet"></div>
+        <div class="body">
+          <div class="name">Smithey Cast Iron Skillet</div>
+          <div class="price">from $100</div>
+          <div class="line">Polished cast iron they'll sear in for years, then hand down.</div>
+          <span class="btn small">Pick a Skillet</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- Tier 3 -->
+  <div class="tier t3">
+    <div class="tier-head">
+      <div class="tier-num serif" style="font-size:64px">The<br>splurge</div>
+      <div>
+        <div class="tier-label">$300 and under</div>
+        <div class="tier-title">For the one who deserves something big this year</div>
+      </div>
+    </div>
+    <div class="cards">
+      <a class="card" href="https://athenscooks.com/products/shun-premier-knife-series-8-chef-walnut">
+        <div class="img"><img src="https://cdn.shopify.com/s/files/1/0557/9001/0391/files/tdm0706_1_1_e966d4ed-45a9-4330-99fc-9dd6fa3eeca5.png?v=1692658668" alt="Shun Premier chef's knife"></div>
+        <div class="body">
+          <div class="name">Shun Premier 8" Chef's Knife</div>
+          <div class="price">$175 <s>$275</s></div>
+          <div class="line">The knife they'll reach for every night. We sharpen it for them, from $12.</div>
+          <span class="btn small">Give the Knife</span>
+        </div>
+      </a>
+      <a class="card" href="https://athenscooks.com/products/staub-round-cocottes-7-qt-grenadine">
+        <div class="img"><img src="https://cdn.shopify.com/s/files/1/0557/9001/0391/products/Round_Cocottes_-_5_qt-Tall_Grenadine.jpg?v=1752145869" alt="Staub 7 qt Dutch oven"></div>
+        <div class="body">
+          <div class="name">Staub 7 qt Dutch Oven</div>
+          <div class="price">$300 <s>$470</s></div>
+          <div class="line">Sunday braises, soup all winter, bread on weekends. One pot, for life.</div>
+          <span class="btn small">Give the Staub</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- Wrap -->
+  <div class="wrap">
+    <a href="https://athenscooks.com/products/gift-wrapping" style="display:block"><div class="wrap-photo"></div></a>
+    <div class="wrap-card">
+      <h2>We'll wrap it.<br><em>You take the credit.</em></h2>
+      <p>Add gift wrapping at checkout, from $3. Shipping is free on orders over $199.</p>
+      <a href="https://athenscooks.com/collections/wow-worthy-gifts" class="btn">Shop the Gift Guide →</a>
+    </div>
+  </div>
+
+  <a href="https://athenscooks.com/pages/contact" class="signoff" style="display:block">
+    Still stuck? Hit reply and tell us who you're shopping for. We'll pick for you.
+    <div class="sig">Lucy from Athens Cooks</div>
+  </a>
+
+  <a href="https://athenscooks.com/pages/about" class="footer" style="display:block">
+    <img src="https://athenscooks.com/cdn/shop/files/notifications_logo_notifications_tier_achieved_joy_Athens_Cooks_Word_Logo_White_letters_900x240.png?v=1729041926" alt="Athens Cooks"><br>
+    100 Prince Ave, Suite 103 · Athens, GA<br>
+    Kitchen store · Café · Cooking classes · Knife sharpening
+  </a>
+
+</div>

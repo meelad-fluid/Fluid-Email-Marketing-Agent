@@ -61,6 +61,7 @@ _Two weeks of 2026 campaigns._
 
 **Fri Dec 4 · Email · Gifts for the cook who has everything**
 - Approved: Meelad, 2026-12-04
+- Design: https://fluid-email-marketing-agent-production.up.railway.app/r/iP3MwoxIyfG8a-cp-yX70zfi
 - Type: value
 - Angle: Gifts That Land
 - Message: Serious cooks use six things every day that they never buy for themselves, at three price points
