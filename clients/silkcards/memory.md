@@ -19,8 +19,10 @@ Read before any work for this client. Append (dated) after every change. Rules h
 
 - 2026-12-03 · win shared: "Make Your Upgrade Count" (Nov 29, "Three ways to use your 15%") $7,058 / 28 orders, about 2x the 14-day campaign average ($3,515) and 2.5x "Black Friday Is Here" ($2,863). Next: use the "ways to use it" framing for the New Year 15% sends Dec 28–31.
 
+- 2026-12-04 · decided: New Year sale = 20% off sitewide, Mon Dec 28 → Thu Dec 31 11:59pm PT (was 15% in the plan). December calendar's 4 sale days + SMS updated (source: Meelad, Slack). Code still TBC.
+
 ## Open questions
-- 2026-12-01 · December: holiday delivery order cut-off date? 15% New Year code? SMS campaign audience? Lapsed + Placed Order 7 Days segments still to build.
+- 2026-12-01 · December: holiday delivery order cut-off date? New Year code name (offer now 20%, Dec 4)? SMS campaign audience? Lapsed + Placed Order 7 Days segments still to build.
 <!-- - … -->
 - 2026-11-30 · Weekly recap (Nov 23–29) held: sync shows orders (152 store, 55 email) but $0 revenue everywhere, including store total. Order value isn't reaching Klaviyo/reporting; needs fixing before recaps go out. 2026-12-01: likely cause, the reporting reads Placed Order but silkcards converts on the custom "Ordered Product" metric; the reporting sync needs to be pointed at it (admin side).
 

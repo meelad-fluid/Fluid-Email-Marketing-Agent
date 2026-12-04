@@ -2,7 +2,7 @@
 
 Status: draft · needs approval · first send Fri Dec 4, 2026
 
-13 emails + 3 SMS. Rebuilt on real revenue: last December (Dec 1–31, 2025) and the last 90 days (Sep 4 – Dec 2, 2026). Design help and finish education lead. The holiday deadline runs in the first half, and the month closes with a New Year 15% sale.
+13 emails + 3 SMS. Rebuilt on real revenue: last December (Dec 1–31, 2025) and the last 90 days (Sep 4 – Dec 2, 2026). Design help and finish education lead. The holiday deadline runs in the first half, and the month closes with a New Year 20% sale.
 
 ## The evidence
 
@@ -47,7 +47,7 @@ Status: draft · needs approval · first send Fri Dec 4, 2026
 - Rebuilds Holiday Mail Starts Printing Now ($5,647, $0.24 per recipient). A real date is the trigger.
 
 **New Year, New Card** · promo · 1 value lead-in + 4 sale days + 2 SMS
-- 15% sitewide, Mon Dec 28 → Thu Dec 31. Day 2 copies the Make Your Upgrade Count approach, and day 3 combines the sale with design help.
+- 20% sitewide, Mon Dec 28 → Thu Dec 31 (confirmed by Meelad, Dec 4). Day 2 copies the Make Your Upgrade Count approach, and day 3 combines the sale with design help.
 
 ## The calendar
 
@@ -153,41 +153,41 @@ Status: draft · needs approval · first send Fri Dec 4, 2026
 **Mon Dec 28 · Email + SMS · New Year, new card**
 - Type: promo
 - Angle: New Year, New Card
-- Message: Start next year handing out a card that matches where your business is going, with 15% off sitewide through Thursday
-- Offer: 15% off sitewide, Mon Dec 28 → Thu Dec 31, 11:59pm PT (code TBC)
+- Message: Start next year handing out a card that matches where your business is going, with 20% off sitewide through Thursday
+- Offer: 20% off sitewide, Mon Dec 28 → Thu Dec 31, 11:59pm PT (code TBC)
 - Segment: FC | Engaged 90 days · SMS subscribers
 - Excluding: none
 - Format: Designed · SMS 10am–12pm PT, offer plus end date
-- Goal: Engaged readers planning next year should see the offer in one second and start an order. Lead with the reason (new year, new card), then the 15% and the end date, with one CTA
+- Goal: Engaged readers planning next year should see the offer in one second and start an order. Lead with the reason (new year, new card), then the 20% and the end date, with one CTA
 - Why: day 1 of 4. Last year's New Year 15% did $5,399 on day 1, sent to a list twice this size
 
-**Tue Dec 29 · Email · Three ways to use your 15%**
+**Tue Dec 29 · Email · Three ways to use your 20%**
 - Type: promo
 - Angle: New Year, New Card
-- Message: If you only change one thing about your card this year, here are the three upgrades that make the biggest difference, and the 15% covers them all
-- Offer: 15% off sitewide, ends Thu Dec 31, 11:59pm PT
+- Message: If you only change one thing about your card this year, here are the three upgrades that make the biggest difference, and the 20% covers them all
+- Offer: 20% off sitewide, ends Thu Dec 31, 11:59pm PT
 - Segment: FC | Engaged 90 days
 - Excluding: FC | Placed Order 7 Days (to build on Ordered Product)
 - Format: Designed
-- Goal: Readers still deciding should get a clear recommendation (die-cut, foil or thicker stock) and use the 15% on it. Show three upgrades, each with a photo, one line and its own link
+- Goal: Readers still deciding should get a clear recommendation (die-cut, foil or thicker stock) and use the 20% on it. Show three upgrades, each with a photo, one line and its own link
 - Why: rebuilds Make Your Upgrade Count ($7,058, $0.24 per recipient), the best day of the Black Friday arc
 
-**Wed Dec 30 · Email · No design? The 15% still counts**
+**Wed Dec 30 · Email · No design? The 20% still counts**
 - Type: promo
 - Angle: New Year, New Card
-- Message: Not having a finished design isn't a reason to miss the sale, because our team builds it with you and the 15% still applies
-- Offer: 15% off sitewide, ends Thu Dec 31, 11:59pm PT
+- Message: Not having a finished design isn't a reason to miss the sale, because our team builds it with you and the 20% still applies
+- Offer: 20% off sitewide, ends Thu Dec 31, 11:59pm PT
 - Segment: FC | Engaged 90 days
 - Excluding: FC | Placed Order 7 Days (to build on Ordered Product)
 - Format: Designed
-- Goal: Readers who want a new card but are stuck on the design should start with design help before the sale ends. Lead with "no design needed," show the 3 steps, state the 15% and the end date clearly, and give one CTA
+- Goal: Readers who want a new card but are stuck on the design should start with design help before the sale ends. Lead with "no design needed," show the 3 steps, state the 20% and the end date clearly, and give one CTA
 - Why: puts the account's best message (design help) inside the sale, so day 3 has a new reason and isn't a resend
 
-**Thu Dec 31 · Email + SMS · 15% ends tonight**
+**Thu Dec 31 · Email + SMS · 20% ends tonight**
 - Type: promo
 - Angle: New Year, New Card
-- Message: The 15% ends at midnight, so this is the last chance to start next year with a better card for less
-- Offer: 15% off sitewide, ends tonight 11:59pm PT
+- Message: The 20% ends at midnight, so this is the last chance to start next year with a better card for less
+- Offer: 20% off sitewide, ends tonight 11:59pm PT
 - Segment: FC | Engaged 90 days · SMS subscribers
 - Excluding: FC | Placed Order 7 Days (to build on Ordered Product)
 - Format: Designed (email, 9am PT) · SMS 3–5pm PT, last call
@@ -205,6 +205,6 @@ Status: draft · needs approval · first send Fri Dec 4, 2026
 ## Open questions
 
 - **Holiday cut-off:** what's the last order date for delivery before Christmas? (Dec 4 and Dec 11 depend on it)
-- **Sale:** is 15% sitewide OK for Dec 28–31, and what's the code?
+- **Sale code:** 20% sitewide Dec 28–31 is confirmed. What's the code?
 - **Big Idea audience:** it went to 7,777 people. Which segment was that? If it was a smaller hot segment, Dec 9 should go there too.
 - **SMS list:** which list or segment do SMS campaigns go to?
