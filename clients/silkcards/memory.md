@@ -21,6 +21,8 @@ Read before any work for this client. Append (dated) after every change. Rules h
 
 - 2026-12-04 · decided: New Year sale = 20% off sitewide, Mon Dec 28 → Thu Dec 31 11:59pm PT (was 15% in the plan). December calendar's 4 sale days + SMS updated (source: Meelad, Slack). Code still TBC.
 
+- 2026-12-04 · decided: Christmas sale added, 20% off sitewide Mon Dec 21 → Thu Dec 24 11:59pm PT (source: Meelad, Slack; dates chosen by Fluid). Dec 21 plain-text design-help send became the sale launch (Email + SMS, design-help angle), Dec 23 thank-you carries the sale in the P.S., new Dec 24 last-call Email + SMS. Runs after the holiday delivery cut-off, so no copy promises delivery before Christmas. Calendar now 14 emails + 5 SMS. Codes for both sales TBC.
+
 ## Open questions
 - 2026-12-01 · December: holiday delivery order cut-off date? New Year code name (offer now 20%, Dec 4)? SMS campaign audience? Lapsed + Placed Order 7 Days segments still to build.
 <!-- - … -->
