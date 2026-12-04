@@ -82,8 +82,8 @@ All flows: conversion goal = `order_created` within 5 days · SMS only to `sms_c
 - **Email #3, 1 day later:** 15% off your first month with WELCOME15, and the clinician decides what fits
 
 ## 5. Abandoned checkout (4 emails + 2 SMS)
-- **Trigger:** `checkout_started`
-- **Exit:** `order_created` · re-entry after 1 day
+- **Trigger:** `rx_checkout_started`
+- **Exit:** `rx_order_completed` · re-entry after 1 day
 - **Email #1, 30 minutes later:** your checkout is saved (review typically in 24 hours, no insurance, free shipping)
 - **SMS #1:** right after Email #1
 - **Email #2, 1 day later:** what happens after you submit (the next 24 hours as a timeline)

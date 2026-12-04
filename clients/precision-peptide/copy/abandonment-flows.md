@@ -152,9 +152,9 @@ NOTES (browse + site)
 
 # Abandoned checkout (4 emails + 2 SMS)
 _Rewritten 2026-11-26 (Gloria: "work on the abandoned checkout flow"). Prescription protocols only, no discount anywhere (protocols are never discounted), so the mystery-code emails became a doorstep email and a "what stopped you?" email._
-Status: draft · needs approval · goes live once `checkout_started` is flowing from their developer
+Status: draft · needs approval · goes live once `rx_checkout_started` is flowing from their developer
 
-**Trigger:** `checkout_started` (fires when checkout or the intake starts). **Filter:** no `order_created` since starting the flow. **Re-entry:** after 1 day. Exits Browse and Site Abandonment (cart wins).
+**Trigger:** `rx_checkout_started` (fires when checkout or the intake starts). **Exit:** `rx_order_completed`. Links → precisionpep.co. Email #2: "a private and secure intake" (no "HIPAA-compliant", Gloria 2026-12-04). **Re-entry:** after 1 day. Exits Browse and Site Abandonment (cart wins).
 **Merge tags:** none in copy, subjects, previews or SMS (Gloria, 2026-11-26: general language only). The only tag is the button link `{{event.checkout_url}}` (reopens the same checkout). Checkout block is static: real vials + "Your protocol" line.
 **From:** Sarah from The Precision Peptide Company · LEGAL_LINE + TAGLINE as in the Welcome flow.
 

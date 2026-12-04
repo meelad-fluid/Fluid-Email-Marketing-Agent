@@ -5,7 +5,7 @@ From: Sarah from The Precision Peptide Company · #1 and #3 signed by Pratap San
 
 **What changed (2026-11-26, Gloria):** the website sells only the nine prescription protocols. Retail range, Recovery Patch/KPV/BPC capsules, THANKYOU15 and COMEBACK20 are gone. No discounts (prescription protocols are never discounted). No merge tags in any line, subject, preview or SMS (general language only); the only tag is a link where a link needs one.
 
-**Rules for these flows:** no use instructions, dosing, timelines or outcomes. Every question about a prescription goes to the prescribing clinician (via Login: https://my.precisionpeptidecompany.com/login). Order, shipping and company questions go to our team (/contact or reply). Winback never implies someone ran out or needs more. Products only by name and price from /protocols.
+**Rules for these flows:** no use instructions, dosing, timelines or outcomes. Every question about a prescription goes to the prescribing clinician (via Login: https://portal.precisionpep.co; all other links → precisionpep.co; PP #4 patch line: "2 boxes of 10: 20 patches (40mg), a month's supply."). Order, shipping and company questions go to our team (/contact or reply). Winback never implies someone ran out or needs more. Products only by name and price from /protocols.
 
 LEGAL_LINE and TAGLINE: same as the Welcome flow (site disclaimer incl. compounded-medication line; "Done properly. Done legally. Done once.").
 

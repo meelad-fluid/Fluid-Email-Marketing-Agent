@@ -96,9 +96,10 @@ Every automation: conversion goal = `order_created` within 5 days. Smart sending
   - SMS 1 text: copy/abandonment-flows.md
 
 **Abandoned checkout (4 emails + 2 SMS)** · no discount (protocols only) · flow review page: https://fluid-email-marketing-agent-production.up.railway.app/f/bTjoPX7G-Cz72ztDQ4AW0ylP
-- Trigger: event `checkout_started`
+- Trigger: event `rx_checkout_started` (not `checkout_started`; Gloria 2026-12-04)
 - Frequency: every 1 day at most
-- Exit: performs `order_created`
+- Exit: performs `rx_order_completed`
+- Links: Rx → precisionpep.co, account login → https://portal.precisionpep.co
 - Steps: wait 30 min → Email 1 → SMS 1 · wait 1 day → Email 2 · wait 1 day → Email 3 → SMS 2 · wait 1 day → Email 4
 - Liquid: `{% assign protocol = event.items[0].product_name %}` at the top; `{% for item in event.items %}` loop for the checkout card (image_url, product_name, price); every checkout button → `{{event.checkout_url}}`
   - Email 1 (your checkout is saved): https://fluid-email-marketing-agent-production.up.railway.app/r/_5EPvXIfCnDNcZtYs1GSdHcG
