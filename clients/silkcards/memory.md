@@ -25,6 +25,8 @@ Read before any work for this client. Append (dated) after every change. Rules h
 
 - 2026-12-04 · CORRECTION (Meelad, Slack): keep the original campaigns; the Christmas sale runs on the Dec 4–9 emails instead. Christmas 20% = Fri Dec 4 → Wed Dec 9 11:59pm PT on Dec 4 (holiday order), Dec 7 (first impression, already scheduled in Klaviyo, needs updating there) and Dec 9 (design help, ends tonight). Dec 21–24 reverted to the original plan. Calendar back to 13 emails + 3 SMS, 8 promo. Codes TBC.
 
+- 2026-12-04 · moved (Meelad, Slack): Christmas sale launch email Fri Dec 4 → Sat Dec 5; sale now Sat Dec 5 → Wed Dec 9 11:59pm PT. Calendar updated.
+
 ## Open questions
 - 2026-12-01 · December: holiday delivery order cut-off date? New Year code name (offer now 20%, Dec 4)? SMS campaign audience? Lapsed + Placed Order 7 Days segments still to build.
 <!-- - … -->

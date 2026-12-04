@@ -1,8 +1,8 @@
-# SilkCards December Calendar · Dec 4 → Dec 31, 2026
+# SilkCards December Calendar · Dec 5 → Dec 31, 2026
 
-Status: draft · needs approval · first send Fri Dec 4, 2026
+Status: draft · needs approval · first send Sat Dec 5, 2026
 
-13 emails + 3 SMS. Rebuilt on real revenue: last December (Dec 1–31, 2025) and the last 90 days (Sep 4 – Dec 2, 2026). Design help and finish education lead. A Christmas 20% sale runs Dec 4–9, the holiday deadline lands Dec 11, and the month closes with a New Year 20% sale.
+13 emails + 3 SMS. Rebuilt on real revenue: last December (Dec 1–31, 2025) and the last 90 days (Sep 4 – Dec 2, 2026). Design help and finish education lead. A Christmas 20% sale runs Dec 5–9, the holiday deadline lands Dec 11, and the month closes with a New Year 20% sale.
 
 ## The evidence
 
@@ -38,7 +38,7 @@ Status: draft · needs approval · first send Fri Dec 4, 2026
 ## The angles
 
 **Christmas Sale** · promo · 3 sale sends
-- 20% sitewide, Fri Dec 4 → Wed Dec 9, 11:59pm PT (asked by Meelad, Dec 4). Same three campaigns as planned (holiday order, first impression, design help), each now carrying the 20%. It runs before the holiday cut-off, so holiday orders still arrive in time.
+- 20% sitewide, Sat Dec 5 → Wed Dec 9, 11:59pm PT (asked by Meelad, Dec 4; launch moved from Dec 4 to Dec 5). Same three campaigns as planned (holiday order, first impression, design help), each now carrying the 20%. It runs before the holiday cut-off, so holiday orders still arrive in time.
 
 **We'll Build It** · acquisition + retention · 2 slots (+ Dec 9 inside the sale)
 - Rebuilds the top-earning cluster: design help ($1.26 per recipient at best, $21k across 3 sends). One slot is for non-buyers, which is a bet.
@@ -54,11 +54,11 @@ Status: draft · needs approval · first send Fri Dec 4, 2026
 
 ## The calendar
 
-**Fri Dec 4 · Email · Christmas sale: 20% off, order in time for the holidays**
+**Sat Dec 5 · Email · Christmas sale: 20% off, order in time for the holidays**
 - Type: promo
 - Angle: Christmas Sale
 - Message: 20% off sitewide starts today, and holiday cards, hang tags and gift packaging still arrive before the holidays if the order goes in by the cut-off
-- Offer: 20% off sitewide, Fri Dec 4 → Wed Dec 9, 11:59pm PT (code TBC)
+- Offer: 20% off sitewide, Sat Dec 5 → Wed Dec 9, 11:59pm PT (code TBC)
 - Segment: FC | Engaged 90 days
 - Excluding: none
 - Format: Designed
@@ -207,7 +207,7 @@ Status: draft · needs approval · first send Fri Dec 4, 2026
 
 ## Open questions
 
-- **Holiday cut-off:** what's the last order date for delivery before Christmas? (Dec 4 and Dec 11 depend on it)
-- **Sale codes:** 20% sitewide for Christmas (Dec 4–9) and New Year (Dec 28–31) are confirmed. What are the codes?
+- **Holiday cut-off:** what's the last order date for delivery before Christmas? (Dec 5 and Dec 11 depend on it)
+- **Sale codes:** 20% sitewide for Christmas (Dec 5–9) and New Year (Dec 28–31) are confirmed. What are the codes?
 - **Big Idea audience:** it went to 7,777 people. Which segment was that? If it was a smaller hot segment, Dec 9 should go there too.
 - **SMS list:** which list or segment do SMS campaigns go to?
