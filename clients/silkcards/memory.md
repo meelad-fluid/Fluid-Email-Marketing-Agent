@@ -1,5 +1,8 @@
 # silkcards — client memory
 
+Website: https://www.silkcards.com
+Email platform: Klaviyo
+
 Read before any work for this client. Append (dated) after every change. Rules here outrank general skills where they conflict, except Fluid's SOP fundamentals.
 
 ## Preferences (standing rules)
@@ -26,6 +29,8 @@ Read before any work for this client. Append (dated) after every change. Rules h
 - 2026-12-04 · CORRECTION (Meelad, Slack): keep the original campaigns; the Christmas sale runs on the Dec 4–9 emails instead. Christmas 20% = Fri Dec 4 → Wed Dec 9 11:59pm PT on Dec 4 (holiday order), Dec 7 (first impression, already scheduled in Klaviyo, needs updating there) and Dec 9 (design help, ends tonight). Dec 21–24 reverted to the original plan. Calendar back to 13 emails + 3 SMS, 8 promo. Codes TBC.
 
 - 2026-12-04 · moved (Meelad, Slack): Christmas sale launch email Fri Dec 4 → Sat Dec 5; sale now Sat Dec 5 → Wed Dec 9 11:59pm PT. Calendar updated.
+
+- 2026-12-04 · built (Meelad, Slack: "emails for tomorrow until next week"): copy + designs for Sat Dec 5 Christmas sale launch, Mon Dec 7 first impression 20%, Wed Dec 9 design help ends tonight, Fri Dec 11 holiday deadline (+ SMS). All published for review, QC passed, status draft. Proposed code HOLIDAY20 (not yet created in Shopify). Dec 11 holiday cut-off still unconfirmed and used in Dec 5 + Dec 11 copy. Also built a draft brand book (charcoal #1b1a1b, blue #3aabd4 from the logo; stand-in fonts DM Serif Display / Inter) and research/onboarding-doc.md "their world" bank. Site isn't Shopify-catalog searchable; product photos come from the site's S3 images (low-res for big crops). Generated images: 4 per request limit.
 
 ## Open questions
 - 2026-12-01 · December: holiday delivery order cut-off date? New Year code name (offer now 20%, Dec 4)? SMS campaign audience? Lapsed + Placed Order 7 Days segments still to build.
