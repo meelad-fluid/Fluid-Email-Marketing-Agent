@@ -2,7 +2,7 @@
 
 Status: draft · needs approval · first send Fri Dec 4, 2026
 
-14 emails + 5 SMS. Rebuilt on real revenue: last December (Dec 1–31, 2025) and the last 90 days (Sep 4 – Dec 2, 2026). Design help and finish education lead. The holiday deadline runs in the first half, a Christmas 20% sale runs Dec 21–24, and the month closes with a New Year 20% sale.
+13 emails + 3 SMS. Rebuilt on real revenue: last December (Dec 1–31, 2025) and the last 90 days (Sep 4 – Dec 2, 2026). Design help and finish education lead. A Christmas 20% sale runs Dec 4–9, the holiday deadline lands Dec 11, and the month closes with a New Year 20% sale.
 
 ## The evidence
 
@@ -37,10 +37,10 @@ Status: draft · needs approval · first send Fri Dec 4, 2026
 
 ## The angles
 
-**Christmas Sale** · promo · 3 sale sends + 2 SMS
-- 20% sitewide, Mon Dec 21 → Thu Dec 24, 11:59pm PT (asked by Meelad, Dec 4). It runs after the holiday delivery cut-off, so no send promises delivery before Christmas: the pitch is "lock in 20% now, start the year with new cards". Launch day leads with design help (the best message), so people without a design still buy.
+**Christmas Sale** · promo · 3 sale sends
+- 20% sitewide, Fri Dec 4 → Wed Dec 9, 11:59pm PT (asked by Meelad, Dec 4). Same three campaigns as planned (holiday order, first impression, design help), each now carrying the 20%. It runs before the holiday cut-off, so holiday orders still arrive in time.
 
-**We'll Build It** · acquisition + retention · 2 slots
+**We'll Build It** · acquisition + retention · 2 slots (+ Dec 9 inside the sale)
 - Rebuilds the top-earning cluster: design help ($1.26 per recipient at best, $21k across 3 sends). One slot is for non-buyers, which is a bet.
 
 **Finish School** · retention · 4 slots (1 already scheduled)
@@ -54,38 +54,38 @@ Status: draft · needs approval · first send Fri Dec 4, 2026
 
 ## The calendar
 
-**Fri Dec 4 · Email · Order this week for holiday delivery**
+**Fri Dec 4 · Email · Christmas sale: 20% off, order in time for the holidays**
 - Type: promo
-- Angle: Print Before the Holidays
-- Message: Holiday cards, hang tags and gift packaging still arrive before the holidays if the order goes in by the cut-off, so here's what to order and the date to beat
-- Offer: none
+- Angle: Christmas Sale
+- Message: 20% off sitewide starts today, and holiday cards, hang tags and gift packaging still arrive before the holidays if the order goes in by the cut-off
+- Offer: 20% off sitewide, Fri Dec 4 → Wed Dec 9, 11:59pm PT (code TBC)
 - Segment: FC | Engaged 90 days
 - Excluding: none
 - Format: Designed
-- Goal: Business owners getting ready for holiday clients should feel the clock without panic and start their holiday order today. Put the order-by date in the headline. Show holiday cards, tags and packaging, with one CTA to start an order
-- Why: rebuilds Holiday Mail Starts Printing Now ($0.24 per recipient). Deadline, no discount
+- Goal: Business owners getting ready for holiday clients should see the 20% in one second and start their holiday order today. Lead with the offer and end date, then the order-by date. Show holiday cards, tags and packaging, with one CTA to start an order
+- Why: day 1 of the Christmas sale. Keeps the Holiday Mail Starts Printing Now topic ($0.24 per recipient) and adds the offer
 
-**Mon Dec 7 · Email · Your next great first impression**
-- Type: value
-- Angle: Finish School
-- Message: If your business has grown, your card should look like it has too
-- Offer: none
+**Mon Dec 7 · Email · Your next great first impression, 20% off**
+- Type: promo
+- Angle: Christmas Sale
+- Message: If your business has grown, your card should look like it has too, and the 20% makes this the week to upgrade
+- Offer: 20% off sitewide, ends Wed Dec 9, 11:59pm PT
 - Segment: FC | Engaged 90 days
-- Excluding: none
+- Excluding: FC | Placed Order 7 Days (to build on Ordered Product)
 - Format: Designed
-- Goal: Already built and scheduled in Klaviyo ("Does your card still match your business?"). No change, it holds the slot
-- Why: already scheduled. It also sets up Wednesday's design-help send, the way Confidence Check did in September
+- Goal: Owners whose card no longer matches their business should see the upgrade and the 20% together and click to build. Keep the "Does your card still match your business?" idea, add the offer and end date above the fold, one CTA
+- Why: same campaign, now inside the sale. It's already scheduled in Klaviyo, so the scheduled version has to be updated or swapped there before Monday
 
-**Wed Dec 9 · Email · We'll build it for you**
-- Type: value
-- Angle: We'll Build It
-- Message: You know what you want your card to feel like but don't have the design, so send us the idea (a logo, a sketch, a card you love) and our team builds it with you
-- Offer: none
+**Wed Dec 9 · Email · We'll build it for you, 20% ends tonight**
+- Type: promo
+- Angle: Christmas Sale
+- Message: Last day of the 20%, and not having a design isn't a reason to miss it: send us the idea (a logo, a sketch, a card you love) and our team builds it with you
+- Offer: 20% off sitewide, ends tonight 11:59pm PT
 - Segment: FC | Engaged 90 days
-- Excluding: none
+- Excluding: FC | Placed Order 7 Days (to build on Ordered Product)
 - Format: Designed
-- Goal: Owners who've put off a new card because they "don't have a design" should see that it's no longer a blocker and send in their idea today. Walk through the 3 steps (send idea → we design → you approve the proof), add one real before/after, and give one CTA to start with design help
-- Why: rebuilds Big Idea. Need Help With the Design? ($9,808, $1.26 per recipient, the best send of the quarter)
+- Goal: Owners who've put off a new card because they "don't have a design" should start with design help before the sale ends tonight. "Ends tonight" and the 20% in the headline, then the 3 steps (send idea → we design → you approve the proof), one real before/after, one CTA
+- Why: last day of the sale on the account's best message (Big Idea. Need Help With the Design?, $9,808, $1.26 per recipient)
 
 **Fri Dec 11 · Email + SMS · Last day for holiday delivery**
 - Type: promo
@@ -131,38 +131,27 @@ Status: draft · needs approval · first send Fri Dec 4, 2026
 - Goal: Repeat buyers planning next year's reorder should see the finishes side by side, know which fits their business, and click to build. Use a grid of the same card in four finishes, one line on who each finish suits, and one CTA
 - Why: rebuilds Same Logo. A Different Impression. ($0.28) and Small Details. Lasting Impressions. ($0.32 per recipient)
 
-**Mon Dec 21 · Email + SMS · Christmas sale: 20% off, design included**
-- Type: promo
-- Angle: Christmas Sale
-- Message: 20% off sitewide through Christmas Eve, and if you don't have a design yet our team builds it with you, so your new cards are ready for January
-- Offer: 20% off sitewide, Mon Dec 21 → Thu Dec 24, 11:59pm PT (code TBC)
-- Segment: FC | Engaged 90 days · SMS subscribers
+**Mon Dec 21 · Email · Start January with your design ready**
+- Type: value
+- Angle: We'll Build It
+- Message: January is when the new cards go out, and the businesses that send their design (or just their idea) before the holidays get proofs back first
+- Offer: none
+- Segment: FC | Engaged 90 days
 - Excluding: none
-- Format: Designed · SMS 10am–12pm PT, offer plus end date
-- Goal: Owners planning a new card for the new year should see the 20% in one second and start an order or send their idea for design help. Lead with the offer and end date, then the 3 design-help steps, with one CTA. No promise of delivery before Christmas
-- Why: replaces the plain-text design-help send; carries Get Your Design Ready ($4,725) and No Finished Design ($6,827) inside the sale
-
-**Wed Dec 23 · Email · Thank you, and 20% ends tomorrow**
-- Type: promo
-- Angle: Christmas Sale
-- Message: A short note from the team: what we printed this year, a thank-you to the people who handed out our cards, and a reminder that the 20% ends Christmas Eve
-- Offer: 20% off sitewide, ends Thu Dec 24, 11:59pm PT
-- Segment: FC | Engaged 120 Days
-- Excluding: FC | Placed Order 7 Days (to build on Ordered Product)
 - Format: Plain text
-- Goal: Customers and readers should feel thanked by real people, then see the sale ends tomorrow. Story first, offer and end date in the P.S., one link to the shop, holiday-hours note at the bottom
-- Why: last year's thank-you got 21 orders with no offer. Adding the sale in the P.S. keeps the warmth and gives it a reason to convert
+- Goal: Owners planning a new card for the new year should send their file or their idea now so it's ready in January. Write it from one person on the design team, ask them to reply with their logo, and include one link to start with design help
+- Why: rebuilds Get Your Design Ready ($4,725) and No Finished Design ($6,827, 50 orders). Plain text keeps the format varied
 
-**Thu Dec 24 · Email + SMS · Christmas sale ends tonight**
-- Type: promo
-- Angle: Christmas Sale
-- Message: The 20% ends at midnight, the last chance to lock in new cards for less before the year turns
-- Offer: 20% off sitewide, ends tonight 11:59pm PT
-- Segment: FC | Engaged 90 days · SMS subscribers
-- Excluding: FC | Placed Order 7 Days (to build on Ordered Product)
-- Format: Designed (email, 8am PT) · SMS 11am–1pm PT, last call
-- Goal: Anyone who meant to order should do it today. Put "ends tonight" in the headline, one CTA, short. Send early: Christmas Eve attention drops by the afternoon
-- Why: the close is always one of an arc's strongest days
+**Wed Dec 23 · Email · Thank you for a great year**
+- Type: value
+- Angle: New Year, New Card
+- Message: A short note from the team: what we printed this year, and a thank-you to the people who handed out our cards
+- Offer: none
+- Segment: FC | Engaged 120 Days
+- Excluding: none
+- Format: Plain text
+- Goal: Customers and readers should feel thanked by real people and remember SilkCards going into the new year. No hard sell, one soft link to the shop, and a holiday-hours note with a "something's coming Monday" line at the bottom
+- Why: last year's thank-you got 21 orders. Here it's the lead-in to the sale, and it goes to engaged readers, not the full 68k
 
 **Mon Dec 28 · Email + SMS · New Year, new card**
 - Type: promo
@@ -210,15 +199,15 @@ Status: draft · needs approval · first send Fri Dec 4, 2026
 
 ## The mix
 
-- **Audiences:** 12 engaged 90 · 1 engaged 120 · 1 non-buyer. Lapsed buyers are left to the Winback flow ($38k in 90 days), so the month runs heavier on engaged than the usual 80/20. That's deliberate.
-- **Value vs promo:** 5 value · 9 promo. 7 sends carry the 20% (Christmas 3, New Year 4). The two holiday deadline sends have no offer. Two sales a few days apart risk training people to wait, so the New Year sale is framed as "back for New Year" with new reasons each day.
+- **Audiences:** 11 engaged 90 · 1 engaged 120 · 1 non-buyer. Lapsed buyers are left to the Winback flow ($38k in 90 days), so the month runs heavier on engaged than the usual 80/20. That's deliberate.
+- **Value vs promo:** 5 value · 8 promo. 7 sends carry the 20% (Christmas 3, New Year 4). The Dec 11 holiday deadline has no offer. The two sales are almost three weeks apart, and the New Year sale is framed as "back for New Year" with new reasons each day.
 - **Cadence:** about 3 a week, daily during the New Year sale.
-- **SMS:** 5, all on deadline or sale days.
+- **SMS:** 3, all on deadline or sale days.
 - **Tests:** Dec 9, test the design-help send with and without a before/after. Dec 29, test the sender persona against the plain brand name.
 
 ## Open questions
 
 - **Holiday cut-off:** what's the last order date for delivery before Christmas? (Dec 4 and Dec 11 depend on it)
-- **Sale codes:** 20% sitewide for Christmas (Dec 21–24) and New Year (Dec 28–31) are confirmed. What are the codes?
+- **Sale codes:** 20% sitewide for Christmas (Dec 4–9) and New Year (Dec 28–31) are confirmed. What are the codes?
 - **Big Idea audience:** it went to 7,777 people. Which segment was that? If it was a smaller hot segment, Dec 9 should go there too.
 - **SMS list:** which list or segment do SMS campaigns go to?
